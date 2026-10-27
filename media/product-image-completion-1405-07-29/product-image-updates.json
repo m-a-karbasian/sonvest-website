@@ -1,0 +1,534 @@
+{
+  "metadata": {
+    "prepared_at_jalali": "1405/07/29",
+    "prepared_at_gregorian": "2026-10-21",
+    "catalog_original_collection_date_jalali": "1405/07/22",
+    "new_unique_images": 9,
+    "newly_covered_products": 13,
+    "remaining_catalog_products_without_image": 186,
+    "live_site_checked": false,
+    "live_site_note": "Local WordPress database connection refused; this is an import-ready supplement to the saved catalog, not a live-site inventory or completed import."
+  },
+  "updates": [
+    {
+      "supplier_product_id": 150,
+      "sku": "NOURSUN-150",
+      "title_fa": "اینورتر هیبریدی 10 کیلووات سه فاز برند LUXPOWER",
+      "model_label_source": "Luxpower inverter TriP 10k",
+      "image_key": "lux-trip-hv",
+      "image": {
+        "key": "lux-trip-hv",
+        "source_image": "https://luxpowertek.com/wp-content/uploads/2024/11/Trip-HV.webp",
+        "product_ids": [
+          150,
+          151,
+          152
+        ],
+        "source_page": "https://luxpowertek.com/products/",
+        "model_family": "TriP 6-20K",
+        "evidence_note": "Manufacturer page caption limits this image to TriP 6-20K; 25/30K deliberately excluded.",
+        "local_path": "images/lux-trip-hv.webp",
+        "width": 2185,
+        "height": 2160,
+        "sha256": "7ba86554f4124355b11f8c44640f0ebb29147e04099235872ca23758c2004f4b",
+        "variants": [
+          {
+            "path": "images/lux-trip-hv-320.webp",
+            "width": 320,
+            "height": 316
+          },
+          {
+            "path": "images/lux-trip-hv-640.webp",
+            "width": 640,
+            "height": 633
+          },
+          {
+            "path": "images/lux-trip-hv-1200.webp",
+            "width": 1200,
+            "height": 1186
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر هیبریدی 10 کیلووات سه فاز برند LUXPOWER — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 151,
+      "sku": "NOURSUN-151",
+      "title_fa": "اینورتر هیبریدی 15 کیلووات سه فاز برند LUXPOWER",
+      "model_label_source": "Luxpower inverter TriP 15k",
+      "image_key": "lux-trip-hv",
+      "image": {
+        "key": "lux-trip-hv",
+        "source_image": "https://luxpowertek.com/wp-content/uploads/2024/11/Trip-HV.webp",
+        "product_ids": [
+          150,
+          151,
+          152
+        ],
+        "source_page": "https://luxpowertek.com/products/",
+        "model_family": "TriP 6-20K",
+        "evidence_note": "Manufacturer page caption limits this image to TriP 6-20K; 25/30K deliberately excluded.",
+        "local_path": "images/lux-trip-hv.webp",
+        "width": 2185,
+        "height": 2160,
+        "sha256": "7ba86554f4124355b11f8c44640f0ebb29147e04099235872ca23758c2004f4b",
+        "variants": [
+          {
+            "path": "images/lux-trip-hv-320.webp",
+            "width": 320,
+            "height": 316
+          },
+          {
+            "path": "images/lux-trip-hv-640.webp",
+            "width": 640,
+            "height": 633
+          },
+          {
+            "path": "images/lux-trip-hv-1200.webp",
+            "width": 1200,
+            "height": 1186
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر هیبریدی 15 کیلووات سه فاز برند LUXPOWER — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 152,
+      "sku": "NOURSUN-152",
+      "title_fa": "اینورتر هیبریدی 20 کیلووات سه فاز برند LUXPOWER",
+      "model_label_source": "Luxpower inverter TriP 20k",
+      "image_key": "lux-trip-hv",
+      "image": {
+        "key": "lux-trip-hv",
+        "source_image": "https://luxpowertek.com/wp-content/uploads/2024/11/Trip-HV.webp",
+        "product_ids": [
+          150,
+          151,
+          152
+        ],
+        "source_page": "https://luxpowertek.com/products/",
+        "model_family": "TriP 6-20K",
+        "evidence_note": "Manufacturer page caption limits this image to TriP 6-20K; 25/30K deliberately excluded.",
+        "local_path": "images/lux-trip-hv.webp",
+        "width": 2185,
+        "height": 2160,
+        "sha256": "7ba86554f4124355b11f8c44640f0ebb29147e04099235872ca23758c2004f4b",
+        "variants": [
+          {
+            "path": "images/lux-trip-hv-320.webp",
+            "width": 320,
+            "height": 316
+          },
+          {
+            "path": "images/lux-trip-hv-640.webp",
+            "width": 640,
+            "height": 633
+          },
+          {
+            "path": "images/lux-trip-hv-1200.webp",
+            "width": 1200,
+            "height": 1186
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر هیبریدی 20 کیلووات سه فاز برند LUXPOWER — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 111,
+      "sku": "NOURSUN-111",
+      "title_fa": "اینورتر خورشیدی آفگرید ۵۰۰۰ وات برند LUXPOWER",
+      "model_label_source": "Luxpower inverter SNA 5k",
+      "image_key": "lux-sna",
+      "image": {
+        "key": "lux-sna",
+        "source_image": "https://luxpowertek.com/wp-content/uploads/2024/07/SNA-3-6K-scaled.webp",
+        "product_ids": [
+          111,
+          112
+        ],
+        "source_page": "https://luxpowertek.com/products/",
+        "model_family": "SNA 3-6K",
+        "local_path": "images/lux-sna.webp",
+        "width": 2560,
+        "height": 1536,
+        "sha256": "0d9c7e95f1a49a93e0eb054f2330fe632a0124ffe27c1b3a834e59ef4e7e808a",
+        "variants": [
+          {
+            "path": "images/lux-sna-320.webp",
+            "width": 320,
+            "height": 192
+          },
+          {
+            "path": "images/lux-sna-640.webp",
+            "width": 640,
+            "height": 384
+          },
+          {
+            "path": "images/lux-sna-1200.webp",
+            "width": 1200,
+            "height": 720
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر خورشیدی آفگرید ۵۰۰۰ وات برند LUXPOWER — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 112,
+      "sku": "NOURSUN-112",
+      "title_fa": "اینورتر خورشیدی آفگرید 6۰۰۰ وات برند LUXPOWER",
+      "model_label_source": "Luxpower inverter SNA 6k",
+      "image_key": "lux-sna",
+      "image": {
+        "key": "lux-sna",
+        "source_image": "https://luxpowertek.com/wp-content/uploads/2024/07/SNA-3-6K-scaled.webp",
+        "product_ids": [
+          111,
+          112
+        ],
+        "source_page": "https://luxpowertek.com/products/",
+        "model_family": "SNA 3-6K",
+        "local_path": "images/lux-sna.webp",
+        "width": 2560,
+        "height": 1536,
+        "sha256": "0d9c7e95f1a49a93e0eb054f2330fe632a0124ffe27c1b3a834e59ef4e7e808a",
+        "variants": [
+          {
+            "path": "images/lux-sna-320.webp",
+            "width": 320,
+            "height": 192
+          },
+          {
+            "path": "images/lux-sna-640.webp",
+            "width": 640,
+            "height": 384
+          },
+          {
+            "path": "images/lux-sna-1200.webp",
+            "width": 1200,
+            "height": 720
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر خورشیدی آفگرید 6۰۰۰ وات برند LUXPOWER — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 141,
+      "sku": "NOURSUN-141",
+      "title_fa": "اینورتر سه فاز 20 کیلووات آنگرید برند Huawei",
+      "model_label_source": "Huawei On-grid 20k",
+      "image_key": "huawei-m2-20",
+      "image": {
+        "key": "huawei-m2-20",
+        "source_image": "https://solar.huawei.com/-/media/SolarV4/images/Professionals/AllProducts/Solution1/SmartEnergyController/Smart-Energy-Controller-3.png",
+        "product_ids": [
+          141
+        ],
+        "source_page": "https://solar.huawei.com/professionals/all-products",
+        "model_family": "SUN2000 12-20KTL-M2",
+        "local_path": "images/huawei-m2-20.png",
+        "width": 280,
+        "height": 280,
+        "sha256": "72590eb590f28593f1a639bbce85bfa069b210340c7a2089eeea0fd28be3cbf2",
+        "variants": [
+          {
+            "path": "images/huawei-m2-20-320.webp",
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر سه فاز 20 کیلووات آنگرید برند Huawei — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 116,
+      "sku": "NOURSUN-116",
+      "title_fa": "اینورتر 100 کیلووات Huawei",
+      "model_label_source": "Huawei inverter 100k",
+      "image_key": "huawei-m2-115",
+      "image": {
+        "key": "huawei-m2-115",
+        "source_image": "https://solar.huawei.com/-/media/SolarV4/images/Professionals/AllProducts/Solution2/SmartPVController/Smart-PV-Controller-5.png",
+        "product_ids": [
+          116,
+          122
+        ],
+        "source_page": "https://solar.huawei.com/professionals/all-products",
+        "model_family": "SUN2000 100/115KTL-M2",
+        "local_path": "images/huawei-m2-115.png",
+        "width": 280,
+        "height": 280,
+        "sha256": "d48818df4e08259e5a5c7e7e83aba2ae39074ed237402c94989035155f4a3893",
+        "variants": [
+          {
+            "path": "images/huawei-m2-115-320.webp",
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر 100 کیلووات Huawei — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 122,
+      "sku": "NOURSUN-122",
+      "title_fa": "اینورتر سه فاز 115 کیلووات انگرید برند Huawei",
+      "model_label_source": "Huawei inverter 115k",
+      "image_key": "huawei-m2-115",
+      "image": {
+        "key": "huawei-m2-115",
+        "source_image": "https://solar.huawei.com/-/media/SolarV4/images/Professionals/AllProducts/Solution2/SmartPVController/Smart-PV-Controller-5.png",
+        "product_ids": [
+          116,
+          122
+        ],
+        "source_page": "https://solar.huawei.com/professionals/all-products",
+        "model_family": "SUN2000 100/115KTL-M2",
+        "local_path": "images/huawei-m2-115.png",
+        "width": 280,
+        "height": 280,
+        "sha256": "d48818df4e08259e5a5c7e7e83aba2ae39074ed237402c94989035155f4a3893",
+        "variants": [
+          {
+            "path": "images/huawei-m2-115-320.webp",
+            "width": 280,
+            "height": 280
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر سه فاز 115 کیلووات انگرید برند Huawei — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 76,
+      "sku": "NOURSUN-76",
+      "title_fa": "solis125- اینورتر سولیس 125 کیلوات",
+      "model_label_source": "SOLIS-125K",
+      "image_key": "solis-125",
+      "image": {
+        "key": "solis-125",
+        "source_image": "https://cmsdata.solisinverters.com/upload/2024-05-05/2024-05-05-133502_1714887302784.png",
+        "product_ids": [
+          76
+        ],
+        "source_page": "https://www.solisinverters.com/global/solarinverter28/S6-GC(80-125)K_gl.html",
+        "model_family": "S6-GC(80-125)K",
+        "local_path": "images/solis-125.png",
+        "width": 972,
+        "height": 1080,
+        "sha256": "2b627a4ce77eb375adea3679c62923f05b5b5012ddc7b0d611ae80cf4b3d42dc",
+        "variants": [
+          {
+            "path": "images/solis-125-320.webp",
+            "width": 288,
+            "height": 320
+          },
+          {
+            "path": "images/solis-125-640.webp",
+            "width": 576,
+            "height": 640
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "solis125- اینورتر سولیس 125 کیلوات — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 91,
+      "sku": "NOURSUN-91",
+      "title_fa": "اینورتر هیبریدی S6-EH1P12K03-NV-YD-L سولیس",
+      "model_label_source": "S6-EH1P12K03-NV-YD-L-Solis",
+      "image_key": "solis-hybrid12",
+      "image": {
+        "key": "solis-hybrid12",
+        "source_image": "https://cmsdata.solisinverters.com/upload/2024-07-04/2024-07-04-110208_1720062128676.png",
+        "product_ids": [
+          91
+        ],
+        "source_page": "https://www.solisinverters.com/global/energy_storage_inverters17/S6-EH1P(9.9-18)K-L_gl.html",
+        "model_family": "S6-EH1P(9.9-18)K03-NV-YD-L",
+        "local_path": "images/solis-hybrid12.png",
+        "width": 972,
+        "height": 1080,
+        "sha256": "e6038bfabc0be0bf892282ee36ec1916aa97c50561c29b14d08ad6b321f51139",
+        "variants": [
+          {
+            "path": "images/solis-hybrid12-320.webp",
+            "width": 288,
+            "height": 320
+          },
+          {
+            "path": "images/solis-hybrid12-640.webp",
+            "width": 576,
+            "height": 640
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر هیبریدی S6-EH1P12K03-NV-YD-L سولیس — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 90,
+      "sku": "NOURSUN-90",
+      "title_fa": "اینورتر هیبریدی 15 کیلووات Solis",
+      "model_label_source": "S6-EH3P(8-15)K02-NV-YD-L",
+      "image_key": "solis-hybrid15",
+      "image": {
+        "key": "solis-hybrid15",
+        "source_image": "https://cmsdata.solisinverters.com/upload/2024-05-28/2024-05-28-165513_1716886513302.png",
+        "product_ids": [
+          90
+        ],
+        "source_page": "https://www.solisinverters.com/global/energy_storage_inverters22/S6-EH3P(5-18)K_gl.html",
+        "model_family": "S6-EH3P(5-18)K02-NV-YD-L",
+        "local_path": "images/solis-hybrid15.png",
+        "width": 972,
+        "height": 1080,
+        "sha256": "d65c5bc05fa1bfe5cbb9f72f9889be79c147fc79f4869ea14753e24ac23e27fe",
+        "variants": [
+          {
+            "path": "images/solis-hybrid15-320.webp",
+            "width": 288,
+            "height": 320
+          },
+          {
+            "path": "images/solis-hybrid15-640.webp",
+            "width": 576,
+            "height": 640
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "اینورتر هیبریدی 15 کیلووات Solis — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 16,
+      "sku": "NOURSUN-16",
+      "title_fa": "سانورتر 6 کیلووات ولترونیک مدل Voltronic Axpert Twin",
+      "model_label_source": "Voltronic Axpert Twin6k",
+      "image_key": "voltronic-twin",
+      "image": {
+        "key": "voltronic-twin",
+        "source_image": "https://voltronicpower.com/Content/images/product/20250603120047.png",
+        "product_ids": [
+          16
+        ],
+        "source_page": "https://voltronicpower.com/en-US/Product/Detail/Axpert-VM-III-TWIN-4kW-6kW",
+        "model_family": "Axpert VM III TWIN 4/6kW",
+        "local_path": "images/voltronic-twin.png",
+        "width": 500,
+        "height": 500,
+        "sha256": "b309bb38f1962be2aba460825e4397757eff9733c2996dd58a63a46062425403",
+        "variants": [
+          {
+            "path": "images/voltronic-twin-320.webp",
+            "width": 320,
+            "height": 320
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "سانورتر 6 کیلووات ولترونیک مدل Voltronic Axpert Twin — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    },
+    {
+      "supplier_product_id": 128,
+      "sku": "NOURSUN-128",
+      "title_fa": "باتری ۱۰ کیلووات ساعت برند Deye",
+      "model_label_source": "Deye-Battery-10kw-RW-G10/6",
+      "image_key": "deye-rwg10",
+      "image": {
+        "key": "deye-rwg10",
+        "source_image": "https://deyelatam.com/wp-content/uploads/2025/10/products-8.webp",
+        "product_ids": [
+          128
+        ],
+        "source_page": "https://deyelatam.com/product/rw-g10-6/",
+        "model_family": "RW-G10.6",
+        "local_path": "images/deye-rwg10.webp",
+        "width": 500,
+        "height": 500,
+        "sha256": "eb3493b43ae72ee3c0ea69b8b9e417cde75aa3f726e6e33ea1b8d042b5cd13e0",
+        "variants": [
+          {
+            "path": "images/deye-rwg10-320.webp",
+            "width": 320,
+            "height": 320
+          }
+        ],
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "retrieved_at_jalali": "1405/07/29",
+        "retrieved_at_gregorian": "2026-10-21",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified"
+      },
+      "alt_fa": "باتری ۱۰ کیلووات ساعت برند Deye — تصویر سری محصول",
+      "display_note_fa": "تصویر نماینده سری محصول است؛ جزئیات مدل یا ظرفیت ممکن است متفاوت باشد."
+    }
+  ]
+}

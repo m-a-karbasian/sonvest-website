@@ -1,0 +1,3318 @@
+{
+  "images": {
+    "growatt-max-320-350k-x": {
+      "file": "images/growatt-max-320-350k-x.webp",
+      "width": 580,
+      "height": 580,
+      "bytes": 9588,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-max-320-350k-x-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2504,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-max-320-350k-x-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 5690,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-max-320-350k-x-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9040,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 89440,
+      "source_width": 580,
+      "source_height": 580
+    },
+    "growatt-wit-29.9-50k-xhu": {
+      "file": "images/growatt-wit-29-9-50k-xhu.webp",
+      "width": 580,
+      "height": 580,
+      "bytes": 9820,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-wit-29-9-50k-xhu-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2454,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-wit-29-9-50k-xhu-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 5550,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-wit-29-9-50k-xhu-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9498,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 8799329,
+      "source_width": 580,
+      "source_height": 580
+    },
+    "growatt-wit-4-25k-hu": {
+      "file": "images/growatt-wit-4-25k-hu.webp",
+      "width": 580,
+      "height": 580,
+      "bytes": 4642,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-wit-4-25k-hu-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1182,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-wit-4-25k-hu-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 2420,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-wit-4-25k-hu-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 4446,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 28470,
+      "source_width": 580,
+      "source_height": 580
+    },
+    "growatt-hope-5.0l-lw-b1": {
+      "file": "images/growatt-hope-5-0l-lw-b1.webp",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 41108,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-hope-5-0l-lw-b1-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 3564,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-hope-5-0l-lw-b1-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 7852,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-hope-5-0l-lw-b1-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13458,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "growatt-hope-5-0l-lw-b1-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 24046,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "growatt-hope-5-0l-lw-b1-900x900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 28930,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 1474539,
+      "source_width": 4028,
+      "source_height": 4028
+    },
+    "growatt-axe-30-60h-hv-battery": {
+      "file": "images/growatt-axe-30-60h-hv-battery.webp",
+      "width": 585,
+      "height": 575,
+      "bytes": 19322,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-axe-30-60h-hv-battery-150x147.webp",
+          "width": 150,
+          "height": 147,
+          "bytes": 3332,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-axe-30-60h-hv-battery-300x295.webp",
+          "width": 300,
+          "height": 295,
+          "bytes": 8806,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-axe-30-60h-hv-battery-480x472.webp",
+          "width": 480,
+          "height": 472,
+          "bytes": 17208,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 134101,
+      "source_width": 585,
+      "source_height": 575
+    },
+    "growatt-spf-6000-es-plus": {
+      "file": "images/growatt-spf-6000-es-plus.webp",
+      "width": 585,
+      "height": 575,
+      "bytes": 6808,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-spf-6000-es-plus-150x147.webp",
+          "width": 150,
+          "height": 147,
+          "bytes": 2188,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-spf-6000-es-plus-300x295.webp",
+          "width": 300,
+          "height": 295,
+          "bytes": 4514,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-spf-6000-es-plus-480x472.webp",
+          "width": 480,
+          "height": 472,
+          "bytes": 7494,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 77311,
+      "source_width": 585,
+      "source_height": 575
+    },
+    "growatt-spf-2000-5000tl-hvm": {
+      "file": "images/growatt-spf-2000-5000tl-hvm.webp",
+      "width": 585,
+      "height": 575,
+      "bytes": 7044,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-spf-2000-5000tl-hvm-150x147.webp",
+          "width": 150,
+          "height": 147,
+          "bytes": 2098,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-spf-2000-5000tl-hvm-300x295.webp",
+          "width": 300,
+          "height": 295,
+          "bytes": 4474,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-spf-2000-5000tl-hvm-480x472.webp",
+          "width": 480,
+          "height": 472,
+          "bytes": 7254,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 104814,
+      "source_width": 585,
+      "source_height": 575
+    },
+    "growatt-spe-8000-12000-es": {
+      "file": "images/growatt-spe-8000-12000-es.webp",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 17914,
+      "sizes": {
+        "thumbnail": {
+          "file": "growatt-spe-8000-12000-es-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2046,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "growatt-spe-8000-12000-es-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3706,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "growatt-spe-8000-12000-es-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 5922,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "growatt-spe-8000-12000-es-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 10490,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "growatt-spe-8000-12000-es-900x900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 12890,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 934123,
+      "source_width": 4028,
+      "source_height": 4028
+    },
+    "lux-battery-storage-li-5": {
+      "file": "images/lux-battery-storage-li-5.webp",
+      "width": 1000,
+      "height": 1200,
+      "bytes": 11846,
+      "sizes": {
+        "thumbnail": {
+          "file": "lux-battery-storage-li-5-125x150.webp",
+          "width": 125,
+          "height": 150,
+          "bytes": 1050,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "lux-battery-storage-li-5-250x300.webp",
+          "width": 250,
+          "height": 300,
+          "bytes": 2194,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "lux-battery-storage-li-5-400x480.webp",
+          "width": 400,
+          "height": 480,
+          "bytes": 3648,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "lux-battery-storage-li-5-640x768.webp",
+          "width": 640,
+          "height": 768,
+          "bytes": 6568,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "lux-battery-storage-li-5-750x900.webp",
+          "width": 750,
+          "height": 900,
+          "bytes": 8330,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 32188,
+      "source_width": 2133,
+      "source_height": 2560
+    },
+    "lux-battery-storage-pgem": {
+      "file": "images/lux-battery-storage-pgem.webp",
+      "width": 1000,
+      "height": 1200,
+      "bytes": 7224,
+      "sizes": {
+        "thumbnail": {
+          "file": "lux-battery-storage-pgem-125x150.webp",
+          "width": 125,
+          "height": 150,
+          "bytes": 578,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "lux-battery-storage-pgem-250x300.webp",
+          "width": 250,
+          "height": 300,
+          "bytes": 1254,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "lux-battery-storage-pgem-400x480.webp",
+          "width": 400,
+          "height": 480,
+          "bytes": 2136,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "lux-battery-storage-pgem-640x768.webp",
+          "width": 640,
+          "height": 768,
+          "bytes": 3894,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "lux-battery-storage-pgem-750x900.webp",
+          "width": 750,
+          "height": 900,
+          "bytes": 5372,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 27116,
+      "source_width": 2133,
+      "source_height": 2560
+    },
+    "solax-x3-mega-g2": {
+      "file": "images/solax-x3-mega-g2.webp",
+      "width": 516,
+      "height": 516,
+      "bytes": 9256,
+      "sizes": {
+        "thumbnail": {
+          "file": "solax-x3-mega-g2-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 3248,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solax-x3-mega-g2-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 6492,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solax-x3-mega-g2-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9870,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 46711,
+      "source_width": 516,
+      "source_height": 516
+    },
+    "solax-x3-pro-g2": {
+      "file": "images/solax-x3-pro-g2.webp",
+      "width": 1200,
+      "height": 1036,
+      "bytes": 19850,
+      "sizes": {
+        "thumbnail": {
+          "file": "solax-x3-pro-g2-150x130.webp",
+          "width": 150,
+          "height": 130,
+          "bytes": 2098,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solax-x3-pro-g2-300x259.webp",
+          "width": 300,
+          "height": 259,
+          "bytes": 4320,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solax-x3-pro-g2-480x414.webp",
+          "width": 480,
+          "height": 414,
+          "bytes": 6810,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solax-x3-pro-g2-768x663.webp",
+          "width": 768,
+          "height": 663,
+          "bytes": 11824,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solax-x3-pro-g2-900x777.webp",
+          "width": 900,
+          "height": 777,
+          "bytes": 14836,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 1285846,
+      "source_width": 3608,
+      "source_height": 3115
+    },
+    "solax-x1-boost-g4": {
+      "file": "images/solax-x1-boost-g4.webp",
+      "width": 516,
+      "height": 516,
+      "bytes": 6078,
+      "sizes": {
+        "thumbnail": {
+          "file": "solax-x1-boost-g4-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1664,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solax-x1-boost-g4-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3500,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solax-x1-boost-g4-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 5806,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 35477,
+      "source_width": 516,
+      "source_height": 516
+    },
+    "voltronic-Axpert-VM-II-1.2KW-5KW": {
+      "file": "images/voltronic-axpert-vm-ii-1-2kw-5kw.webp",
+      "width": 500,
+      "height": 500,
+      "bytes": 6006,
+      "sizes": {
+        "thumbnail": {
+          "file": "voltronic-axpert-vm-ii-1-2kw-5kw-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1602,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "voltronic-axpert-vm-ii-1-2kw-5kw-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3596,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "voltronic-axpert-vm-ii-1-2kw-5kw-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 5674,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 36022,
+      "source_width": 500,
+      "source_height": 500
+    },
+    "voltronic-Axpert-MAX-II-Duplex-8KW-11KW": {
+      "file": "images/voltronic-axpert-max-ii-duplex-8kw-11kw.webp",
+      "width": 500,
+      "height": 500,
+      "bytes": 8850,
+      "sizes": {
+        "thumbnail": {
+          "file": "voltronic-axpert-max-ii-duplex-8kw-11kw-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1908,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "voltronic-axpert-max-ii-duplex-8kw-11kw-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 4730,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "voltronic-axpert-max-ii-duplex-8kw-11kw-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 8338,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 30372,
+      "source_width": 500,
+      "source_height": 500
+    },
+    "voltronic-Axpert-Ultra-8KW-11KW": {
+      "file": "images/voltronic-axpert-ultra-8kw-11kw.webp",
+      "width": 500,
+      "height": 500,
+      "bytes": 7678,
+      "sizes": {
+        "thumbnail": {
+          "file": "voltronic-axpert-ultra-8kw-11kw-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1448,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "voltronic-axpert-ultra-8kw-11kw-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3748,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "voltronic-axpert-ultra-8kw-11kw-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 7056,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 54215,
+      "source_width": 500,
+      "source_height": 500
+    },
+    "solis-gc50": {
+      "file": "images/solis-gc50.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 18504,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-gc50-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 2530,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-gc50-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 5090,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-gc50-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 8890,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-gc50-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 15040,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-gc50-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 18052,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 291382,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "solis-gr3": {
+      "file": "images/solis-gr3.webp",
+      "width": 972,
+      "height": 1091,
+      "bytes": 17146,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-gr3-134x150.webp",
+          "width": 134,
+          "height": 150,
+          "bytes": 1738,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-gr3-267x300.webp",
+          "width": 267,
+          "height": 300,
+          "bytes": 3660,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-gr3-428x480.webp",
+          "width": 428,
+          "height": 480,
+          "bytes": 6560,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-gr3-684x768.webp",
+          "width": 684,
+          "height": 768,
+          "bytes": 12184,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-gr3-802x900.webp",
+          "width": 802,
+          "height": 900,
+          "bytes": 14898,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 268797,
+      "source_width": 972,
+      "source_height": 1091
+    },
+    "solis-gr1": {
+      "file": "images/solis-gr1.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 19206,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-gr1-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 1876,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-gr1-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 4392,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-gr1-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 7902,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-gr1-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 14482,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-gr1-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 17342,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 174140,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "solis-gc110": {
+      "file": "images/solis-gc110.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 18210,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-gc110-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 2142,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-gc110-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 4948,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-gc110-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 8954,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-gc110-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 15704,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-gc110-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 18548,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 202157,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "solis-eh100": {
+      "file": "images/solis-eh100.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 17250,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-eh100-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 2310,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-eh100-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 4762,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-eh100-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 8224,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-eh100-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 14892,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-eh100-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 17636,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 512646,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "solis-eh50": {
+      "file": "images/solis-eh50.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 15744,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-eh50-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 2204,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-eh50-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 4264,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-eh50-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 7168,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-eh50-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 12706,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-eh50-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 15238,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 211492,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "solis-wifi": {
+      "file": "images/solis-wifi.webp",
+      "width": 972,
+      "height": 1080,
+      "bytes": 39818,
+      "sizes": {
+        "thumbnail": {
+          "file": "solis-wifi-135x150.webp",
+          "width": 135,
+          "height": 150,
+          "bytes": 4634,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solis-wifi-270x300.webp",
+          "width": 270,
+          "height": 300,
+          "bytes": 10416,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solis-wifi-432x480.webp",
+          "width": 432,
+          "height": 480,
+          "bytes": 18340,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "solis-wifi-691x768.webp",
+          "width": 691,
+          "height": 768,
+          "bytes": 32848,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "solis-wifi-810x900.webp",
+          "width": 810,
+          "height": 900,
+          "bytes": 39546,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 288603,
+      "source_width": 972,
+      "source_height": 1080
+    },
+    "afore-th": {
+      "file": "images/afore-th.webp",
+      "width": 626,
+      "height": 482,
+      "bytes": 11360,
+      "sizes": {
+        "thumbnail": {
+          "file": "afore-th-150x115.webp",
+          "width": 150,
+          "height": 115,
+          "bytes": 2590,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "afore-th-300x231.webp",
+          "width": 300,
+          "height": 231,
+          "bytes": 5996,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "afore-th-480x370.webp",
+          "width": 480,
+          "height": 370,
+          "bytes": 11664,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 11082,
+      "source_width": 626,
+      "source_height": 482
+    },
+    "kaco-50_60_NX3": {
+      "file": "images/kaco-50-60-nx3.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 17542,
+      "sizes": {
+        "thumbnail": {
+          "file": "kaco-50-60-nx3-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2726,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "kaco-50-60-nx3-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 5428,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "kaco-50-60-nx3-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 9218,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "kaco-50-60-nx3-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 15890,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "kaco-50-60-nx3-900x900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 19000,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 497496,
+      "source_width": 1000,
+      "source_height": 1000
+    },
+    "kaco-100_NX3_125_NX3": {
+      "file": "images/kaco-100-nx3-125-nx3.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 20784,
+      "sizes": {
+        "thumbnail": {
+          "file": "kaco-100-nx3-125-nx3-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 3246,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "kaco-100-nx3-125-nx3-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 6954,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "kaco-100-nx3-125-nx3-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 11210,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "kaco-100-nx3-125-nx3-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 18064,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "kaco-100-nx3-125-nx3-900x900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 21248,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 530817,
+      "source_width": 1000,
+      "source_height": 1000
+    },
+    "kaco-87.0_TL3_-_125_TL3": {
+      "file": "images/kaco-87-0-tl3-125-tl3.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 21636,
+      "sizes": {
+        "thumbnail": {
+          "file": "kaco-87-0-tl3-125-tl3-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 3302,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "kaco-87-0-tl3-125-tl3-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 7086,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "kaco-87-0-tl3-125-tl3-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 11588,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "kaco-87-0-tl3-125-tl3-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 18784,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "kaco-87-0-tl3-125-tl3-900x900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 22480,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 433505,
+      "source_width": 1000,
+      "source_height": 1000
+    },
+    "deye-f5": {
+      "file": "images/deye-f5.webp",
+      "width": 768,
+      "height": 768,
+      "bytes": 3452,
+      "sizes": {
+        "thumbnail": {
+          "file": "deye-f5-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 476,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "deye-f5-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 1004,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "deye-f5-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 1792,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 9950,
+      "source_width": 768,
+      "source_height": 768
+    },
+    "deye-f16": {
+      "file": "images/deye-f16.webp",
+      "width": 768,
+      "height": 768,
+      "bytes": 3664,
+      "sizes": {
+        "thumbnail": {
+          "file": "deye-f16-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 520,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "deye-f16-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 1036,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "deye-f16-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 1884,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 11222,
+      "source_width": 768,
+      "source_height": 768
+    },
+    "lithium-w16-e5": {
+      "file": "images/lithium-w16-e5.webp",
+      "width": 300,
+      "height": 300,
+      "bytes": 4008,
+      "sizes": {
+        "thumbnail": {
+          "file": "lithium-w16-e5-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2398,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 5120,
+      "source_width": 300,
+      "source_height": 300
+    },
+    "lux-hero-sna12": {
+      "file": "images/lux-hero-sna12.webp",
+      "width": 1200,
+      "height": 610,
+      "bytes": 12008,
+      "sizes": {
+        "thumbnail": {
+          "file": "lux-hero-sna12-150x76.webp",
+          "width": 150,
+          "height": 76,
+          "bytes": 740,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "lux-hero-sna12-300x152.webp",
+          "width": 300,
+          "height": 152,
+          "bytes": 1668,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "lux-hero-sna12-480x244.webp",
+          "width": 480,
+          "height": 244,
+          "bytes": 3140,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "lux-hero-sna12-768x390.webp",
+          "width": 768,
+          "height": 390,
+          "bytes": 6370,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "lux-hero-sna12-900x457.webp",
+          "width": 900,
+          "height": 457,
+          "bytes": 8068,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 23870,
+      "source_width": 2045,
+      "source_height": 1039
+    },
+    "ptt-x": {
+      "file": "images/ptt-x.webp",
+      "width": 778,
+      "height": 778,
+      "bytes": 16018,
+      "sizes": {
+        "thumbnail": {
+          "file": "ptt-x-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 3552,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "ptt-x-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 7584,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "ptt-x-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 12862,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "ptt-x-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 19850,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 95330,
+      "source_width": 778,
+      "source_height": 778
+    },
+    "ptt-3": {
+      "file": "images/ptt-3.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 11298,
+      "sizes": {
+        "thumbnail": {
+          "file": "ptt-3-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1198,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "ptt-3-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 2788,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "ptt-3-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 5348,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "ptt-3-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 10404,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 237193,
+      "source_width": 800,
+      "source_height": 800
+    },
+    "ptt-5": {
+      "file": "images/ptt-5.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 6770,
+      "sizes": {
+        "thumbnail": {
+          "file": "ptt-5-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 908,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "ptt-5-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 2070,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "ptt-5-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 3490,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "ptt-5-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 6536,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 182662,
+      "source_width": 800,
+      "source_height": 800
+    },
+    "ptt-10": {
+      "file": "images/ptt-10.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 11302,
+      "sizes": {
+        "thumbnail": {
+          "file": "ptt-10-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1260,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "ptt-10-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3052,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "ptt-10-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 5344,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "ptt-10-768x768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 10514,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 266525,
+      "source_width": 800,
+      "source_height": 800
+    },
+    "ja-715": {
+      "file": "images/ja-715.webp",
+      "width": 1200,
+      "height": 1171,
+      "bytes": 36698,
+      "sizes": {
+        "thumbnail": {
+          "file": "ja-715-150x146.webp",
+          "width": 150,
+          "height": 146,
+          "bytes": 648,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "ja-715-300x293.webp",
+          "width": 300,
+          "height": 293,
+          "bytes": 2008,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "ja-715-480x469.webp",
+          "width": 480,
+          "height": 469,
+          "bytes": 4456,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "ja-715-768x750.webp",
+          "width": 768,
+          "height": 750,
+          "bytes": 12084,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "ja-715-900x878.webp",
+          "width": 900,
+          "height": 878,
+          "bytes": 19352,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 72738,
+      "source_width": 1920,
+      "source_height": 1874
+    },
+    "suntree-mc4": {
+      "file": "images/suntree-mc4.webp",
+      "width": 400,
+      "height": 308,
+      "bytes": 4972,
+      "sizes": {
+        "thumbnail": {
+          "file": "suntree-mc4-150x116.webp",
+          "width": 150,
+          "height": 116,
+          "bytes": 1348,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "suntree-mc4-300x231.webp",
+          "width": 300,
+          "height": 231,
+          "bytes": 3562,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 5486,
+      "source_width": 400,
+      "source_height": 308
+    },
+    "suntree-y2": {
+      "file": "images/suntree-y2.webp",
+      "width": 400,
+      "height": 308,
+      "bytes": 3522,
+      "sizes": {
+        "thumbnail": {
+          "file": "suntree-y2-150x116.webp",
+          "width": 150,
+          "height": 116,
+          "bytes": 1064,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "suntree-y2-300x231.webp",
+          "width": 300,
+          "height": 231,
+          "bytes": 2566,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 4008,
+      "source_width": 400,
+      "source_height": 308
+    },
+    "suntree-y3": {
+      "file": "images/suntree-y3.webp",
+      "width": 400,
+      "height": 308,
+      "bytes": 4886,
+      "sizes": {
+        "thumbnail": {
+          "file": "suntree-y3-150x116.webp",
+          "width": 150,
+          "height": 116,
+          "bytes": 1410,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "suntree-y3-300x231.webp",
+          "width": 300,
+          "height": 231,
+          "bytes": 3412,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 5364,
+      "source_width": 400,
+      "source_height": 308
+    },
+    "suntree-y4": {
+      "file": "images/suntree-y4.webp",
+      "width": 400,
+      "height": 308,
+      "bytes": 4320,
+      "sizes": {
+        "thumbnail": {
+          "file": "suntree-y4-150x116.webp",
+          "width": 150,
+          "height": 116,
+          "bytes": 1106,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "suntree-y4-300x231.webp",
+          "width": 300,
+          "height": 231,
+          "bytes": 2882,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 4786,
+      "source_width": 400,
+      "source_height": 308
+    },
+    "huawei330": {
+      "file": "images/huawei330.webp",
+      "width": 500,
+      "height": 500,
+      "bytes": 4364,
+      "sizes": {
+        "thumbnail": {
+          "file": "huawei330-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 1686,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "huawei330-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 3368,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "huawei330-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 4938,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 69782,
+      "source_width": 500,
+      "source_height": 500
+    },
+    "sungrow150": {
+      "file": "images/sungrow150.webp",
+      "width": 1200,
+      "height": 1046,
+      "bytes": 72730,
+      "sizes": {
+        "thumbnail": {
+          "file": "sungrow150-150x131.webp",
+          "width": 150,
+          "height": 131,
+          "bytes": 3284,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "sungrow150-300x262.webp",
+          "width": 300,
+          "height": 262,
+          "bytes": 8106,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "sungrow150-480x419.webp",
+          "width": 480,
+          "height": 419,
+          "bytes": 16706,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "sungrow150-768x670.webp",
+          "width": 768,
+          "height": 670,
+          "bytes": 34088,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "sungrow150-900x785.webp",
+          "width": 900,
+          "height": 785,
+          "bytes": 45048,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 1114337,
+      "source_width": 1524,
+      "source_height": 1329
+    },
+    "solax-forth": {
+      "file": "images/solax-forth.webp",
+      "width": 516,
+      "height": 516,
+      "bytes": 6106,
+      "sizes": {
+        "thumbnail": {
+          "file": "solax-forth-150x150.webp",
+          "width": 150,
+          "height": 150,
+          "bytes": 2326,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "solax-forth-300x300.webp",
+          "width": 300,
+          "height": 300,
+          "bytes": 4514,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "solax-forth-480x480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 7010,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 63147,
+      "source_width": 516,
+      "source_height": 516
+    },
+    "dyness-dl": {
+      "file": "images/dyness-dl.webp",
+      "width": 1200,
+      "height": 531,
+      "bytes": 39520,
+      "sizes": {
+        "thumbnail": {
+          "file": "dyness-dl-150x66.webp",
+          "width": 150,
+          "height": 66,
+          "bytes": 1092,
+          "mime-type": "image/webp"
+        },
+        "medium": {
+          "file": "dyness-dl-300x133.webp",
+          "width": 300,
+          "height": 133,
+          "bytes": 3268,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_thumbnail": {
+          "file": "dyness-dl-480x213.webp",
+          "width": 480,
+          "height": 213,
+          "bytes": 7116,
+          "mime-type": "image/webp"
+        },
+        "medium_large": {
+          "file": "dyness-dl-768x340.webp",
+          "width": 768,
+          "height": 340,
+          "bytes": 16536,
+          "mime-type": "image/webp"
+        },
+        "woocommerce_single": {
+          "file": "dyness-dl-900x398.webp",
+          "width": 900,
+          "height": 398,
+          "bytes": 22272,
+          "mime-type": "image/webp"
+        }
+      },
+      "source_bytes": 517299,
+      "source_width": 1920,
+      "source_height": 850
+    }
+  },
+  "docs": {
+    "datasheets/fc4036733805ec54.pdf": {
+      "file": "docs/datasheet-g125kt7-en-v1.pdf",
+      "bytes": 495430,
+      "sha256": "86dc29e0c70ce31c65eb5adbe3ed05ed72bc6dfc2331f8854c6d92dc27532c2e",
+      "original_name": "Datasheet_G125KT7_EN_V1.0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_G125KT7_EN_V1.0.pdf"
+    },
+    "datasheets/049597e2c234729d.pdf": {
+      "file": "docs/datasheet-blue-15-25-kt-m1-en-v2.pdf",
+      "bytes": 376063,
+      "sha256": "c1cfa2f99d786b193ce9eff056402194801cc7d8c5cf2b6adc828311a7d3b847",
+      "original_name": "Datasheet_BluE-(15-25)KT-M1_EN_V2.0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_BluE-15-25KT-M1_EN_V2.0.pdf"
+    },
+    "datasheets/76c0ac365093cea3.pdf": {
+      "file": "docs/datasheet-blue-3-12-kt-m1-en-v2.pdf",
+      "bytes": 317754,
+      "sha256": "2b714966df4825553a0a8d7aa884f9bc5074c45aabf3d035a6990a59af808854",
+      "original_name": "Datasheet_BluE-(3-12)KT-M1_EN_V2.0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_BluE-3-12KT-M1_EN_V2.0.pdf"
+    },
+    "datasheets/bdeff302b5dbdd6a.pdf": {
+      "file": "docs/cps-sca50-60ktl-t-eu-pv-inverter-datasheet-english-rev1.pdf",
+      "bytes": 276466,
+      "sha256": "bf5135d855ded01b58a4c8b1bcffdfda8ff3523489fcdcb84b0ef462bc5d1d48",
+      "original_name": "CPS SCA50~60KTL-T-EU PV Inverter Datasheet English_Rev1.1 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/CPS_SCA5060KTL-T-EU_PV_Inverter_Datasheet_English_Rev1.1_2.pdf"
+    },
+    "datasheets/0cc43f9bd548ad37.pdf": {
+      "file": "docs/sca100-125k-t-eu-pv-inverter-datasheet-english-rev1.pdf",
+      "bytes": 320308,
+      "sha256": "dd9a3621773e7a4453e22bdcd8900cb787e8c244e347fa106fcbd05262e9f328",
+      "original_name": "SCA100-125K-T-EU PV Inverter datasheet English_Rev1.1 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SCA100-125K-T-EU_PV_Inverter_datasheet_English_Rev1.1_1.pdf"
+    },
+    "datasheets/f0e4934c11c2bbd9.pdf": {
+      "file": "docs/doc-20251014-wa0012-251014-112921.pdf",
+      "bytes": 1661990,
+      "sha256": "a15120b4ea8cde52f7c711e8a75120c1e4e27afbb2639ed8fd3402572ac4a9f2",
+      "original_name": "DOC-20251014-WA0012_251014_112921.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/DOC-20251014-WA0012_251014_112921.pdf"
+    },
+    "datasheets/80916d94b9ff1b9d.pdf": {
+      "file": "docs/li-5-user-manual-24-08-21.pdf",
+      "bytes": 1411702,
+      "sha256": "be31bb7aba4e0569191775c986a84d90a0d4cc4410e0540db9e3a7ec4916a61e",
+      "original_name": "Li-5-User-Manual-24.08.21.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Li-5-User-Manual-24.08.21.pdf"
+    },
+    "datasheets/d9830899a62a2852.pdf": {
+      "file": "docs/luxpower-li-5-luxpower-battery.pdf",
+      "bytes": 701342,
+      "sha256": "6629bc300c042663813d5e566aae2450fd779381e43edfe6f8642ba0d6bc5afe",
+      "original_name": "Li-5.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Li-5.pdf"
+    },
+    "datasheets/fd9e69dd37c4245f.pdf": {
+      "file": "docs/15-17-20-25kw-kstar.pdf",
+      "bytes": 261120,
+      "sha256": "c16fc904a99acfb06af9483daa63e59c6880ed777b6902e18e1d4cab51aff89c",
+      "original_name": "4_6010328443193925293.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/4_6010328443193925293.pdf"
+    },
+    "datasheets/fabadd8c80ef75f7.pdf": {
+      "file": "docs/datasheet-g-50-80-kt-en-v3.pdf",
+      "bytes": 939645,
+      "sha256": "fe09e01108c3303147774fb98bf1157cab85b9111b3764423867c68246586838",
+      "original_name": "Datasheet_G(50-80)KT_EN_V3.0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_G50-80KT_EN_V3.0.pdf"
+    },
+    "datasheets/b33826ebbe1e24f6.pdf": {
+      "file": "docs/kstar-blue-g-5000d.pdf",
+      "bytes": 459210,
+      "sha256": "a705f6244c18da2484fdef3dd8cff2a57fab53c16ddccdc34edd36dd81ef8955",
+      "original_name": "Kstar- Blue-G 5000D.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Kstar-_Blue-G_5000D.pdf"
+    },
+    "datasheets/1578ad9c568d6a2c.pdf": {
+      "file": "docs/luxpower-pgem-5kw-luxpower-battery.pdf",
+      "bytes": 819473,
+      "sha256": "86c0b297a516f7ccc9f2186937b5fdd0ad453ab2e7f0404101f4dcb9dfaec5e9",
+      "original_name": "PGEM.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/PGEM.pdf"
+    },
+    "datasheets/f61dbf31d2b98b1e.pdf": {
+      "file": "docs/sna-3-6k-datasheet.pdf",
+      "bytes": 861618,
+      "sha256": "db2b05fab3515226f7db92a73ca0eac130c680fc62070e1519767571783899c9",
+      "original_name": "SNA-3-6K-Datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SNA-3-6K-Datasheet.pdf"
+    },
+    "datasheets/21b4b38356694dd0.pdf": {
+      "file": "docs/sna-12-14k-datasheet-en.pdf",
+      "bytes": 511620,
+      "sha256": "b8b346e4801cd1dd7ecfa8e5f208fa998843e856845b4f580268fd8645de0a85",
+      "original_name": "SNA-12-14K-Datasheet_EN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SNA-12-14K-Datasheet_EN.pdf"
+    },
+    "datasheets/59afd9f29d23f103.pdf": {
+      "file": "docs/sun2000-50ktl-m0.pdf",
+      "bytes": 292358,
+      "sha256": "89a363aadc0127ba99c9fb3d704dd17c82812dbe7329e9f3b6a12ee410ab92b6",
+      "original_name": "SUN2000-50KTL-M0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SUN2000-50KTL-M0.pdf"
+    },
+    "datasheets/586f89933d33790c.pdf": {
+      "file": "docs/huawei-huawei-inverter-150k.pdf",
+      "bytes": 263793,
+      "sha256": "0da4a05a464cb3fbffebd1c4c28df92e0bc2ee83d6cb4d8393a8e80737403c75",
+      "original_name": "4_5764877882635590425 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/4_5764877882635590425_1.pdf"
+    },
+    "datasheets/0129c13b2da4cd2e.pdf": {
+      "file": "docs/sun2000-100ktl-115ktl-m2-datasheet-20220609.pdf",
+      "bytes": 633089,
+      "sha256": "209bc255c7c52e8efdd85df952429327d607103eeb6ef534e05970ce76b38cb2",
+      "original_name": "SUN2000-100kTL&115kTL-M2 Datasheet(20220609) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SUN2000-100kTL115kTL-M2_Datasheet20220609_1.pdf"
+    },
+    "datasheets/5d47868c772e9f70.pdf": {
+      "file": "docs/brightsun-tosan-solar-lighting.pdf",
+      "bytes": 19705861,
+      "sha256": "e7e8d0feef673c700aae0a0e02f862aadb9990d05c7999a9716df9976f44abba",
+      "original_name": "Brightsun-Noursun high quality.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Brightsun-Noursun_high_quality.pdf"
+    },
+    "datasheets/16062264b4156712.pdf": {
+      "file": "docs/brightsun-tosan-solar-lighting-2.pdf",
+      "bytes": 673385,
+      "sha256": "dc4558a1bc3da17a797b6ca64a8e114ca344b15fbb46311824d534fcc6a169c6",
+      "original_name": "tosan.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/tosan.pdf"
+    },
+    "datasheets/a39a19398b96cdaa.pdf": {
+      "file": "docs/eco-beast-2.pdf",
+      "bytes": 431164,
+      "sha256": "7c6589683942f49642dd24e16e884b861ec4486b02422ffd9dddd5d8dee99ae7",
+      "original_name": "Eco-Beast-1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Eco-Beast-1.pdf"
+    },
+    "datasheets/3a18cbc52a1e868e.pdf": {
+      "file": "docs/axpert-vm-ii-2.pdf",
+      "bytes": 356084,
+      "sha256": "d3022984e2f28e1e5fc3c58ca496c189ef8ac27fdeccbc2ce7d21e18cd2878fa",
+      "original_name": "Axpert_VM_II.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Axpert_VM_II.pdf"
+    },
+    "datasheets/1e65fedf40d9f60d.pdf": {
+      "file": "docs/wit-4-15k-hu-datasheet-en-202412.pdf",
+      "bytes": 3464717,
+      "sha256": "766e55d4a5d481509313cb5bd7e2a9296b6936c70d9efdb4c2b52d1756fadc7a",
+      "original_name": "WIT_4-15K-HU_Datasheet_EN_202412.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/WIT_4-15K-HU_Datasheet_EN_202412.pdf"
+    },
+    "datasheets/34cc5fbf95d7ad2b.pdf": {
+      "file": "docs/deye-datasheet-three-phase-14-20kw-sgo5lp3-eu-sm2.pdf",
+      "bytes": 300015,
+      "sha256": "f5adee57ab84b4213ea2b6f672513453eb7c12f7975a3ca4d63ea19f345f3fd1",
+      "original_name": "Deye Datasheet Three Phase 14-20KW (SGO5LP3-EU-SM2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Deye_Datasheet_Three_Phase_14-20KW_SGO5LP3-EU-SM2.pdf"
+    },
+    "datasheets/3c0e2b25473b5784.pdf": {
+      "file": "docs/sun2000-115ktl-m2.pdf",
+      "bytes": 333430,
+      "sha256": "a3600ac8785936d96417d044e4f4160bc5580f9b9ee99dd7caf2b08aba48ce77",
+      "original_name": "SUN2000-115KTL-M2.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SUN2000-115KTL-M2.pdf"
+    },
+    "datasheets/dbbf3d12341a1add.pdf": {
+      "file": "docs/deye-inverter-50k-hybrid-deye.pdf",
+      "bytes": 1351386,
+      "sha256": "49ccc86f045fb690277c91c9f87ad330596a8db62da95290a788f64eb0913e84",
+      "original_name": "50 هیبرید deye ولتاژبالا سه فاز.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/50_%D9%87%DB%8C%D8%A8%D8%B1%DB%8C%D8%AF_deye_%D9%88%D9%84%D8%AA%D8%A7%DA%98%D8%A8%D8%A7%D9%84%D8%A7_%D8%B3%D9%87_%D9%81%D8%A7%D8%B2.pdf"
+    },
+    "datasheets/ef72fe1f86165926.pdf": {
+      "file": "docs/695-720wneg21c-20-en.pdf",
+      "bytes": 2793962,
+      "sha256": "99da43f9a1ff9011723eb2a95dde69f9d4acac693b02c7d9c4f8726bd8911689",
+      "original_name": "695-720wNEG21C.20_EN (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/695-720wNEG21C.20_EN_2.pdf"
+    },
+    "datasheets/1403eb4ad79b4a7d.pdf": {
+      "file": "docs/en-dhn-66y18-dg-700-725w.pdf",
+      "bytes": 3028238,
+      "sha256": "5dffed45f9bd2cca8b81f946867ab11da2e3426a7dba717cd00b451c545bc280",
+      "original_name": "EN-DHN-66Y18-DG-700~725W (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/EN-DHN-66Y18-DG-700725W_1.pdf"
+    },
+    "datasheets/49e455c6b1234291.pdf": {
+      "file": "docs/uniwatt-uniwatt-battery-pack-5kw.pdf",
+      "bytes": 647538,
+      "sha256": "14acf9bbeb4a29cecca2bc63e1a5940fc272262e4ff9ea325dd12b8f4eb68bf4",
+      "original_name": "4_5933655387105402105 (1) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/4_5933655387105402105_1_1.pdf"
+    },
+    "datasheets/bf12d0d1d68d3e02.pdf": {
+      "file": "docs/uniwatt-uniwatt-battery-pack-10kw.pdf",
+      "bytes": 642243,
+      "sha256": "f6a01c6e00bea2698196167e2cc06494c652fb527f3c970bb82a7ac5d5cb84a0",
+      "original_name": "4_5933655387105402104 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/4_5933655387105402104_1.pdf"
+    },
+    "datasheets/ab8f788a2864314d.jpg": {
+      "file": "docs/deye-deye-battery-10kw-rw-g10.jpg",
+      "bytes": 54286,
+      "sha256": "e9166447b398aa73f31b7387cc62306017992efced5a26e5a727425aeaa43579",
+      "original_name": "94057822-0ec5-45b9-bd0e-c41511d3dfc1.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/94057822-0ec5-45b9-bd0e-c41511d3dfc1.jpg"
+    },
+    "datasheets/3f324743e1992349.pdf": {
+      "file": "docs/jam66d46-695-720-lb-global-en-20241112a-250513-251019-093259.pdf",
+      "bytes": 1003869,
+      "sha256": "d50ebf04c8fcf27453dda1d3ea3b292ccf9c8d08f9111e5e0888d0ee237d4ccc",
+      "original_name": "JAM66D46 695-720 LB Global_EN_20241112A 250513_251019_093259 (1) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/JAM66D46_695-720_LB_Global_EN_20241112A_250513_251019_093259_1_1.pdf"
+    },
+    "datasheets/c2778c485efecbd1.PDF": {
+      "file": "docs/axpert-vm-ii-2.pdf",
+      "bytes": 356084,
+      "sha256": "d3022984e2f28e1e5fc3c58ca496c189ef8ac27fdeccbc2ce7d21e18cd2878fa",
+      "original_name": "Axpert_VM_II-3-5.PDF",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Axpert_VM_II-3-5.PDF"
+    },
+    "datasheets/d5812144e60b3e28.pdf": {
+      "file": "docs/marsriva-lifepo4-battery-catalog2510.pdf",
+      "bytes": 960339,
+      "sha256": "aeb264e3200c4d246d77f0d43e726b4c2e0e612f027871bfc6d73c58e1871578",
+      "original_name": "MARSRIVA LiFePO4 Battery Catalog2510 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MARSRIVA_LiFePO4_Battery_Catalog2510_2.pdf"
+    },
+    "datasheets/d6dbc31d6a3cbdbc.pdf": {
+      "file": "docs/datasheet-210r-neg19rc20-en-2024a-web-20240115-251008-113846.pdf",
+      "bytes": 903872,
+      "sha256": "fbdc686ff445813c9ce1ca9b07b5e39555e53ee3e2a256a202ad6ba7964392c1",
+      "original_name": "Datasheet_210R_NEG19RC20_EN_2024A_web_20240115_251008_113846 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_210R_NEG19RC20_EN_2024A_web_20240115_251008_113846_2.pdf"
+    },
+    "datasheets/402ab76433f9e0a7.pdf": {
+      "file": "docs/must-energy-lifepo4-battery-lp16-48100-must.pdf",
+      "bytes": 928552,
+      "sha256": "fe4bbeca49d046c3890f17b87002194059cde2b30011840f96ad22d074c9dbf4",
+      "original_name": "LP1600.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LP1600.pdf"
+    },
+    "datasheets/ec3127ea33eb3b54.pdf": {
+      "file": "docs/must-energy-lifepo4-battery-lp16-48100-must.pdf",
+      "bytes": 928552,
+      "sha256": "fe4bbeca49d046c3890f17b87002194059cde2b30011840f96ad22d074c9dbf4",
+      "original_name": "LP1600 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LP1600_1.pdf"
+    },
+    "datasheets/5f7de448472df77b.pdf": {
+      "file": "docs/15-17-20-25kw-kstar.pdf",
+      "bytes": 261120,
+      "sha256": "c16fc904a99acfb06af9483daa63e59c6880ed777b6902e18e1d4cab51aff89c",
+      "original_name": "15-17-20-25KW - KSTAR (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/15-17-20-25KW_-_KSTAR_1.pdf"
+    },
+    "datasheets/21112bc03dcf723c.pdf": {
+      "file": "docs/invt-solar-inverter-5-kw.pdf",
+      "bytes": 175054,
+      "sha256": "d7ec7237eeb619660f707ab1cfe062c65f9c0a315bc2b8bb0d07bb87c3028344",
+      "original_name": "INVT Solar Inverter 5 kw (1) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/INVT_Solar_Inverter_5_kw_1_1.pdf"
+    },
+    "datasheets/12b2f1bb4b7d85f3.pdf": {
+      "file": "docs/spf2000.pdf",
+      "bytes": 690291,
+      "sha256": "ce4d76d1d2211239a0cf038ce44a3659f81e43cf208338b32d26df5575896e0d",
+      "original_name": "SPF2000.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPF2000.pdf"
+    },
+    "datasheets/4d27ef201ee45105.pdf": {
+      "file": "docs/twmnh-66hd-610-630-30f.pdf",
+      "bytes": 2071511,
+      "sha256": "17622f57f518df9ebb2a1e0d40e1fb8a90def7d0a204eb6550bf4dbee40877a2",
+      "original_name": "TWMNH-66HD-610_630(30F) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TWMNH-66HD-610_63030F_1.pdf"
+    },
+    "datasheets/6f0513a3412e5201.pdf": {
+      "file": "docs/target-bp-50-60-nx3.pdf",
+      "bytes": 856169,
+      "sha256": "1da6d83482a1e617837e590d677ca0cdd6d72905bde2586f68f2f5719ea1bf9a",
+      "original_name": "TARGET-bp-50_60-NX3 (4) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TARGET-bp-50_60-NX3_4_1.pdf"
+    },
+    "datasheets/4222c09beb5e2c2b.pdf": {
+      "file": "docs/axpert-vm-4-ds.pdf",
+      "bytes": 599945,
+      "sha256": "c3f3c0d83441ed00c2224ce684c435a0a19d30c88cfb717913aea02f0b29cda1",
+      "original_name": "Axpert_VM 4_DS.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Axpert_VM_4_DS.pdf"
+    },
+    "datasheets/38c36ecd52c68dae.pdf": {
+      "file": "docs/mr-spf65k-lp1-tl20e-catalogue-251027-134818.pdf",
+      "bytes": 256266,
+      "sha256": "b428df0493e52e51c2dc4e8953ec1cb7d32262d38d12986ca6b33ccc6c064064",
+      "original_name": "MR-SPF65K-LP1-TL20E Catalogue_251027_134818.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MR-SPF65K-LP1-TL20E_Catalogue_251027_134818.pdf"
+    },
+    "datasheets/d0039ffd5626f08b.pdf": {
+      "file": "docs/sun2000-8-10-12-15-17-20ktl-m2.pdf",
+      "bytes": 232989,
+      "sha256": "9fb84708e34e1904118738ff4f85048702624f98dba39c8b9def2629f79e18c0",
+      "original_name": "SUN2000-8_10_12_15_17_20KTL-M2.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SUN2000-8_10_12_15_17_20KTL-M2.pdf"
+    },
+    "datasheets/58854d8f7383a3f2.pdf": {
+      "file": "docs/anern-data-sheets-2025-250922-191926.pdf",
+      "bytes": 5564733,
+      "sha256": "c879990a172bd5fc0881f03a3b25e61de56fbb667d650f2b863386991ba65317",
+      "original_name": "Anern Data Sheets 2025_250922_191926 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Anern_Data_Sheets_2025_250922_191926_1.pdf"
+    },
+    "datasheets/8e8e19206b96d066.pdf": {
+      "file": "docs/carspa-hybrid-inverter-e-catalogue-250111-142433.pdf",
+      "bytes": 3831155,
+      "sha256": "c6a032fabd249732c5d7a3db3a7176f6363d03ba0abcec914c31d23ed242dc5f",
+      "original_name": "Carspa Hybrid Inverter e-catalogue_250111_142433 (3).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Carspa_Hybrid_Inverter_e-catalogue_250111_142433_3.pdf"
+    },
+    "datasheets/65d34d4d9bf6dd4f.pdf": {
+      "file": "docs/nks35-55-240412-222112.pdf",
+      "bytes": 1272202,
+      "sha256": "8d4a808f4413372b7536da226868103f9c49a14cc7766bddf0052847d7cfa792",
+      "original_name": "NKS35,55_240412_222112.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/NKS3555_240412_222112.pdf"
+    },
+    "datasheets/4ebe4a74d4f38013.pdf": {
+      "file": "docs/tw-solar-tw-solar-590w.pdf",
+      "bytes": 854189,
+      "sha256": "f38c1a7537d18c10b7568a547f69fd27a891af67604c029b80e252e786f73c7d",
+      "original_name": "TWMND_72HD580_600WB30_28&12_新电参_0_+3%_21新标_250410_Preview_EN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TWMND_72HD580_600WB30_2812_%E6%96%B0%E7%94%B5%E5%8F%82_0_3_21%E6%96%B0%E6%A0%87_250410_Preview_EN.pdf"
+    },
+    "datasheets/e1e4af21993b4df3.PDF": {
+      "file": "docs/axpert-king-ii.pdf",
+      "bytes": 328209,
+      "sha256": "8f13e47f3ccd9afbc99b324e561ba34f224d9d737ebc1ef68c8ec34b752c9d05",
+      "original_name": "Axpert_King II-6.PDF",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Axpert_King_II-6.PDF"
+    },
+    "datasheets/ceaeb40b398a1c0e.pdf": {
+      "file": "docs/trip-hv-6-30k-datasheet.pdf",
+      "bytes": 1541292,
+      "sha256": "d8569b9d926a39e03bf59b82eb7185e9d67d36390952434383027de1c395df2c",
+      "original_name": "TriP-HV-6-30K-Datasheet (3).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TriP-HV-6-30K-Datasheet_3.pdf"
+    },
+    "datasheets/21e30e4c398d5c52.jpg": {
+      "file": "docs/ptt-solar-3-2k-ptt-solar-inverter.jpg",
+      "bytes": 163347,
+      "sha256": "ea3af35c5b9b7fbc16f2a75a55e9f312c2989fb6d1ea7e755747578d83b24dce",
+      "original_name": "2025-11-30_112026.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025-11-30_112026.jpg"
+    },
+    "datasheets/01ac8e10865ee52c.pdf": {
+      "file": "docs/ptt-solar-10k-ptt-solar-inverter.pdf",
+      "bytes": 93209,
+      "sha256": "d670b70ae22150e9ed5e55ab021be1b183201379716fb37f698a6191ec609f90",
+      "original_name": "Model.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Model.pdf"
+    },
+    "datasheets/06cebc28cc58ff02.pdf": {
+      "file": "docs/x1-boost-g4-datasheet-en.pdf",
+      "bytes": 179801,
+      "sha256": "38429c02d56093663b0106cd4df9890518867a5c160c2fd0d8d30668793f3e80",
+      "original_name": "x1-boost-g4-datasheet-en.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/x1-boost-g4-datasheet-en.pdf"
+    },
+    "datasheets/c4de4b17997f3f76.pdf": {
+      "file": "docs/x3-mic-g2-v2-3-datasheet-10kw.pdf",
+      "bytes": 1974646,
+      "sha256": "cc5e2d9c8758120fe29e21fd8422ca35f0c0d70804347eec3885ebf74ae38dc4",
+      "original_name": "X3-MIC-G2-V2.3 Datasheet 10kw (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/X3-MIC-G2-V2.3_Datasheet_10kw_2.pdf"
+    },
+    "datasheets/03c059c5b68d1e70.pdf": {
+      "file": "docs/axpert-vm-iii-twin-ds-datasheet.pdf",
+      "bytes": 1231341,
+      "sha256": "3b70cd6bf1200ba8a7ff4a94a267f23abc17e24d0ecc1e6e9d17abc70d6e51dd",
+      "original_name": "axpert_vm_iii-twin_ds-datasheet-1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/axpert_vm_iii-twin_ds-datasheet-1.pdf"
+    },
+    "datasheets/db67db89534cbe22.pdf": {
+      "file": "docs/x3-pro-g2-v2-2-datasheet-15kw-30kw.pdf",
+      "bytes": 712683,
+      "sha256": "89a390aaa2570728967fe007ad927133a3ba0c0bebdc8432d2bc81abde2d7102",
+      "original_name": "X3-PRO-G2-V2.2 Datasheet 15kw -30kw.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/X3-PRO-G2-V2.2_Datasheet_15kw_-30kw.pdf"
+    },
+    "datasheets/37e996581f96eabb.pdf": {
+      "file": "docs/jkm605-630n-66hl4m-bdv-f3-en.pdf",
+      "bytes": 533233,
+      "sha256": "b91c9421ca171a09cb1eafbd9e387ecbbb87b6629a18d953e9baf9371c3f9e6f",
+      "original_name": "JKM605-630N-66HL4M-BDV-F3-EN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/JKM605-630N-66HL4M-BDV-F3-EN.pdf"
+    },
+    "datasheets/3c74c85a8d861e10.pdf": {
+      "file": "docs/x3-mega-g2-v2-4-datasheet-50kw.pdf",
+      "bytes": 4557466,
+      "sha256": "746d39df0902134e7b9cdda3383abd79c21147d5b5c44844607875ff6feeec3c",
+      "original_name": "X3-MEGA-G2-V2.4 Datasheet 50kw.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/X3-MEGA-G2-V2.4_Datasheet_50kw.pdf"
+    },
+    "datasheets/75685eb54b0995ad.pdf": {
+      "file": "docs/x3-forth-v2-4-100kw-125kw.pdf",
+      "bytes": 602647,
+      "sha256": "eb58b9f0ba6e85fced7df1548308fd4451c4085c7e18d56048bd9790a619d1f4",
+      "original_name": "X3-FORTH-V2.4 100kw -125kw.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/X3-FORTH-V2.4_100kw_-125kw.pdf"
+    },
+    "datasheets/0516b6e468f1799a.pdf": {
+      "file": "docs/sun2000-110ktl-m0.pdf",
+      "bytes": 291206,
+      "sha256": "2b8f1f201ac456c86b6be807685aeb3165eb1c9843e7ec7ce7c9323569a8caaa",
+      "original_name": "SUN2000-110KTL-M0.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SUN2000-110KTL-M0.pdf"
+    },
+    "datasheets/806f5f4be6211cfe.pdf": {
+      "file": "docs/620w-ja-solar.pdf",
+      "bytes": 2020459,
+      "sha256": "23329fdacb68a57e844e2273eb500b89ba01805bce07e75fa25ea505dea78745",
+      "original_name": "620w ja solar.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/620w_ja_solar.pdf"
+    },
+    "datasheets/5bea379634b96ec3.jpg": {
+      "file": "docs/ptt-solar-ptt-solar-5kwh-battery.jpg",
+      "bytes": 341084,
+      "sha256": "eadc398fd43eee8864756b5a7657d0f96f90d23dfaeb5fc44fd12b07700d4b06",
+      "original_name": "511fb4395152a2d2a846080d1f34aca4.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/511fb4395152a2d2a846080d1f34aca4.jpg"
+    },
+    "datasheets/d4ccc7396da36259.jpg": {
+      "file": "docs/ptt-solar-ptt-solar-5kwh-battery-2.jpg",
+      "bytes": 373083,
+      "sha256": "bd03aa035bfba936616cc01925da66fd29309ff7bc35d1229fb715f138083130",
+      "original_name": "9d93c9aa66b718e96f4c82b819ef2bb1.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/9d93c9aa66b718e96f4c82b819ef2bb1.jpg"
+    },
+    "datasheets/d41ce023fde3ae2d.pdf": {
+      "file": "docs/voltronic-axpert-ultra-8k-11k-2.pdf",
+      "bytes": 415557,
+      "sha256": "7e5369af897e2eb0b292eefec0b9a26a85b5741494a6703f8ad278ef02de8725",
+      "original_name": "Voltronic Axpert Ultra 8K - 11K.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Voltronic_Axpert_Ultra_8K_-_11K.pdf"
+    },
+    "datasheets/0c8f6b20458c3eb1.pdf": {
+      "file": "docs/ds-20220316-sg125cx-p2-datasheet-v10-en.pdf",
+      "bytes": 362107,
+      "sha256": "d8db28e6d931e25d445c54d5972da388d9d52b695864e8ff90c5e68bc62f8d9d",
+      "original_name": "DS_20220316_SG125CX-P2_Datasheet_V10_EN (1) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/DS_20220316_SG125CX-P2_Datasheet_V10_EN_1_1.pdf"
+    },
+    "datasheets/9cc18da3b9c17436.pdf": {
+      "file": "docs/3-ssh.pdf",
+      "bytes": 328223,
+      "sha256": "89ba2d1acba3a2d2c446177322fc7d83adca698900bb91083f60d97bc6fe8238",
+      "original_name": "3 SSH (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/3_SSH_1.pdf"
+    },
+    "datasheets/70531d5a63055af2.pdf": {
+      "file": "docs/ds-20250806-sg150cx-datasheet-v7-en.pdf",
+      "bytes": 538613,
+      "sha256": "ead2e9c7f25021cac26242c0ff30b0011b8ba6e82df7f5d8e0b688285be7faf1",
+      "original_name": "ds-20250806-sg150cx-datasheet-v7-en.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/ds-20250806-sg150cx-datasheet-v7-en.pdf"
+    },
+    "datasheets/d21309b8fe9827a5.pdf": {
+      "file": "docs/3spc.pdf",
+      "bytes": 425887,
+      "sha256": "91427fdfcba72d7bc0581a35a1cc289f4c6bda3d75edf0fa5f5a7ba13b20ce4c",
+      "original_name": "3SPC (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/3SPC_1.pdf"
+    },
+    "datasheets/fa7c1c6e4c0f2bb6.pdf": {
+      "file": "docs/2spc.pdf",
+      "bytes": 272666,
+      "sha256": "dac87cf2648be4ff2498eb9408b8cd5b252af6705f5c0550f078c99f5497efbc",
+      "original_name": "2SPC (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2SPC_1.pdf"
+    },
+    "datasheets/6d99aa492e39adf1.jpg": {
+      "file": "docs/ptt-solar-pmla0505e-eco-type-movable-powerstation-51-2v100ah.jpg",
+      "bytes": 379039,
+      "sha256": "420b285e66d6c7ae37bbcaf43dce1338f3ef650f8bb38091c937096db78e5c7f",
+      "original_name": "7d362f509b6564688ed26aad053ee303.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/7d362f509b6564688ed26aad053ee303.jpg"
+    },
+    "datasheets/4eb66751aa48f68a.pdf": {
+      "file": "docs/hbp18.pdf",
+      "bytes": 1281330,
+      "sha256": "cfee70c35bec98806278c41701bac79fce9a79be4e0dbca928b701b7bac93b64",
+      "original_name": "HBP18 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/HBP18_2.pdf"
+    },
+    "datasheets/5c1be3166bd914d8.pdf": {
+      "file": "docs/695-720wneg21c-20-en.pdf",
+      "bytes": 2793962,
+      "sha256": "99da43f9a1ff9011723eb2a95dde69f9d4acac693b02c7d9c4f8726bd8911689",
+      "original_name": "Datasheet NEG21C.20_705W (2) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_NEG21C.20_705W_2_1.pdf"
+    },
+    "datasheets/0c4bd2d86a9fd1ba.pdf": {
+      "file": "docs/voltronic-axpert-ultra-8k-11k-2.pdf",
+      "bytes": 415557,
+      "sha256": "7e5369af897e2eb0b292eefec0b9a26a85b5741494a6703f8ad278ef02de8725",
+      "original_name": "Voltronic Axpert Ultra 8K - 11K.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Voltronic_Axpert_Ultra_8K_-_11K_D97Xgkl.pdf"
+    },
+    "datasheets/0845e72fa5dc7c42.pdf": {
+      "file": "docs/longi-hi-mo-7-lr8-66hgd-longi-solar-panel.pdf",
+      "bytes": 3070423,
+      "sha256": "dcfe6752f6af394102cc774d67e229796c1010f8ed9776480eb4282a2a6ca9eb",
+      "original_name": "LR8_66HGD_595_625m_v2r30_30&15框_双认证_v3_1_en2_复制 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LR8_66HGD_595_625m_v2r30_3015%E6%A1%86_%E5%8F%8C%E8%AE%A4%E8%AF%81_v3_1_en2_%E5%A4%8D%E5%88%B6_2.pdf"
+    },
+    "datasheets/da5047f6f35c63fe.pdf": {
+      "file": "docs/invt-xg100-136ktr-three-phase-on-grid-solar-inverter-catalog.pdf",
+      "bytes": 1098392,
+      "sha256": "67eb511e3764d615df1b26004897bf7cf9563a05d5c1d13f087359496edc6291",
+      "original_name": "INVT_XG100-136KTR Three Phase On-Grid Solar Inverter Catalog (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/INVT_XG100-136KTR_Three_Phase_On-Grid_Solar_Inverter_Catalog_2.pdf"
+    },
+    "datasheets/f9598a65eeff722d.pdf": {
+      "file": "docs/solarclamp-partd.pdf",
+      "bytes": 26498,
+      "sha256": "4b70370b725008ccd3cf87f0f847ca3c8b1f977187e871d65d11ac63f30e4060",
+      "original_name": "SolarClamp-PartD (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SolarClamp-PartD_2.pdf"
+    },
+    "datasheets/f826d7e4307ea97d.pdf": {
+      "file": "docs/datasheet-deye-12kw-3-phase-hybrid-inverter.pdf",
+      "bytes": 195789,
+      "sha256": "64486a12cfcc2acce98ccedb3e8cd493fe594c5b40abb2355f6dcfca37d927f2",
+      "original_name": "Datasheet Deye 12Kw 3 Phase Hybrid Inverter (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Datasheet_Deye_12Kw_3_Phase_Hybrid_Inverter_2.pdf"
+    },
+    "datasheets/27654281c7396d0f.pdf": {
+      "file": "docs/must-energy-2k-battery-must.pdf",
+      "bytes": 872289,
+      "sha256": "8bde0d14d15364fe20dea6a576929c028ba9bb8b8d627c2e2591655da4c85bc1",
+      "original_name": "LP1600 (1) (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LP1600_1_2.pdf"
+    },
+    "datasheets/82d51440779eec6e.pdf": {
+      "file": "docs/chint-5k-chint-inverter.pdf",
+      "bytes": 148281,
+      "sha256": "5618d29de3d14a2d9f7b2ce4ebef25d04e74224fad90b46913b9705645b881bd",
+      "original_name": "6454638e5cac1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/6454638e5cac1.pdf"
+    },
+    "datasheets/7fcdae4e277a9f6d.jpg": {
+      "file": "docs/ptt-solar-ptt-solar-15k-battery.jpg",
+      "bytes": 335154,
+      "sha256": "3af2d624209fd1a637eaf297a8457503439584981b4312fb7f530ed01ecaa778",
+      "original_name": "c2207bbf52d21736a8f643db9e2c732a.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/c2207bbf52d21736a8f643db9e2c732a.jpg"
+    },
+    "datasheets/7de49a5318826a98.pdf": {
+      "file": "docs/deye-25k-hybrid.pdf",
+      "bytes": 264624,
+      "sha256": "976c4ce53f144a31719509a2acef694bec21a2f7fd97235c00d1b1860ae25ff8",
+      "original_name": "deye 25k hybrid.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/deye_25k_hybrid.pdf"
+    },
+    "datasheets/37f896fe68762094.pdf": {
+      "file": "docs/solis-datasheet-s5-eo1p-4-5-k-48-global-v2-0-202406.pdf",
+      "bytes": 231749,
+      "sha256": "acfcd4ab6b00302fd6e5182846cb19363b9c0a54cacd42ff9faec7b41c822061",
+      "original_name": "Solis_datasheet_S5-EO1P(4-5)K-48_Global_V2,0_202406.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/Solis_datasheet_S5-EO1P4-5K-48_Global_V20_202406.pdf"
+    },
+    "datasheets/233ab01f5128745a.pdf": {
+      "file": "docs/eco-beast-2.pdf",
+      "bytes": 431164,
+      "sha256": "7c6589683942f49642dd24e16e884b861ec4486b02422ffd9dddd5d8dee99ae7",
+      "original_name": "Eco-Beast-1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Eco-Beast-1_58gqzlb.pdf"
+    },
+    "datasheets/311bd2754f9eb2de.pdf": {
+      "file": "docs/hlhb6piv.pdf",
+      "bytes": 13572221,
+      "sha256": "fee12969495d0a7b31ba388d539bfa494e73ce0b0557a5a1d4487b2e61312ee6",
+      "original_name": "HLHB6PIV.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/HLHB6PIV.pdf"
+    },
+    "datasheets/7ef8a2a4928dde36.pdf": {
+      "file": "docs/hlhb551f.pdf",
+      "bytes": 3822225,
+      "sha256": "b4e3b9a4fc6ec100724b840ade1dca05489a3050fb1f89316b70d4cf6eda4a95",
+      "original_name": "HLHB551F.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/HLHB551F.pdf"
+    },
+    "datasheets/12b93fd2f40e3637.pdf": {
+      "file": "docs/osda-590w-solar-panel.pdf",
+      "bytes": 3016367,
+      "sha256": "4fad9642e69705a2087a7c9ffaab0975035758b60accf92b12f12aa089fec7d9",
+      "original_name": "Osda 590w solar panel.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Osda_590w_solar_panel.pdf"
+    },
+    "datasheets/8d81316725332ffd.pdf": {
+      "file": "docs/testo-835-data-sheet.pdf",
+      "bytes": 766760,
+      "sha256": "cbc8a55a74705986e56f77b4329f9e2daf702fe1b1a962ce3f8b7deb3715a090",
+      "original_name": "testo-835-data-sheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/testo-835-data-sheet.pdf"
+    },
+    "datasheets/957c2e8956313693.pdf": {
+      "file": "docs/cfe-cfe-fn5000ab-inverter.pdf",
+      "bytes": 441086,
+      "sha256": "3c3201a96aceb71dc1a15d9a1e1c48346fba66d8b9fbd0d362fc1e359db0a99f",
+      "original_name": "CFE.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/06/CFE_OLCBmPn.pdf"
+    },
+    "datasheets/dbe1216d3c6fd96e.pdf": {
+      "file": "docs/7-5-kwh-lithium-battery-wall-mounted.pdf",
+      "bytes": 1342254,
+      "sha256": "6201bcf28418a059cf5964e7eba545a79a890a3ee0a10abd4ce117a0168dc23f",
+      "original_name": "7.5 KWH Lithium battery (Wall mounted).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/7.5_KWH_Lithium_battery_Wall_mounted.pdf"
+    },
+    "datasheets/b5aa50667b0bb58a.pdf": {
+      "file": "docs/marsriva-lifepo4-battery-catalog2510-2.pdf",
+      "bytes": 218484,
+      "sha256": "189779d11e471f46644f7278e1dc744a732cf178d94ee461357a34804c818334",
+      "original_name": "MARSRIVA LiFePO4 Battery Catalog2510 (3).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MARSRIVA_LiFePO4_Battery_Catalog2510_3.pdf"
+    },
+    "datasheets/873939d5fddc9f54.pdf": {
+      "file": "docs/mr-lfp48-100-wmd.pdf",
+      "bytes": 219928,
+      "sha256": "7ab44e7ff939c44ed9fa73a034248c1624fa509af2e23af03dff8d98dddbfba5",
+      "original_name": "MR-LFP48-100-WMD.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MR-LFP48-100-WMD.pdf"
+    },
+    "datasheets/cdbef1b20159b1ef.pdf": {
+      "file": "docs/mr-spf5k-lp1-tl20e-catalogue.pdf",
+      "bytes": 321819,
+      "sha256": "c4ff89d3927d1dcca18cc729734b119870e4f79bca9301fa60310a8e8477897a",
+      "original_name": "MR-SPF5K-LP1-TL20E Catalogue.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MR-SPF5K-LP1-TL20E_Catalogue.pdf"
+    },
+    "datasheets/1616b7429f093b92.pdf": {
+      "file": "docs/mr-spf6-5k-lp1-tl20e-catalogue.pdf",
+      "bytes": 325118,
+      "sha256": "ceb05a40202aaf797009a9f5e842bf066d8a2007cc5456c721a937c2c2c9dd2f",
+      "original_name": "MR-SPF6.5K-LP1-TL20E Catalogue (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MR-SPF6.5K-LP1-TL20E_Catalogue_1.pdf"
+    },
+    "datasheets/041dfadb62d44da0.pdf": {
+      "file": "docs/argon-4200-6200-data-sheet-expanded.pdf",
+      "bytes": 27908547,
+      "sha256": "e2a8a8e9848a9de6851a176353e825e926c9d27d3fd52859215204ce198d00ba",
+      "original_name": "Argon 4200 & 6200 - Data Sheet (Expanded).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Argon_4200__6200_-_Data_Sheet_Expanded.pdf"
+    },
+    "datasheets/a3bb08af250c98ae.pdf": {
+      "file": "docs/kaco-5kw-single-phase-nx1-series.pdf",
+      "bytes": 255678,
+      "sha256": "d6ba8645d6c4e2a9ab1b3ff454389191980fa10f1243fc4cd4bc3cd0f1320b83",
+      "original_name": "kaco 5kw single phase NX1 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_5kw_single_phase_NX1_series_APMNXHR.pdf"
+    },
+    "datasheets/9f302cfe70797fac.pdf": {
+      "file": "docs/bos-a-7-68-hv.pdf",
+      "bytes": 1211747,
+      "sha256": "50e093f71bc886cde39d8aab47a33e6e5f07cd6b214c5ac3b809a448192c4e5d",
+      "original_name": "BOS A 7.68 (HV) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/BOS_A_7.68_HV_1.pdf"
+    },
+    "datasheets/3f877ca86c32be25.pdf": {
+      "file": "docs/deye-se-f16.pdf",
+      "bytes": 3444993,
+      "sha256": "2cd0ed658bd9f97312aa09512fad1739ce1c97f27622ab1219a9178db97b5e2a",
+      "original_name": "SE-F16.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SE-F16.pdf"
+    },
+    "datasheets/efc4dbddfe40b692.pdf": {
+      "file": "docs/deye-5kw-hybrid.pdf",
+      "bytes": 249020,
+      "sha256": "a9cc52f5787b1cffe87a3d559955c88ef0055c787d29fc9ad34b37d5d66ca821",
+      "original_name": "Deye 5kw hybrid.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Deye_5kw_hybrid.pdf"
+    },
+    "datasheets/190ec954bdcd4a25.pdf": {
+      "file": "docs/hope-5-0lw-b1-datasheet-2506.pdf",
+      "bytes": 1533610,
+      "sha256": "1f0b3e01d0f428f0aa6a3ed2ef1b2796f39d585182ad309d80310e71cfbe37de",
+      "original_name": "HOPE 5.0LW-B1 Datasheet-2506 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/HOPE_5.0LW-B1_Datasheet-2506_1.pdf"
+    },
+    "datasheets/abfb83bdba752f4b.jpg": {
+      "file": "docs/8-panel.jpg",
+      "bytes": 135139,
+      "sha256": "54f4ebf1e579d8108fb7325cb217ba3f3bc2fe9203415f0d7f99627f837e5b21",
+      "original_name": "2026-06-20_202641.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2026-06-20_202641.jpg"
+    },
+    "datasheets/776d13bb80c17c39.jpg": {
+      "file": "docs/double-row-mounting-structure-10-panel.jpg",
+      "bytes": 112543,
+      "sha256": "adcf224c9e516bff44b2cf80ba2afba7de856190caa494dca4b7a17f0fe2a4fa",
+      "original_name": "Double-row mounting structure 10 PANEL.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Double-row_mounting_structure_10_PANEL.jpg"
+    },
+    "datasheets/5a00018ee2a05cd0.jpg": {
+      "file": "docs/double-row-mounting-structure-16-panel.jpg",
+      "bytes": 139416,
+      "sha256": "0f859dbf17e35df6e4a36a21dafada5e4c2957c637b191d3def275ee72dee6fc",
+      "original_name": "Double-row mounting structure 16 PANEL.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Double-row_mounting_structure_16_PANEL.jpg"
+    },
+    "datasheets/9ec33a1a2ff16d30.jpg": {
+      "file": "docs/double-row-mounting-structure-16-panel-2.jpg",
+      "bytes": 57867,
+      "sha256": "a9b17bb14ee0cfb297fbc59ce60c39183f3137000a1c6ccaad7259da28aaaaa4",
+      "original_name": "Double-row mounting structure 16 PANEL 2.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Double-row_mounting_structure_16_PANEL_2.jpg"
+    },
+    "datasheets/55a278610ccafcda.jpg": {
+      "file": "docs/double-row-mounting-structure-16-panel-3.jpg",
+      "bytes": 64522,
+      "sha256": "23f74e69733040e5cc82d8fbedeaa13bc8d6efaa9ea0c1c3c37ab840e859652e",
+      "original_name": "Double-row mounting structure 16 PANEL 3.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Double-row_mounting_structure_16_PANEL_3.jpg"
+    },
+    "datasheets/12cd7f710f7f4967.pdf": {
+      "file": "docs/kaco-10kw-three-phasw-nx3-series.pdf",
+      "bytes": 706865,
+      "sha256": "c717fdfc174e1e922cf6a6c4f9c3bb02bdbec8af9218a0fced4f3f2fb8af24a3",
+      "original_name": "kaco 10kw Three phasw NX3 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_10kw_Three_phasw_NX3_series_4nHExpH.pdf"
+    },
+    "datasheets/de7f2a181b632539.pdf": {
+      "file": "docs/growatt-growatt-wit-30k-xhu.pdf",
+      "bytes": 576986,
+      "sha256": "7c326fdfaee15e015412fe05d12f840bb2e36e2b980a1a499410f25ee1184c0c",
+      "original_name": "7016912155877646082_37451636844903.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/7016912155877646082_37451636844903.pdf"
+    },
+    "datasheets/b3d091511556973f.pdf": {
+      "file": "docs/growatt-ds-axe-30-0-60-0h-1hc-e1-eu-en-202410-en.pdf",
+      "bytes": 1125705,
+      "sha256": "72fbd489ad38e3133fed56a35e35c177a69cb2ac457b6e459cfb98f59a3f1fec",
+      "original_name": "Growatt_DS_AXE_30,0~60,0H-1HC-E1_EU_EN_202410_EN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Growatt_DS_AXE_300600H-1HC-E1_EU_EN_202410_EN.pdf"
+    },
+    "datasheets/e9b7a929a1ca9e76.pdf": {
+      "file": "docs/kstar-residential-pv-inverter-10.pdf",
+      "bytes": 2295265,
+      "sha256": "69d4572c922d7ceecc82f4f64a6f5c7d967261c9ad654d4819a1c8d2fceb7b26",
+      "original_name": "KSTAR-Residential-PV-Inverter-10.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/KSTAR-Residential-PV-Inverter-10.pdf"
+    },
+    "datasheets/b631991dc1eee0e5.jpg": {
+      "file": "docs/axpert-max-ii-duplex.jpg",
+      "bytes": 124257,
+      "sha256": "8c67c904ac3171d4bc6ccd2336914980d1dc59ebd1cb6bf605037851da45a304",
+      "original_name": "Axpert MAX II Duplex.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Axpert_MAX_II_Duplex.jpg"
+    },
+    "datasheets/b9ddcdd9be893b27.pdf": {
+      "file": "docs/axpert-max-ii-duplex-8-y-11kw.pdf",
+      "bytes": 527758,
+      "sha256": "a1555861013231d906c4d4610d3e7b484f0c7b090bebcef0607eea16ea84644e",
+      "original_name": "Axpert_MAX-II_Duplex-8-y-11kw.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Axpert_MAX-II_Duplex-8-y-11kw.pdf"
+    },
+    "datasheets/166334d6e85e3ff0.pdf": {
+      "file": "docs/afore-af5k-slp-datasheet.pdf",
+      "bytes": 596980,
+      "sha256": "8f52c1b3780e90ee168512d73e3f634e3c7c45ef8a57e6fd68ae8ed4a52336ab",
+      "original_name": "Afore AF5K-SLP Datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Afore_AF5K-SLP_Datasheet.pdf"
+    },
+    "datasheets/bc0133c138d6ec92.pdf": {
+      "file": "docs/afore-af6k.pdf",
+      "bytes": 84946,
+      "sha256": "e4561ec37d4a3cf772b154567ebf009fa6c06c3b485cb424c07cceb8076bd4eb",
+      "original_name": "Afore AF6k.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Afore_AF6k.pdf"
+    },
+    "datasheets/3e99d30bace8c8dc.pdf": {
+      "file": "docs/single-phase-hybrid-storage-inverter-8-12kw.pdf",
+      "bytes": 2477358,
+      "sha256": "cb421addd9272f309351587efe877b1219506c57e0506bde69e560671e9a5ee9",
+      "original_name": "Single-Phase-Hybrid-Storage-Inverter-8-12kW.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Single-Phase-Hybrid-Storage-Inverter-8-12kW.pdf"
+    },
+    "datasheets/6d85d10d149d9637.pdf": {
+      "file": "docs/spf-6000-es-plus-datasheet-en-202211.pdf",
+      "bytes": 1255158,
+      "sha256": "725ed7db5f69539199fa9ab3a8325c5f8a1b0096473d7517654948d1b0c840c5",
+      "original_name": "SPF_6000_ES_Plus_Datasheet_EN_202211.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPF_6000_ES_Plus_Datasheet_EN_202211.pdf"
+    },
+    "datasheets/43d2376270d8e77e.pdf": {
+      "file": "docs/kaco-10kw-three-phasw-nx3-series.pdf",
+      "bytes": 706865,
+      "sha256": "c717fdfc174e1e922cf6a6c4f9c3bb02bdbec8af9218a0fced4f3f2fb8af24a3",
+      "original_name": "kaco 15kw Three phasw NX3 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_15kw_Three_phasw_NX3_series_e26edNM.pdf"
+    },
+    "datasheets/6843f5e2d773f95b.pdf": {
+      "file": "docs/af10k-mth.pdf",
+      "bytes": 3338409,
+      "sha256": "0bc91a03e937d8b595491f8a8a6d009d86d2b72a05b00e7a2d4d30b4b143f6f4",
+      "original_name": "AF10K-MTH.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/AF10K-MTH.pdf"
+    },
+    "datasheets/65e6208d49ffcff7.pdf": {
+      "file": "docs/afore-af30k-th.pdf",
+      "bytes": 2013873,
+      "sha256": "67422ee4ac3475a90b529aa4950d94a0c8e9dd0bc67cad3ca56a7c2b35214737",
+      "original_name": "1-24091215405TQ1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/1-24091215405TQ1.pdf"
+    },
+    "datasheets/365760ac8d960c85.pdf": {
+      "file": "docs/afore-af50k-th.pdf",
+      "bytes": 1880432,
+      "sha256": "98339d8d4e88177a9b8f25830287a3799cd5ca0294a1c0f15a9b37216bbd5824",
+      "original_name": "1-24091215404H441.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/1-24091215404H441.pdf"
+    },
+    "datasheets/8b80e7a8eba38061.pdf": {
+      "file": "docs/twmnf-66hd705-725w-b33-29-20.pdf",
+      "bytes": 4633898,
+      "sha256": "a77770c2a2637064cb47e003afd168b5bfdc69939754f59464625be4344e748a",
+      "original_name": "TWMNF-66HD705-725W-B33-29-20.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TWMNF-66HD705-725W-B33-29-20.pdf"
+    },
+    "datasheets/9114fcdeceebe04a.pdf": {
+      "file": "docs/lv-bat-w10-24da-datasheet3.pdf",
+      "bytes": 3333278,
+      "sha256": "efa4140b060eecffb8fd7a1300e45a4f5d323e1da6ecacce8e28d0de70accac4",
+      "original_name": "LV-BAT-W10.24Da-Datasheet3.2.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LV-BAT-W10.24Da-Datasheet3.2.pdf"
+    },
+    "datasheets/d185f33f36088b6f.pdf": {
+      "file": "docs/lv-bat-w5-12da-datasheet3.pdf",
+      "bytes": 1826438,
+      "sha256": "dcd6d6b0128f3fd63d0535ec0d9bb8f984b38cfee51db7e5538f90aeb184fd19",
+      "original_name": "LV-BAT-W5.12Da-Datasheet3.1-1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/LV-BAT-W5.12Da-Datasheet3.1-1.pdf"
+    },
+    "datasheets/a4b1c833f94bcc6a.pdf": {
+      "file": "docs/kaco-10kw-three-phasw-nx3-series.pdf",
+      "bytes": 706865,
+      "sha256": "c717fdfc174e1e922cf6a6c4f9c3bb02bdbec8af9218a0fced4f3f2fb8af24a3",
+      "original_name": "kaco 20kw Three phasw NX3 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_20kw_Three_phasw_NX3_series_YzlgQDu.pdf"
+    },
+    "datasheets/be6f11dca1b074d2.pdf": {
+      "file": "docs/w16-e5-datasheet.pdf",
+      "bytes": 1376310,
+      "sha256": "867aacceabdf5fe2787114a1aa1d8cd7a99f2562d98e672a794ac4fdf1b730cf",
+      "original_name": "W16-E5 datasheet 1.0 (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/W16-E5_datasheet_1.0_2.pdf"
+    },
+    "datasheets/d3d88bcb60f192aa.pdf": {
+      "file": "docs/lv-top-sun.pdf",
+      "bytes": 4851079,
+      "sha256": "ada1db8a0218e5a200f607d698a0d4b62b6b5d36d816d8f74916737f345469fd",
+      "original_name": "Lv top sun (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Lv_top_sun_2.pdf"
+    },
+    "datasheets/2e5227cbfcd44cd8.pdf": {
+      "file": "docs/spe-8000-12000-es-datasheet-en-202409.pdf",
+      "bytes": 686618,
+      "sha256": "833176018ea70604e274fc7c72de3e280e9ca715068f329fd1df9c42b5af8045",
+      "original_name": "SPE_8000-12000_ES_DataSheet_EN_202409 (2) (2).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPE_8000-12000_ES_DataSheet_EN_202409_2_2.pdf"
+    },
+    "datasheets/8e6f5d5e2ddf4452.jpg": {
+      "file": "docs/go-green-go-green-pack.jpg",
+      "bytes": 101527,
+      "sha256": "588c3bc711b37d73badd4449695a081cd2b66f63e2aa9cb05a4e0e66132f99ef",
+      "original_name": "photo_2026-07-01_20-52-31.jpg",
+      "source_url": "https://cdn.noursun.com/doc-uploads/photo_2026-07-01_20-52-31.jpg"
+    },
+    "datasheets/4859b69e2d6c6884.pdf": {
+      "file": "docs/715w-panel.pdf",
+      "bytes": 2359190,
+      "sha256": "9a003d4b68c75e157c0bca7206af529ff08f638af43bf75e34d799c725d92850",
+      "original_name": "715w panel.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/715w_panel.pdf"
+    },
+    "datasheets/78174aa8b8c7081d.pdf": {
+      "file": "docs/infinity-1000-pro-datasheet.pdf",
+      "bytes": 832350,
+      "sha256": "33d394a5f86faf95a60ba8a93cfbc489739314c10749e18766dd56e2c0140e09",
+      "original_name": "INFINITY 1000 Pro_Datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/INFINITY_1000_Pro_Datasheet.pdf"
+    },
+    "datasheets/6d50f0b05aed248a.pdf": {
+      "file": "docs/datasheet-se-f5se-f5plusse-f12se-f16-sun-3-3-6-5-6k-og01lp1-eu-am2-20250520-en.pdf",
+      "bytes": 116982,
+      "sha256": "82f0880447503f995750f39f7917b07f0c73ecd496495f3ac50fa19d72f49a46",
+      "original_name": "datasheet_se-f5se-f5plusse-f12se-f16+sun-3-3.6-5-6k-og01lp1-eu-am2_20250520_en.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/datasheet_se-f5se-f5plusse-f12se-f16sun-3-3.6-5-6k-og01lp1-eu-am2_20250520_en.pdf"
+    },
+    "datasheets/dac48c56fc9bedb1.pdf": {
+      "file": "docs/kaco-50kw-three-phase-xl-tl3-series.pdf",
+      "bytes": 326434,
+      "sha256": "69ddb142a3ef615269445ae8ac979cfd8497b5c16c4bb1ca7250f1eb9961ec5c",
+      "original_name": "kaco 50kw Three phase XL-TL3 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_50kw_Three_phase_XL-TL3_series.pdf"
+    },
+    "datasheets/2a69f6900fabc9cd.pdf": {
+      "file": "docs/must-energy-hbp1900.pdf",
+      "bytes": 2453035,
+      "sha256": "b338b270eb44da7d536fd797c8b58754d8c03504d49c97239650f5217d696e3b",
+      "original_name": "AQPB6qRAAIkttM_V_9wD_Tse_iURNd7aaVZGbBXMbQY4S18JDfjGg5VB4i7FMN_.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/AQPB6qRAAIkttM_V_9wD_Tse_iURNd7aaVZGbBXMbQY4S18JDfjGg5VB4i7FMN_.pdf"
+    },
+    "datasheets/2809c08bf691d8b5.pdf": {
+      "file": "docs/invt-xg125-ktr-pro-three-phase-on-grid-solar-inverter-catalog.pdf",
+      "bytes": 846716,
+      "sha256": "f8fdcf25e49caa642baf24a729894cb4c8ed189a5ad3a122d30c5dec09320662",
+      "original_name": "INVT_XG125_KTR_PRO_Three_Phase_On_Grid_Solar_Inverter_Catalog.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/INVT_XG125_KTR_PRO_Three_Phase_On_Grid_Solar_Inverter_Catalog.pdf"
+    },
+    "datasheets/0d4b7c2d0265cde4.pdf": {
+      "file": "docs/growatt-growatt-wit-30k-xhu.pdf",
+      "bytes": 576986,
+      "sha256": "7c326fdfaee15e015412fe05d12f840bb2e36e2b980a1a499410f25ee1184c0c",
+      "original_name": "7016912155877646082_37451636844903 (2) (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/7016912155877646082_37451636844903_2_1.pdf"
+    },
+    "datasheets/81f3e04bf8b0e621.pdf": {
+      "file": "docs/sungrow-sg20-p2-cn.pdf",
+      "bytes": 445090,
+      "sha256": "0d21969fccc18e212ffc54478c3fc605b4ac866eddb6a636c68be0ba4c42a4a6",
+      "original_name": "DS_20240516_SG20-25T-P2-CN_产品单页_V2_CN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/DS_20240516_SG20-25T-P2-CN_%E4%BA%A7%E5%93%81%E5%8D%95%E9%A1%B5_V2_CN.pdf"
+    },
+    "datasheets/e8749f1aae6f6f91.pdf": {
+      "file": "docs/huawei-sun2000-330ktl.pdf",
+      "bytes": 356336,
+      "sha256": "fa79837a90fa6a4d71304d4c1721795bed447b37712a44d86885a4a85464b601",
+      "original_name": "دیتاشیت هواوی 330 ;dg,,hj.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/%D8%AF%DB%8C%D8%AA%D8%A7%D8%B4%DB%8C%D8%AA_%D9%87%D9%88%D8%A7%D9%88%DB%8C_330_dghj.pdf"
+    },
+    "datasheets/5526df6409d74113.pdf": {
+      "file": "docs/ip21-hybrid-on-off-grid-solar-inverter.pdf",
+      "bytes": 1098004,
+      "sha256": "10537db9af719caa506e5e884390ac8363edebf426c54213c595b7a4c3a629c2",
+      "original_name": "IP21 Hybrid ON & Off grid solar inverter.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/IP21_Hybrid_ON__Off_grid_solar_inverter.pdf"
+    },
+    "datasheets/b3e9d90a5241fb66.pdf": {
+      "file": "docs/kaco-kaco-100kw-three-phase-nx3-series.pdf",
+      "bytes": 7354787,
+      "sha256": "409c28f55bca024185910e9600d7cd0407aa8b37f73238b161faa96ede0dc6a9",
+      "original_name": "BR-bp-100-125-NX3-en.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/BR-bp-100-125-NX3-en.pdf"
+    },
+    "datasheets/ee8a7225e5a9af27.pdf": {
+      "file": "docs/max100-xlv.pdf",
+      "bytes": 1310584,
+      "sha256": "0b101fe4bf010ec4045b9ba2b2439e3d1d83df9f5157c4de3417d7542fa5cf65",
+      "original_name": "MAX100-XLV.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MAX100-XLV.pdf"
+    },
+    "datasheets/f5fb29eb3cec5a02.pdf": {
+      "file": "docs/max-320-350k-x-datasheet.pdf",
+      "bytes": 2465965,
+      "sha256": "8404871b6deb06da822692c65f034872cc09b4e7725b711ebf5b5778c76d9c01",
+      "original_name": "MAX_320-350K-X_Datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/MAX_320-350K-X_Datasheet.pdf"
+    },
+    "datasheets/960c5bcc16336f35.pdf": {
+      "file": "docs/kaco-kaco-100kw-three-phase-nx3-series.pdf",
+      "bytes": 7354787,
+      "sha256": "409c28f55bca024185910e9600d7cd0407aa8b37f73238b161faa96ede0dc6a9",
+      "original_name": "BR-bp-100-125-NX3-en.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/BR-bp-100-125-NX3-en_T2u1Kdz.pdf"
+    },
+    "datasheets/17b5c9892f279740.pdf": {
+      "file": "docs/kaco-105kw-three-phase-tl3-series.pdf",
+      "bytes": 934478,
+      "sha256": "bd86738382db399174576d244779619553c26353cbbf4896cbec6c2df13d670d",
+      "original_name": "kaco 105kw Three phase TL3 series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/13/kaco_105kw_Three_phase_TL3_series.pdf"
+    },
+    "datasheets/b83bfb143c4d3a4c.pdf": {
+      "file": "docs/canadian-solar-585-w-datasheet.pdf",
+      "bytes": 1059865,
+      "sha256": "0d97c775f383eb69a89b223813100c2feb63740bb2692f6b05f4ce8da2cc7696",
+      "original_name": "canadian solar 590w.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/canadian_solar_590w.pdf"
+    },
+    "datasheets/fa99e6bac9a9d3d9.pdf": {
+      "file": "docs/solis-datasheet-s6-gr1p-2-5-6-k-s-ind-v1-2-2023-04.pdf",
+      "bytes": 327750,
+      "sha256": "f8921a6776798ff7eee01edeb6e7539ac6035aab8ce501756d3b47b029c802b6",
+      "original_name": "Solis_datasheet_S6-GR1P(2,5-6)K-S_IND_V1,2_2023_04.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_S6-GR1P25-6K-S_IND_V12_2023_04.pdf"
+    },
+    "datasheets/c11284c4a88d8354.pdf": {
+      "file": "docs/canadian-solar-585-w-datasheet.pdf",
+      "bytes": 1059865,
+      "sha256": "0d97c775f383eb69a89b223813100c2feb63740bb2692f6b05f4ce8da2cc7696",
+      "original_name": "canadian solar 585 w datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/canadian_solar_585_w_datasheet.pdf"
+    },
+    "datasheets/faea591be68f5898.pdf": {
+      "file": "docs/canadian-solar-545w-datasheet.pdf",
+      "bytes": 672021,
+      "sha256": "e165a2c61e7957b5791c76f7ae39914d460c4417d404c05b3d3a5af7c46cef8e",
+      "original_name": "canadian solar 545w datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/canadian_solar_545w_datasheet.pdf"
+    },
+    "datasheets/984ef20c404e4cac.pdf": {
+      "file": "docs/cs-datasheet-hihero-hjt-cs7-66hb-v1-3-en-710.pdf",
+      "bytes": 1320989,
+      "sha256": "d00ba16358c67950f36bc3a915620555afa93becb5712193196675c103033af2",
+      "original_name": "CS-Datasheet-HiHero-HJT_CS7-66HB_v1.3_EN-710.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/04/10/CS-Datasheet-HiHero-HJT_CS7-66HB_v1.3_EN-710.pdf"
+    },
+    "datasheets/32f570d5581c9ef7.pdf": {
+      "file": "docs/canadian-solar660w-datasheet.pdf",
+      "bytes": 1025325,
+      "sha256": "c469ee5f3cac98f67bc606aeadf2ab215c3bca02d4693adf65eaee2987a1e7f7",
+      "original_name": "canadian solar660w datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/canadian_solar660w_datasheet.pdf"
+    },
+    "datasheets/ef5fb2c977ac62e1.pdf": {
+      "file": "docs/canadian-solar-710-w-datasheet.pdf",
+      "bytes": 363743,
+      "sha256": "d6d39ef870abe6d869303439ddfd22ccfb5407276a9b9519091e0d77d9fc779a",
+      "original_name": "canadian solar 710 w datasheet.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/canadian_solar_710_w_datasheet.pdf"
+    },
+    "datasheets/255d8b4278299923.pdf": {
+      "file": "docs/trina-solar-trina-solar-710w-n-type-i-topcon-bifacial.pdf",
+      "bytes": 2763357,
+      "sha256": "c8a0cfd65cafe0d33b66ede27b2a3f3faead78b081613bd522e8c677a600420f",
+      "original_name": "Datasheet690-710W_Trina.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/Datasheet690-710W_Trina.pdf"
+    },
+    "datasheets/3f113bb9544aca62.pdf": {
+      "file": "docs/jetion-solar270-w.pdf",
+      "bytes": 942167,
+      "sha256": "68b46a082f23883fe04936d86f555ce2b71bf9086b2e00c19cac7d9a17e7aaf2",
+      "original_name": "jetion solar270 w.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/18/jetion_solar270_w.pdf"
+    },
+    "datasheets/330c2518421809ea.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/28/Brightsun-Noursun.pdf"
+    },
+    "datasheets/038e4a0d89ed15b4.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/28/Brightsun-Noursun_VtHWS6t.pdf"
+    },
+    "datasheets/aba03d7a99cd83a9.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/28/Brightsun-Noursun_1ofDTuN.pdf"
+    },
+    "datasheets/13605fd16e79a51e.pdf": {
+      "file": "docs/solis-datasheet-s5-gr3p-5-10-k-lv-global-v2-5-202409.pdf",
+      "bytes": 200111,
+      "sha256": "03b25f646890bf51d2ce2552c04e58ca81defc3657c5322e8b3a0f53fbaacd77",
+      "original_name": "Solis_datasheet_S5-GR3P(5-10)K-LV_Global_V2,5_202409.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_S5-GR3P5-10K-LV_Global_V25_202409.pdf"
+    },
+    "datasheets/5c1055856400fcf1.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/29/Brightsun-Noursun.pdf"
+    },
+    "datasheets/d876be1a920c4b51.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/29/Brightsun-Noursun_P11lszI.pdf"
+    },
+    "datasheets/ce2396d8699891c0.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/29/Brightsun-Noursun_g0K9Tmw.pdf"
+    },
+    "datasheets/8609bd47f69b5d0b.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/29/Brightsun-Noursun_2mlTwRJ.pdf"
+    },
+    "datasheets/108011c091b10bd4.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/12/31/Brightsun-Noursun.pdf"
+    },
+    "datasheets/164b05a223c65614.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/Brightsun-Noursun.pdf"
+    },
+    "datasheets/4b39fe986023b1d8.pdf": {
+      "file": "docs/brightsun-azad-solar-lighting.pdf",
+      "bytes": 4828930,
+      "sha256": "807d0136e34caa9911624a5f66c3b79b9445772cbbb1f2f8e7657024c58dd184",
+      "original_name": "Brightsun-Noursun.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/Brightsun-Noursun_Hm9cHez.pdf"
+    },
+    "datasheets/aca5a0de66ec4211.pdf": {
+      "file": "docs/brightsun-super-plus-solar-lighting.pdf",
+      "bytes": 3415817,
+      "sha256": "e4656e6056abb3ad55126e34872ddeefc0baeb2f7a4dd11713bc811d157cb439",
+      "original_name": "پروژکتور خورشیدی مدل Super Pulse.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/%D9%BE%D8%B1%D9%88%DA%98%DA%A9%D8%AA%D9%88%D8%B1_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C_%D9%85%D8%AF%D9%84_Super_Pulse.pdf"
+    },
+    "datasheets/69c04537a59f3177.pdf": {
+      "file": "docs/brightsun-jet-plus-pro-solar-lighting.pdf",
+      "bytes": 3077189,
+      "sha256": "a41bc0db05fe05954cb95417e78ce90942669972da7490d3721b9cba13b22a25",
+      "original_name": "روشنایی خورشیدیJet plus pro.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/%D8%B1%D9%88%D8%B4%D9%86%D8%A7%DB%8C%DB%8C_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8CJet_plus_pro.pdf"
+    },
+    "datasheets/f90f76898775d12b.pdf": {
+      "file": "docs/solis-datasheet-solis-15-23-k-lv-5g-eur-v1-4-2021-06.pdf",
+      "bytes": 618480,
+      "sha256": "bc9c1982fb43f5249c098143cb251c2de4da3c67ced19268359c1b39463df6ef",
+      "original_name": "Solis_datasheet_Solis-(15-23)K-LV-5G_EUR_V1,4_2021_06.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_Solis-15-23K-LV-5G_EUR_V14_2021_06.pdf"
+    },
+    "datasheets/fa0a58006768b19f.pdf": {
+      "file": "docs/brightsun-beetles-solar-lighting.pdf",
+      "bytes": 2583789,
+      "sha256": "0634197bc95578fb4261de3c6366f0b4ca1c451f5087134c5a38068f094f6890",
+      "original_name": "روشنایی خورشیدی باغی مدل بیتل.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/%D8%B1%D9%88%D8%B4%D9%86%D8%A7%DB%8C%DB%8C_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C_%D8%A8%D8%A7%D8%BA%DB%8C_%D9%85%D8%AF%D9%84_%D8%A8%DB%8C%D8%AA%D9%84.pdf"
+    },
+    "datasheets/a645c023d4e2e1b3.pdf": {
+      "file": "docs/brightsun-new-jet-plus-solar-lighting.pdf",
+      "bytes": 6704684,
+      "sha256": "e696e63b0b244eeaff8d0fe6a256b87fd864ec26fc581e82f22805b43e9590a6",
+      "original_name": "روشنایی خورشیدی خیابانی- محوطه ای New Jet Plus.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/%D8%B1%D9%88%D8%B4%D9%86%D8%A7%DB%8C%DB%8C_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C_%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DB%8C-_%D9%85%D8%AD%D9%88%D8%B7%D9%87_%D8%A7%DB%8C_New_Jet_Plus.pdf"
+    },
+    "datasheets/e36b3ad155923794.pdf": {
+      "file": "docs/cferesidential-ess5100s-datasheet-rev1.pdf",
+      "bytes": 189925,
+      "sha256": "1930932f2925ad1642a48df8f9d9cc963398124bae5625e34d25f88e7f537c1b",
+      "original_name": "CFEResidential-ESS5100S-Datasheet-Rev1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/10/CFEResidential-ESS5100S-Datasheet-Rev1.pdf"
+    },
+    "datasheets/d66e43c94ac9a4b5.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree.pdf"
+    },
+    "datasheets/90138ee7abbbca35.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_z3a0R7Y.pdf"
+    },
+    "datasheets/522df5978cc558ed.pdf": {
+      "file": "docs/dc-spd.pdf",
+      "bytes": 20420316,
+      "sha256": "69d6eb86d9eb0f932fea3b08d3a4ae0750c582ea8dd26dabb1ceaf8086e00c1b",
+      "original_name": "DC-SPD.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/DC-SPD.pdf"
+    },
+    "datasheets/a3093919b8362824.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_r3rVLny.pdf"
+    },
+    "datasheets/e273ab972d87b9fd.pdf": {
+      "file": "docs/dc-circuit-breaker.pdf",
+      "bytes": 43876688,
+      "sha256": "d6e6d94f84d934fb01c886cde1b4ca5cc184d971e92810dbf6fb8469b64f1d43",
+      "original_name": "dc-circuit-breaker.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/dc-circuit-breaker.pdf"
+    },
+    "datasheets/b7c4cfc14db31502.pdf": {
+      "file": "docs/ac-circuit-breaker.pdf",
+      "bytes": 37988678,
+      "sha256": "076d07cdfc4a23279baa05abf25e0ac54287b08183805ea9528815cccd02f7ff",
+      "original_name": "ac circuit breaker.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/ac_circuit_breaker.pdf"
+    },
+    "datasheets/e70a2f95fce2b614.pdf": {
+      "file": "docs/solis-datasheet-solis-25-50-k-5g-eur-v1-4-2021-06.pdf",
+      "bytes": 590575,
+      "sha256": "16bcd447b205af2238bfbd554c5b7c099840542db7a743f66fbf088466886d63",
+      "original_name": "Solis_datasheet_Solis-(25-50)K-5G_EUR_V1,4_2021_06.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_Solis-25-50K-5G_EUR_V14_2021_06.pdf"
+    },
+    "datasheets/30e3c86c0c1a987e.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_KcTzZ6o.pdf"
+    },
+    "datasheets/b448d2e08439b755.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_fzhZbJv.pdf"
+    },
+    "datasheets/d9b455623c7db352.pdf": {
+      "file": "docs/suntree-2.pdf",
+      "bytes": 5145675,
+      "sha256": "1c67225b6cbf4d7eed50d8b7a5c9f32dac75eef0a2d16fc9a2341f05b2541d04",
+      "original_name": "Suntree.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_dVadOaC.pdf"
+    },
+    "datasheets/c02402da1fdb2386.pdf": {
+      "file": "docs/dc-isolation-switches-series.pdf",
+      "bytes": 18926552,
+      "sha256": "91594fa5eeaaf3ce42f829c809f5a87e4ac501bba7962c881b0af0a70d7e799a",
+      "original_name": "DC-ISOLATION-SWITCHES-Series.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/DC-ISOLATION-SWITCHES-Series.pdf"
+    },
+    "datasheets/f30a3bcc87b4d16c.pdf": {
+      "file": "docs/suntree-offgrid-hybrid-2022.pdf",
+      "bytes": 9090273,
+      "sha256": "65421e1b4e74a316afc76a06007287bbaad326f8fd614183210c4a4e6db6f3f8",
+      "original_name": "Suntree Offgrid-Hybrid - 2022.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Suntree_Offgrid-Hybrid_-_2022_DeVEp1L.pdf"
+    },
+    "datasheets/c96e5f5fdbcca81f.pdf": {
+      "file": "docs/test-sheet-1x4-solar-ti-cu-xlpo-xlpo-2.pdf",
+      "bytes": 378075,
+      "sha256": "74b0bfca79abd8e3a335a19bb995282756a70994c4c5a452de0c5d388c2a0231",
+      "original_name": "Test Sheet - 1x4 - Solar - Ti Cu-XLPO-XLPO.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Test_Sheet_-_1x4_-_Solar_-_Ti_Cu-XLPO-XLPO.pdf"
+    },
+    "datasheets/ad612c6ca4ec8af1.pdf": {
+      "file": "docs/test-sheet-1x4-solar-ti-cu-xlpo-xlpo-2.pdf",
+      "bytes": 378075,
+      "sha256": "74b0bfca79abd8e3a335a19bb995282756a70994c4c5a452de0c5d388c2a0231",
+      "original_name": "Test Sheet - 1x4 - Solar - Ti Cu-XLPO-XLPO.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Test_Sheet_-_1x4_-_Solar_-_Ti_Cu-XLPO-XLPO_pKAuaRq.pdf"
+    },
+    "datasheets/a25accbca2158158.pdf": {
+      "file": "docs/cable-brochure-2.pdf",
+      "bytes": 330757,
+      "sha256": "693bb69928b069b6d7d287f55d44d81f1bd8d963a68e0eb112444da26eb4f1af",
+      "original_name": "Cable brochure.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Cable_brochure.pdf"
+    },
+    "datasheets/c15aa165ebe0d64a.pdf": {
+      "file": "docs/cable-brochure-2.pdf",
+      "bytes": 330757,
+      "sha256": "693bb69928b069b6d7d287f55d44d81f1bd8d963a68e0eb112444da26eb4f1af",
+      "original_name": "Cable brochure.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Cable_brochure_P6RtxVU.pdf"
+    },
+    "datasheets/bd537f8ea9b585d1.pdf": {
+      "file": "docs/solis-datasheet-s5-gc-25-50-k-ind-v2-1-202409.pdf",
+      "bytes": 246260,
+      "sha256": "0b956cf08b162bedc982d95557655166c9589094d9fcf1a39ae8d7add7b6ea69",
+      "original_name": "Solis_datasheet_S5-GC(25-50)K_IND_V2,1_202409.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_S5-GC25-50K_IND_V21_202409.pdf"
+    },
+    "datasheets/340122d71ecaa13b.pdf": {
+      "file": "docs/solis-datasheet-s3-wifi-st-usa-v1-3-2024-04.pdf",
+      "bytes": 837595,
+      "sha256": "268c35e260c3ecdc041a00627489f16c281bdee8a086bd993783a173bf9bc0f8",
+      "original_name": "Solis_datasheet_S3-WiFi-ST_USA_V1,3_2024_04.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Solis_datasheet_S3-WiFi-ST_USA_V13_2024_04.pdf"
+    },
+    "datasheets/a3556b17ed34a8d3.pdf": {
+      "file": "docs/solis-datasheet-s2-wl-st-usa-v2-1-202410.pdf",
+      "bytes": 763976,
+      "sha256": "bbae9dcc23f8907582838a04f7e81aacec7de6cecd6521926d693aada3d40106",
+      "original_name": "Solis_datasheet_S2-WL-ST_USA_V2,1_202410.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/01/17/Solis_datasheet_S2-WL-ST_USA_V21_202410.pdf"
+    },
+    "datasheets/c2c8ec30933771d7.pdf": {
+      "file": "docs/solis-datasheet-s6-gc-80-125-k-global.pdf",
+      "bytes": 575549,
+      "sha256": "7ddd647ff8606f4ec69709b18efb5008c7f0b86f533d87d20d77efdb551f6234",
+      "original_name": "Solis_datasheet_S6-GC(80-125)K_Global.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/03/07/Solis_datasheet_S6-GC80-125K_Global.pdf"
+    },
+    "datasheets/bae8d7ef77728bc8.pdf": {
+      "file": "docs/cs-datasheet-topbihiku6-cs6-2-66tb-v1-2-en.pdf",
+      "bytes": 1418065,
+      "sha256": "698b23d4115e1f2d8b39887d729de7a16d503016550ca9d05a4af0ab7ebf06d7",
+      "original_name": "CS-Datasheet-TOPBiHiKu6_CS6.2-66TB_v1.2_EN (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/CS-Datasheet-TOPBiHiKu6_CS6.2-66TB_v1.2_EN_1.pdf"
+    },
+    "datasheets/51911592fd7db133.pdf": {
+      "file": "docs/335w-jetion.pdf",
+      "bytes": 1039836,
+      "sha256": "1761d210abda1bbe9874b7ff3108eb3b80f16f0fdb792fa149246dc86e88c813",
+      "original_name": "335W Jetion.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/03/07/335W_Jetion.pdf"
+    },
+    "datasheets/aa308308ce7465fe.pdf": {
+      "file": "docs/cfe-2560s-pro.pdf",
+      "bytes": 678966,
+      "sha256": "c405c47010b816ecaddaf950a3197c48ea2d174a04508662dba46c0a7c0ba6ec",
+      "original_name": "CFE-2560S PRO.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/22/CFE-2560S_PRO.pdf"
+    },
+    "datasheets/b32a2421ea113c1e.pdf": {
+      "file": "docs/solis-datasheet-s5-gc-50-60-k-gbr-v1-7-202409.pdf",
+      "bytes": 180215,
+      "sha256": "bc7cb42b8dc74f1ffbbcc4a4cd1773235cadb3557f1f573fca0d22acfd1a06da",
+      "original_name": "Solis_datasheet_S5-GC(50-60)K_GBR_V1,7_202409.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_S5-GC50-60K_GBR_V17_202409.pdf"
+    },
+    "datasheets/a6dcb11f889fe63a.pdf": {
+      "file": "docs/cs-datasheet-hiku7-cs7n-ms-v2-4-au650-660-665-2.pdf",
+      "bytes": 930638,
+      "sha256": "475bd5cf7fd01670d3e3ebfc205f7f2a93f757ce7714fc006ceaa52d1f8632c4",
+      "original_name": "CS-Datasheet-HiKu7_CS7N-MS_v2.4_AU650-660-665.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/04/18/CS-Datasheet-HiKu7_CS7N-MS_v2.4_AU650-660-665.pdf"
+    },
+    "datasheets/ab3b4d8948255988.pdf": {
+      "file": "docs/cs-datasheet-hiku7-cs7n-ms-v2-4-au650-660-665-2.pdf",
+      "bytes": 930638,
+      "sha256": "475bd5cf7fd01670d3e3ebfc205f7f2a93f757ce7714fc006ceaa52d1f8632c4",
+      "original_name": "CS-Datasheet-HiKu7_CS7N-MS_v2.4_AU650-660-665.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/04/18/CS-Datasheet-HiKu7_CS7N-MS_v2.4_AU650-660-665_ubnbkxN.pdf"
+    },
+    "datasheets/56564053aeed8d34.pdf": {
+      "file": "docs/solis-datasheet-s6-gc3p150k07-nv-nd-mys-v1-7-202410.pdf",
+      "bytes": 231428,
+      "sha256": "86d80ab58cbd8a893c96e9a178e150a0958af46449d1eb7adbbab15973225036",
+      "original_name": "Solis_datasheet_S6-GC3P150K07-NV-ND_MYS_V1,7_202410.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_datasheet_S6-GC3P150K07-NV-ND_MYS_V17_202410.pdf"
+    },
+    "datasheets/661e61b23d515882.pdf": {
+      "file": "docs/solis-manual-s6-gc3p150k07-nv-nd-eur-v1-0-20241015.pdf",
+      "bytes": 2882480,
+      "sha256": "a4ae4ff2b0347bdb40be3fcb093fc7a2005d6448d57f87f58c3d7d40cf54d4c1",
+      "original_name": "Solis_Manual_S6-GC3P150K07-NV-ND_EUR_V1,0(20241015).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_Manual_S6-GC3P150K07-NV-ND_EUR_V1020241015.pdf"
+    },
+    "datasheets/ca12350886a85cb7.pdf": {
+      "file": "docs/solis-datasheet-solis-215-255-k-ehv-5g-zaf-v1-2-202503.pdf",
+      "bytes": 396220,
+      "sha256": "32032fd832fc965ef6a4b1682ae8ec9a02b08fc6c78703a2736278f9d757bfd9",
+      "original_name": "Solis_datasheet_Solis-(215-255)K-EHV-5G_ZAF_V1,2_202503.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_datasheet_Solis-215-255K-EHV-5G_ZAF_V12_202503.pdf"
+    },
+    "datasheets/592972cad9318e9c.pdf": {
+      "file": "docs/solis-manual-solis-215-255-k-ehv-5g-eur-v1-8-20241030.pdf",
+      "bytes": 3185219,
+      "sha256": "9bd06236e5b2842e33298673adefb21245f695ba65cb174667486779e183035a",
+      "original_name": "Solis_Manual_Solis-(215-255)K-EHV-5G_EUR_V1,8(20241030).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_Manual_Solis-215-255K-EHV-5G_EUR_V1820241030.pdf"
+    },
+    "datasheets/6ee98bf39b18df0a.pdf": {
+      "file": "docs/solis-certificate-nrs-097-2-1-ed-2-1-250-255-k-ehv-5g-215-255-k-ehv-5g-plus-zar.pdf",
+      "bytes": 1701087,
+      "sha256": "9cdd0ffa4794b4e4acf17800e301ded0a787684dfe61777bf8ea10cf1531ef41",
+      "original_name": "Solis_certificate_NRS_097-2-1(Ed_2,1)_(250-255)K-EHV-5G_(215-255)K-EHV-5G-PLUS_ZAR_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_certificate_NRS_097-2-1Ed_21_250-255K-EHV-5G_215-255K-EHV-5G-PL_YHeU6VR.pdf"
+    },
+    "datasheets/6f309a2e85fcd041.pdf": {
+      "file": "docs/solis-datasheet-s6-gu350k-ehv-global-v1-7-202504.pdf",
+      "bytes": 2504617,
+      "sha256": "41a10080ec85ea4b962caa5f6b25679e987c0841de78b21f0968dd1fd8332947",
+      "original_name": "Solis_datasheet_S6-GU350K-EHV_GLOBAL_V1,7_202504.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_datasheet_S6-GU350K-EHV_GLOBAL_V17_202504.pdf"
+    },
+    "datasheets/fae27630ddc8c990.pdf": {
+      "file": "docs/solis-manual-3p-300-350-k-eur-v1-0-20240415.pdf",
+      "bytes": 3291057,
+      "sha256": "65e20f48385dfe8824cf2ccab96db497e8d18db79c82fab5adb1768c8e836d16",
+      "original_name": "Solis_Manual_3P(300-350)K_EUR_V1.0(20240415).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_Manual_3P300-350K_EUR_V1.020240415.pdf"
+    },
+    "datasheets/2de67d8cafaeed59.pdf": {
+      "file": "docs/solis-certificate-c10-11-s6-gu-300-350-k-ehv-m12-ehv-m16-belgium-v01.pdf",
+      "bytes": 1355662,
+      "sha256": "57e98a300b9420fcb8f893528c21c5df1e7c62408af1344256c427f3ed04156a",
+      "original_name": "Solis_certificate_C10-11_S6-GU(300-350)K-EHV-M12(-EHV-M16)_Belgium_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_certificate_C10-11_S6-GU300-350K-EHV-M12-EHV-M16_Belgium_V01.pdf"
+    },
+    "datasheets/c23596c6237749f0.pdf": {
+      "file": "docs/solis-certificate-en-50549-1-en-50549-10-s6-gu-300-350-k-ehv-v01-dakks.pdf",
+      "bytes": 1161585,
+      "sha256": "1cf597ff4517b104d784a80323d4930cb6d7e665dd58f810734cb2effd35739c",
+      "original_name": "Solis_certificate_EN_50549-1_EN_50549-10_S6-GU(300-350)K-EHV_V01(Dakks).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_certificate_EN_50549-1_EN_50549-10_S6-GU300-350K-EHV_V01Dakks.pdf"
+    },
+    "datasheets/bd825ad48c22ef95.pdf": {
+      "file": "docs/solis-certificate-tor-r25-s6-gu-300-350-k-ehv-m12-ehv-m16-austria-v01-dakks.pdf",
+      "bytes": 1187463,
+      "sha256": "660e52a4bed8011815b54eaa430619cc84ebf78dd29a1b899f0e9e5b969783ca",
+      "original_name": "Solis_certificate_TOR_R25_S6-GU(300-350)K-EHV-M12(-EHV-M16)_Austria_V01(DAKKS).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/09/Solis_certificate_TOR_R25_S6-GU300-350K-EHV-M12-EHV-M16_Austria_V01DAKKS.pdf"
+    },
+    "datasheets/c6589e85ffb50714.pdf": {
+      "file": "docs/dyness-dyness-lithium-battery.pdf",
+      "bytes": 2353001,
+      "sha256": "ad2558b01e43cb6738d59b0053f336b7ac4caa11404b412893f79888339fc32e",
+      "original_name": "DL5.0CdatasheetEN2024.12.26.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/15/DL5.0CdatasheetEN2024.12.26.pdf"
+    },
+    "datasheets/e4bfedc30d025622.pdf": {
+      "file": "docs/dl5-0c-pro-user-manual.pdf",
+      "bytes": 1654719,
+      "sha256": "d1d1f9f352133f13285a4bfb4192e30d895da636d098ae82dc9087a5118f02ef",
+      "original_name": "DL5.0C Pro User Manual.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/15/DL5.0C_Pro_User_Manual.pdf"
+    },
+    "datasheets/098f5469e8e87790.pdf": {
+      "file": "docs/dyness-ar1-2-datasheet-20250228-en-dyness-logo.pdf",
+      "bytes": 3697537,
+      "sha256": "e0e184b1c73a01e5260b5837bed237f8d7549b10abb19e84c1b9a2838d66cd88",
+      "original_name": "Dyness AR1.2 datasheet-20250228-EN(Dyness LOGO).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2025/05/16/Dyness_AR1.2_datasheet-20250228-ENDyness_LOGO.pdf"
+    },
+    "datasheets/8c28dca448cc81ef.pdf": {
+      "file": "docs/spf-6000-es-plus-user-manual-en-202212.pdf",
+      "bytes": 4408805,
+      "sha256": "1339ed4c6d30ff2db1bbed33f70f10ccd1e74e916c75e61bfe58936dd747e2a5",
+      "original_name": "SPF_6000_ES_Plus_User_Manual_EN_202212.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPF_6000_ES_Plus_User_Manual_EN_202212.pdf"
+    },
+    "datasheets/84152b35036f5a24.pdf": {
+      "file": "docs/spf-6000-es-plus-ce-emc.pdf",
+      "bytes": 260154,
+      "sha256": "39c37eab40afa2fa70e7bb06f07664583faed1b7642822b2f83adc1693db6edd",
+      "original_name": "SPF_6000_ES_Plus_CE_EMC.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPF_6000_ES_Plus_CE_EMC.pdf"
+    },
+    "datasheets/6382d790b883bcc0.pdf": {
+      "file": "docs/spf-6000-es-plus-ce-lvd.pdf",
+      "bytes": 259577,
+      "sha256": "db9a9a09023cf375bd7fac9846c59150d0553a48b317cf0e0c2969d8358e5351",
+      "original_name": "SPF_6000_ES_Plus_CE_LVD.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SPF_6000_ES_Plus_CE_LVD.pdf"
+    },
+    "datasheets/2481811ad7858b08.pdf": {
+      "file": "docs/solis-datasheet-solis-80-110-k-5g-pro-global.pdf",
+      "bytes": 435335,
+      "sha256": "3f4c58a4e4bc08c759d2c5a0f01d32fafdf07dcdecd0ae410a9e7d292e494db9",
+      "original_name": "Solis_datasheet_Solis-(80-110)K-5G-PRO_Global.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/2024/10/25/Solis_datasheet_Solis-80-110K-5G-PRO_Global.pdf"
+    },
+    "datasheets/2f0d5d06b5947d5c.pdf": {
+      "file": "docs/s6-eh3p-5-18-k-global-flyer-v4.pdf",
+      "bytes": 1278088,
+      "sha256": "adfbca224e4742dc8129738cf6af92f698b0050a9443e8b5d52dc847f241962f",
+      "original_name": "S6-EH3P(5-18)K-Global-Flyer-V4,1.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/S6-EH3P5-18K-Global-Flyer-V41.pdf"
+    },
+    "datasheets/aef9f9792bcfef13.pdf": {
+      "file": "docs/solis-s6-eh1p12k03-nv-yd-l-solis.pdf",
+      "bytes": 303981,
+      "sha256": "7db95b3e509876f5ca6803a7e48a3207bdabb4813e4cbe39af61d63d1eec2a9d",
+      "original_name": "CE_S6-EH1P(9,9-16)K03-NV-YD-L.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/CE_S6-EH1P99-16K03-NV-YD-L.pdf"
+    },
+    "datasheets/5fc4e3618e9ff06d.pdf": {
+      "file": "docs/s6-eh1p-9-9-18-k03-nv-yd-l-solis-energy-storage-inverter-battery-matching-pamphl.pdf",
+      "bytes": 324619,
+      "sha256": "56b3063e0531b86aa23da34b057304dcc9b5ff79ccd12b368ea4d4fa1a711bf5",
+      "original_name": "S6-EH1P(9,9-18)K03-NV-YD-L_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V2,0_202508.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/S6-EH1P99-18K03-NV-YD-L_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V20_202508.pdf"
+    },
+    "datasheets/3c4a63488342d860.pdf": {
+      "file": "docs/solis-certificate-en-62109-1-2-s6-eh1p-9-9-18-k03-nv-yd-l-safety-v02.pdf",
+      "bytes": 318936,
+      "sha256": "aeec5bc209a239da34f5e9f730d43b1e9f11e97cb2b8d72e431c148b1d0f4610",
+      "original_name": "Solis_certificate_EN_62109-1(-2)_S6-EH1P(9,9-18)K03-NV-YD-L_Safety_V02.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_EN_62109-1-2_S6-EH1P99-18K03-NV-YD-L_Safety_V02.pdf"
+    },
+    "datasheets/9fdf64958878764c.pdf": {
+      "file": "docs/solis-certificate-iec-61000-6-1-2-3-4-iec-61000-3-2-3-11-12-iec-62920-s6-eh1p.pdf",
+      "bytes": 326281,
+      "sha256": "938f0184a2bb4118b8d4c6907608b60d2a067b3f58bd957a212610154990eca2",
+      "original_name": "Solis_certificate_IEC_61000-6-1(-2)(-3)(-4)_IEC_61000-3-2(-3)(-11)(-12)_IEC_62920_S6-EH1P(9,9-18)K03-NV-YD-L(-L-AU)_EMC_V02.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_IEC_61000-6-1-2-3-4_IEC_61000-3-2-3-11-12_IEC_62920_S6-EH1P99-18K03-NV-YD-L-L-AU_EMC_V02.pdf"
+    },
+    "datasheets/f6be9128b0e74e5c.pdf": {
+      "file": "docs/solis-certificate-iec-en-62109-1-2-s6-eh1p-9-9-18-k03-nv-yd-l-safety-v02.pdf",
+      "bytes": 336451,
+      "sha256": "c97679c6dfa72fa98bb32c7d1a7b8c0f3788b337be752fc0911e5b76425c10b0",
+      "original_name": "Solis_certificate_IEC_EN_62109-1(-2)_S6-EH1P(9,9-18)K03-NV-YD-L_Safety_V02.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_IEC_EN_62109-1-2_S6-EH1P99-18K03-NV-YD-L_Safety_V02.pdf"
+    },
+    "datasheets/6f1cb3738103b3eb.pdf": {
+      "file": "docs/solis-inverter-s6-eh1p-9-9-18-k03-nv-yd-l-datasheet-global-v2-8-202507.pdf",
+      "bytes": 823099,
+      "sha256": "d5e8c78a86a32dc50224d9e628dea4fcaeca86991a4d2d2b94fbdfaf346f06d2",
+      "original_name": "Solis_Inverter_S6-EH1P(9,9-18)K03-NV-YD-L_Datasheet_GLOBAL_V2,8_202507.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_Inverter_S6-EH1P99-18K03-NV-YD-L_Datasheet_GLOBAL_V28_202507.pdf"
+    },
+    "datasheets/b7d9267c9a53ddfd.pdf": {
+      "file": "docs/solis-manual-s6-eh1p-9-9-18-k03-nv-yd-l-eur-v1-2-20250729.pdf",
+      "bytes": 3317408,
+      "sha256": "04a99ae84510cfd24f12e76517fa47136243e79b63fbdcb19e2f3f112eaa4f64",
+      "original_name": "Solis_Manual_S6-EH1P(9,9-18)K03-NV-YD-L_EUR_V1,2(20250729).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_Manual_S6-EH1P99-18K03-NV-YD-L_EUR_V1220250729.pdf"
+    },
+    "datasheets/8af708039235b494.pdf": {
+      "file": "docs/solis-s6-eh1p5k-l-pro.pdf",
+      "bytes": 333678,
+      "sha256": "74260412c4257777bae58ab5f747ed56cc773a5974dcd86cf021705ae59b806d",
+      "original_name": "-781652259667894526_238783213486784.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/-781652259667894526_238783213486784.pdf"
+    },
+    "datasheets/0fa7aa4d4ee88dea.pdf": {
+      "file": "docs/s6-eh3p-30-50-k-h-nd-solis-energy-storage-inverter-battery-matching-pamphlet-glo.pdf",
+      "bytes": 216206,
+      "sha256": "682025143dcd3a456bd7b2af6fb15e0bfa85ecdcdca92223bb22ea7646322c62",
+      "original_name": "S6-EH3P(30-50)K-H-ND_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V2,0_202508.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/S6-EH3P30-50K-H-ND_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V20_202508.pdf"
+    },
+    "datasheets/63ae8fd6a26b7beb.pdf": {
+      "file": "docs/solis-certificate-dewa-s6-eh3p-29-9-50-k-h-h-nd-dubai-v01.pdf",
+      "bytes": 1368146,
+      "sha256": "d341f1355b6d589aea556baa3fedf02ba0c804b4126e5cd95ed62ae55be81b85",
+      "original_name": "Solis_certificate_DEWA_S6-EH3P(29,9-50)K-H(-H-ND)_Dubai_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_DEWA_S6-EH3P299-50K-H-H-ND_Dubai_V01.pdf"
+    },
+    "datasheets/4e0b37145792a7f8.pdf": {
+      "file": "docs/solis-certificate-en-50549-1-en-50549-10-s6-eh3p-29-9-50-k-h-h-nd-s6-eh3p30k-h-l.pdf",
+      "bytes": 1400970,
+      "sha256": "8af6396b95c932450a91dc9ae292e71bb72af0ed33f842ff5823db8f63052529",
+      "original_name": "Solis_certificate_EN_50549-1_EN_50549-10_S6-EH3P(29,9-50)K-H(-H-ND)_S6-EH3P30K-H-LV_S6-EH3P(15-30)K-H-LV-ND_EUR_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_EN_50549-1_EN_50549-10_S6-EH3P299-50K-H-H-ND_S6-EH3P30K-H-LV_S6-EH3P15-30K-H-LV-ND_EUR_V01.pdf"
+    },
+    "datasheets/bf8235c6a6249c0c.pdf": {
+      "file": "docs/solis-certificate-iec-en-62109-1-2-s6-eh3p-29-9-50-k-h-nd-s6-eh3p30k-h-lv-s6-eh3.pdf",
+      "bytes": 348515,
+      "sha256": "ae71aa038d83e07164139d25f9be6d6a9c3e87521cfe09a447934ecf5204905f",
+      "original_name": "Solis_certificate_IEC_EN_62109-1(-2)_S6-EH3P(29,9-50)K-H(-ND)_S6-EH3P30K-H-LV_S6-EH3P(15-30)K-H-LV-ND_safety_V03.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_IEC_EN_62109-1-2_S6-EH3P299-50K-H-ND_S6-EH3P30K-H-LV_S6-EH3P15-30K-H-LV-ND_safety_V03.pdf"
+    },
+    "datasheets/7ccde2f37d3be9ec.pdf": {
+      "file": "docs/solis-certificate-tor-r25-s6-eh3p-29-9-50-k-h-h-nd-s6-eh3p30k-h-lv-s6-eh3p-20-30.pdf",
+      "bytes": 1381135,
+      "sha256": "5994e6b92efde77547eb0343bdc2790218db6c718f837d1e38252be5f3ecd860",
+      "original_name": "Solis_certificate_TOR_R25_S6-EH3P(29,9-50)K-H(-H-ND)_S6-EH3P30K-H-LV_S6-EH3P(20-30)K-H-LV-ND_Austria_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_TOR_R25_S6-EH3P299-50K-H-H-ND_S6-EH3P30K-H-LV_S6-EH3P20-30K-H-LV-ND_Austria_V01.pdf"
+    },
+    "datasheets/ba22c3d2f6621896.pdf": {
+      "file": "docs/solis-inverter-s6-eh3p-30-50-k-h-nd-datasheet-global-v2-8-202507-2.pdf",
+      "bytes": 3413438,
+      "sha256": "19d33bd5eef4d692143940540673ea4db9f83de681d2c72cf8dd32bb5b41a8c0",
+      "original_name": "Solis_Inverter_S6-EH3P(30-50)K-H-ND_Datasheet_GLOBAL_V2,8_202507 (1).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_Inverter_S6-EH3P30-50K-H-ND_Datasheet_GLOBAL_V28_202507_1.pdf"
+    },
+    "datasheets/869a56215d2d9117.pdf": {
+      "file": "docs/solis-inverter-s6-eh3p-30-50-k-h-nd-datasheet-global-v2-8-202507-2.pdf",
+      "bytes": 3413438,
+      "sha256": "19d33bd5eef4d692143940540673ea4db9f83de681d2c72cf8dd32bb5b41a8c0",
+      "original_name": "Solis_Inverter_S6-EH3P(30-50)K-H-ND_Datasheet_GLOBAL_V2,8_202507.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_Inverter_S6-EH3P30-50K-H-ND_Datasheet_GLOBAL_V28_202507.pdf"
+    },
+    "datasheets/d4f6e54649e6cfea.pdf": {
+      "file": "docs/type-a-s6-eh3p-29-9-50-k-h-applicable-in-switzerland.pdf",
+      "bytes": 306543,
+      "sha256": "54c0ebee5780a393105fff4b232157a00d2347dad4893deabff6ae979b3242c2",
+      "original_name": "Type_A-S6-EH3P(29.9-50)K-H(Applicable_in_Switzerland).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Type_A-S6-EH3P29.9-50K-HApplicable_in_Switzerland.pdf"
+    },
+    "datasheets/eb6f147d94ed7990.pdf": {
+      "file": "docs/solis-solis-s6-eh3p50k-h-nd.pdf",
+      "bytes": 336264,
+      "sha256": "4c3ebed9bcba75b72ab49e790da686131aa95a14afd487e600cf7bdba8144cd0",
+      "original_name": "CE_S6-EH3P(29,9-50)K-H.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/CE_S6-EH3P299-50K-H.pdf"
+    },
+    "datasheets/65920fd60ae87a3b.pdf": {
+      "file": "docs/s6-eh3p-30-50-k-h-nd-quick-installation-manual-v1-0-20240816.pdf",
+      "bytes": 2696660,
+      "sha256": "29765e778cdebb8bf45939ea2d50533694b70d1245a5f26dbe97f25541264c6b",
+      "original_name": "S6-EH3P(30-50)K-H-ND_Quick_installation_Manual_V1,0(20240816).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/S6-EH3P30-50K-H-ND_Quick_installation_Manual_V1020240816.pdf"
+    },
+    "datasheets/41d3018ee9b275e5.pdf": {
+      "file": "docs/s6-eh3p-75-125-k10-nv-yd-h-solis-energy-storage-inverter-battery-matching-pamphl.pdf",
+      "bytes": 269872,
+      "sha256": "b5949ea6b15ce5b1f65f5864d52e6a653912506d506b79234ed35b86ec98e7f2",
+      "original_name": "S6-EH3P(75-125)K10-NV-YD-H_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V2,0_202508.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/S6-EH3P75-125K10-NV-YD-H_Solis_Energy_Storage_Inverter_Battery_Matching_Pamphlet_GLOBAL_V20_202508.pdf"
+    },
+    "datasheets/3a1116129618b268.pdf": {
+      "file": "docs/solis-certificate-en-62109-1-2-s6-eh3p-75-125-k-nv-yd-h-nd-h-s6-eh3p-60-75-k-lv.pdf",
+      "bytes": 420421,
+      "sha256": "75c198328eb3ec232d9620ce40b0cfb883b6cad22946289551d23fad4811357d",
+      "original_name": "Solis_certificate_EN_62109-1(-2)_S6-EH3P(75-125)K-NV-YD-H(-ND-H)_S6-EH3P(60-75)K-LV-YD-H(-ND-H)_Safety_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_EN_62109-1-2_S6-EH3P75-125K-NV-YD-H-ND-H_S6-EH3P60-75K-LV-YD-H-ND-H_Safety_V01.pdf"
+    },
+    "datasheets/ea673f5b06725773.pdf": {
+      "file": "docs/solis-certificate-iec-en-62109-1-2-s6-eh3p-75-125-k-nv-yd-h-nd-h-s6-eh3p-60-75-k.pdf",
+      "bytes": 437325,
+      "sha256": "c93c233c833739a63503683477a89c0c70f844c008215eb40a12b781096e31a4",
+      "original_name": "Solis_certificate_IEC_EN_62109-1(-2)_S6-EH3P(75-125)K-NV-YD-H(-ND-H)_S6-EH3P(60-75)K-LV-YD-H(-ND-H)_Safety_V01.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_certificate_IEC_EN_62109-1-2_S6-EH3P75-125K-NV-YD-H-ND-H_S6-EH3P60-75K-LV-YD-H-ND-H_Safety_V01.pdf"
+    },
+    "datasheets/90cc28a4eba38a46.pdf": {
+      "file": "docs/solis-inverter-s6-eh3p-75-125-k10-nv-yd-h-datasheet-global-v3-1-202508.pdf",
+      "bytes": 3005116,
+      "sha256": "0fecf3c3c41b7140bddd5de1ad18598f322a17c2317b60c6abad1f978237987d",
+      "original_name": "Solis_Inverter_S6-EH3P(75-125)K10-NV-YD-H_Datasheet_GLOBAL_V3,1_202508.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/Solis_Inverter_S6-EH3P75-125K10-NV-YD-H_Datasheet_GLOBAL_V31_202508.pdf"
+    },
+    "datasheets/5668482516dec9f5.pdf": {
+      "file": "docs/twmnf-66hd-695-715w.pdf",
+      "bytes": 5058483,
+      "sha256": "0b60b026ac2f9432c1001bd1d059525fa262fb260210f17f0a2fe3b214dbe6cf",
+      "original_name": "TWMNF-66HD-695-715W (5).pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/TWMNF-66HD-695-715W_5.pdf"
+    },
+    "datasheets/0bfc78ca21050b7b.pdf": {
+      "file": "docs/sungrow-sg50cx-sungrow.pdf",
+      "bytes": 439196,
+      "sha256": "f65e06f9e398a72b803c95d174a4a7857563a7605cd75a37b6cd2f7b8fadf409",
+      "original_name": "SG50CX-P3.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/SG50CX-P3.pdf"
+    },
+    "datasheets/548292f4dfae53c7.pdf": {
+      "file": "docs/ds-20230228-sg15-17-20rt-datasheet-v18-en.pdf",
+      "bytes": 430388,
+      "sha256": "d460b8e0aa1fe807c84d0bf84954ad2f8990705c8d42367e36c24ac13dda57d1",
+      "original_name": "DS_20230228_SG15_17_20RT_Datasheet_V18_EN.pdf",
+      "source_url": "https://cdn.noursun.com/doc-uploads/DS_20230228_SG15_17_20RT_Datasheet_V18_EN.pdf"
+    }
+  }
+}

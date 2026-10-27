@@ -1,0 +1,27 @@
+/* Clean Persian RTL print layout for confirmations, proposals, reports and comparisons. */
+@page { size: A4; margin: 16mm 14mm 18mm; }
+@page { @bottom-center { content: counter(page) " / " counter(pages); font-family: Manrope, Vazirmatn, Tahoma, sans-serif; font-size: 9pt; color: #4A5E5A; } }
+html, body { background: #fff !important; color: #000 !important; font-size: 11pt; line-height: 1.7; }
+.site-header, .site-footer, .demo-strip, .mobile-bar, .breadcrumbs, .no-print, .pd-tabs, .toast, .skip-link, dialog, .btn, .step-nav, .catalog-toolbar, .filters-aside, .compare-bar, #wpadminbar { display: none !important; }
+.print-only { display: block !important; }
+body.has-mobile-bar { padding-bottom: 0 !important; }
+.container { max-width: none !important; padding: 0 !important; }
+.section, .section-sm { padding: 0 !important; }
+.card { box-shadow: none !important; border-color: #999 !important; break-inside: avoid; }
+a { color: #000 !important; text-decoration: none !important; }
+.table-scroll { overflow: visible !important; border: 0 !important; }
+.data-table, .spec-table, .compare-table { font-size: 9.5pt; width: 100%; }
+.data-table th, .data-table td, .compare-table th, .compare-table td { border: 1px solid #999 !important; padding: 4pt 6pt !important; min-width: 0 !important; position: static !important; }
+thead { display: table-header-group; }
+tr, li { break-inside: avoid; }
+h1 { font-size: 18pt; } h2 { font-size: 14pt; } h3 { font-size: 12pt; }
+.print-header { display: flex !important; justify-content: space-between; border-bottom: 2px solid #103F3A; padding-bottom: 6pt; margin-bottom: 12pt; }
+.demo-tag, .badge { border: 1px solid #666 !important; background: #fff !important; color: #000 !important; }
+.form-step[hidden] { display: none !important; }
+.compare-diff-only tr.is-same { display: none !important; }
+body.printing-report main > :not([data-print-area]) { display: none !important; }
+body.printing-report [data-print-area] { display: block !important; }
+body:not(.printing-report) [data-print-area] { display: none !important; }
+.form-step[data-step="4"][hidden] { display: none !important; }
+.print-header { align-items: center; }
+.print-logo { height: 48pt; width: auto; }

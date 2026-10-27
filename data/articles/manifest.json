@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-22",
+  "package": "sonvest-reviewed-20261022",
+  "description": "New sourced editions of the five supplied articles. Original files are preserved in Library and are not overwritten.",
+  "sources": {
+    "res": {
+      "title": "DOE — Solar and Resilience Basics",
+      "url": "https://www.energy.gov/cmei/systems/solar-and-resilience-basics",
+      "scope": "پشتیبانی خورشیدی هنگام قطع شبکه؛ نیاز به طراحی مناسب",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "storage": {
+      "title": "DOE — Solar Energy and Storage Basics",
+      "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics",
+      "scope": "تفاوت توان و انرژی ذخیره‌ساز؛ تلفات و تغییرپذیری تولید",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "ups": {
+      "title": "Schneider Electric — UPS Buying Guide",
+      "url": "https://www.se.com/us/en/work/support/product-support/ups-buying-guide-for-selecting-a-battery-backup-system/",
+      "scope": "زمان پشتیبانی و پیکربندی UPS",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "meter": {
+      "title": "DOE — Collect Energy Bills and Other Data",
+      "url": "https://www1.eere.energy.gov/manufacturing/eguide/iso_step_2_3.html",
+      "scope": "قبوض، کنتورهای تفکیکی و گردآوری داده؛ راهنمای قدیمی و نه متن استاندارد جاری ISO",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "om": {
+      "title": "DOE — Operate and Maintain an Existing PV System",
+      "url": "https://www.energy.gov/cmei/femp/life-cycle-photovoltaic-systems-operate-and-maintain-existing-photovoltaic-system",
+      "scope": "پایش، نگهداری و تعمیر تجهیزات",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "sam": {
+      "title": "SAM — Residential and Commercial Financial Model",
+      "url": "https://sam.nlr.gov/financial-models/residential-and-commercial.html",
+      "scope": "روش تحلیل جریان نقدی و شاخص‌های اقتصادی؛ نه قیمت یا مشوق ایران",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    },
+    "law": {
+      "title": "آیین‌نامه اجرایی ماده ۱۶ قانون جهش تولید دانش‌بنیان — پایگاه قوانین معاونت حقوقی ریاست‌جمهوری",
+      "url": "https://qavanin.ir/Law/TreeText/?IDS=10131218685737144634",
+      "scope": "واحدهای مشمول و شیوه‌های تأمین برق تجدیدپذیر، به‌ویژه ماده ۴ و تبصره‌ها",
+      "checked_on": "2026-10-22",
+      "verification": "Page opened and relevant text read using web retrieval."
+    }
+  },
+  "articles": [
+    {
+      "key": "industrial-solar-production-continuity",
+      "original": "Firstone.html",
+      "title": "پنل خورشیدی برای کارخانه؛ کاهش هزینه و پشتیبانی از تولید",
+      "excerpt": "تفاوت نیروگاه متصل به شبکه با سامانه پشتیبان کارخانه، انتخاب بارهای ضروری و نکات ارزیابی فنی و اقتصادی پیش از خرید.",
+      "category": [
+        "industrial-solar",
+        "خورشیدی برای صنایع"
+      ],
+      "sources": [
+        "res",
+        "storage",
+        "om"
+      ],
+      "file": "reviewed/industrial-solar-production-continuity.html",
+      "content_file": "content/industrial-solar-production-continuity.html",
+      "status": "draft",
+      "content_sha256": "9fbd3f9422070e7cadd91af9d2262cf85a31fc811f9c47e08a4535ce70841e22",
+      "featured_image": {
+        "file": "media/article-covers/industrial-solar-production-continuity.webp",
+        "original": "media/article-covers/originals/Modern Factory with Rooftop Solar.png",
+        "original_sha256": "ee0a90d805e63fa6fff5c97b572b6c901c320dedd79357fd3a27ed79da38a98b",
+        "alt": "نمای مفهومی کارخانه با پنل‌های خورشیدی روی سقف",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "fe37dd2c32e9dd501c91cbefe7bfe626257096346baeaf03127708cff863918f",
+        "description": "تصویر مفهومی ساخته‌شده با هوش مصنوعی؛ عکس واقعی از پروژه مشتریان سانوست نیست. AI-generated conceptual illustration, not a photograph of an actual SONVEST customer project."
+      }
+    },
+    {
+      "key": "smart-solar-energy-management",
+      "original": "secondone.html",
+      "title": "مدیریت هوشمند انرژی سازمان؛ از پایش خورشیدی تا تصمیم عملی",
+      "excerpt": "تفاوت پایش اینورتر، کنتورهای تفکیکی و مدیریت انرژی؛ شاخص‌های کاربردی برای سنجش مصرف، تولید و صرفه‌جویی سازمان.",
+      "category": [
+        "energy-management",
+        "مدیریت انرژی"
+      ],
+      "sources": [
+        "meter",
+        "storage",
+        "om"
+      ],
+      "file": "reviewed/smart-solar-energy-management.html",
+      "content_file": "content/smart-solar-energy-management.html",
+      "status": "draft",
+      "content_sha256": "05bf4f4e1439cb1953e92ea5dc85069308f594b6b3a26df001695c72188f7af2",
+      "featured_image": {
+        "file": "media/article-covers/smart-solar-energy-management.webp",
+        "original": "media/article-covers/originals/Solar energy operations desk-1.png",
+        "original_sha256": "07c29f89211db73b536fe43a57589edf293f4c27cbb23657963f9ed0c2cd6115",
+        "alt": "نمایش مفهومی پایش انرژی در کنار سامانه خورشیدی",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "3691480d12247745d5a3320dc5c2af647f7a8bfd1e1465011b815b2c1a1c77ca",
+        "description": "تصویر مفهومی ساخته‌شده با هوش مصنوعی؛ عکس واقعی از پروژه مشتریان سانوست نیست. AI-generated conceptual illustration, not a photograph of an actual SONVEST customer project."
+      }
+    },
+    {
+      "key": "solar-power-server-rooms",
+      "original": "3one.html",
+      "title": "برق خورشیدی برای اتاق سرور؛ مکمل UPS و ذخیره‌ساز",
+      "excerpt": "نقش خورشیدی در تأمین انرژی سرورها، تفاوت آن با UPS و محاسبه مقدماتی بار و مدت پشتیبانی، بدون وعده پایداری مطلق.",
+      "category": [
+        "energy-management",
+        "مدیریت انرژی"
+      ],
+      "sources": [
+        "ups",
+        "storage",
+        "res"
+      ],
+      "file": "reviewed/solar-power-server-rooms.html",
+      "content_file": "content/solar-power-server-rooms.html",
+      "status": "draft",
+      "content_sha256": "aca58712a604a2d53ad6967fa897c47dcefee0f3e2754dd12afdf46905dca353",
+      "featured_image": {
+        "file": "media/article-covers/solar-power-server-rooms.webp",
+        "original": "media/article-covers/originals/Solar-Powered Server Room-3.png",
+        "original_sha256": "e740e971cc5677785543e82f69bde14dc488be485c2fcf8384f443a63beb12f5",
+        "alt": "نمای مفهومی اتاق سرور و سامانه خورشیدی",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "5508fa9a82213216ee815b56d37b615e27374641c45a91b5525842971019769a",
+        "description": "تصویر مفهومی ساخته‌شده با هوش مصنوعی؛ عکس واقعی از پروژه مشتریان سانوست نیست. AI-generated conceptual illustration, not a photograph of an actual SONVEST customer project."
+      }
+    },
+    {
+      "key": "industrial-solar-roi",
+      "original": "4one.html",
+      "title": "بازگشت سرمایه خورشیدی صنعتی؛ محاسبه با فرضیات روشن",
+      "excerpt": "راهنمای بررسی هزینه چرخه عمر، جریان نقدی و دوره بازگشت سرمایه خورشیدی صنعتی، با مثال فرضی و تحلیل حساسیت.",
+      "category": [
+        "solar-investment",
+        "اقتصاد و قراردادهای خورشیدی"
+      ],
+      "sources": [
+        "sam",
+        "om"
+      ],
+      "file": "reviewed/industrial-solar-roi.html",
+      "content_file": "content/industrial-solar-roi.html",
+      "status": "draft",
+      "content_sha256": "c8be30dd1b294f594241b8db0ca154daf9ba253c7059c6f7af93df079e652873",
+      "featured_image": {
+        "file": "media/article-covers/industrial-solar-roi.webp",
+        "original": "media/article-covers/originals/Photovoltaic investment planning still life-4.png",
+        "original_sha256": "f7d4759e46726c16141d59e796b151b7549cb41170e00b618a9959162b02d4d4",
+        "alt": "تصویر مفهومی بررسی اقتصادی سرمایه‌گذاری خورشیدی",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "f6fefc2176399bb3900976711d8fbac990d9afc06e588c7e00390be4e383851e",
+        "description": "تصویر مفهومی ساخته‌شده با هوش مصنوعی؛ عکس واقعی از پروژه مشتریان سانوست نیست. AI-generated conceptual illustration, not a photograph of an actual SONVEST customer project."
+      }
+    },
+    {
+      "key": "solar-electricity-sales-contracts",
+      "original": "5one.html",
+      "title": "قرارداد برق خورشیدی برای صنایع؛ انتخاب مسیر و بررسی شروط",
+      "excerpt": "تفاوت تأمین تعهد برق تجدیدپذیر، خرید تضمینی و خرید از بورس؛ چک‌لیست بررسی قرارداد، مدارک و جریان نقدی برای مدیران صنایع.",
+      "category": [
+        "solar-investment",
+        "اقتصاد و قراردادهای خورشیدی"
+      ],
+      "sources": [
+        "law"
+      ],
+      "file": "reviewed/solar-electricity-sales-contracts.html",
+      "content_file": "content/solar-electricity-sales-contracts.html",
+      "status": "draft",
+      "content_sha256": "dc2be6c2b032bb9f0ddb55b21a7fe8eed2b3e66fd09cae307c3382e70dab5cb6",
+      "featured_image": {
+        "file": "media/article-covers/solar-electricity-sales-contracts.webp",
+        "original": "media/article-covers/originals/Solar contract meeting-2.png",
+        "original_sha256": "eebace21f6feeb958658385926a4258bd6db6178cbadd3e9327bf2204cdf6ad2",
+        "alt": "تصویر مفهومی بررسی قرارداد پروژه خورشیدی",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "82113ba6d78b97f00791a9979239c2598244e3853b68991644d9ede46b187adf",
+        "description": "تصویر مفهومی ساخته‌شده با هوش مصنوعی؛ عکس واقعی از پروژه مشتریان سانوست نیست. AI-generated conceptual illustration, not a photograph of an actual SONVEST customer project."
+      }
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+ "package": "product-image-completion-1405-07-29",
+ "images": {
+  "lux-trip-hv": {
+   "source": "images/lux-trip-hv.webp",
+   "sha256": "7ba86554f4124355b11f8c44640f0ebb29147e04099235872ca23758c2004f4b",
+   "width": 2185,
+   "height": 2160,
+   "sizes": {
+    "thumbnail": {
+     "file": "lux-trip-hv-150x148.webp",
+     "width": 150,
+     "height": 148,
+     "bytes": 1958,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "lux-trip-hv-300x297.webp",
+     "width": 300,
+     "height": 297,
+     "bytes": 3370,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "lux-trip-hv-480x475.webp",
+     "width": 480,
+     "height": 475,
+     "bytes": 6120,
+     "mime-type": "image/webp"
+    },
+    "medium_large": {
+     "file": "lux-trip-hv-768x759.webp",
+     "width": 768,
+     "height": 759,
+     "bytes": 10482,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_single": {
+     "file": "lux-trip-hv-900x890.webp",
+     "width": 900,
+     "height": 890,
+     "bytes": 12256,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "lux-sna": {
+   "source": "images/lux-sna.webp",
+   "sha256": "0d9c7e95f1a49a93e0eb054f2330fe632a0124ffe27c1b3a834e59ef4e7e808a",
+   "width": 2560,
+   "height": 1536,
+   "sizes": {
+    "thumbnail": {
+     "file": "lux-sna-150x90.webp",
+     "width": 150,
+     "height": 90,
+     "bytes": 684,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "lux-sna-300x180.webp",
+     "width": 300,
+     "height": 180,
+     "bytes": 1160,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "lux-sna-480x288.webp",
+     "width": 480,
+     "height": 288,
+     "bytes": 1938,
+     "mime-type": "image/webp"
+    },
+    "medium_large": {
+     "file": "lux-sna-768x461.webp",
+     "width": 768,
+     "height": 461,
+     "bytes": 3540,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_single": {
+     "file": "lux-sna-900x540.webp",
+     "width": 900,
+     "height": 540,
+     "bytes": 4412,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "huawei-m2-20": {
+   "source": "images/huawei-m2-20.png",
+   "sha256": "72590eb590f28593f1a639bbce85bfa069b210340c7a2089eeea0fd28be3cbf2",
+   "width": 280,
+   "height": 280,
+   "sizes": {
+    "thumbnail": {
+     "file": "huawei-m2-20-150x150.webp",
+     "width": 150,
+     "height": 150,
+     "bytes": 2020,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "huawei-m2-115": {
+   "source": "images/huawei-m2-115.png",
+   "sha256": "d48818df4e08259e5a5c7e7e83aba2ae39074ed237402c94989035155f4a3893",
+   "width": 280,
+   "height": 280,
+   "sizes": {
+    "thumbnail": {
+     "file": "huawei-m2-115-150x150.webp",
+     "width": 150,
+     "height": 150,
+     "bytes": 2138,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "solis-125": {
+   "source": "images/solis-125.png",
+   "sha256": "2b627a4ce77eb375adea3679c62923f05b5b5012ddc7b0d611ae80cf4b3d42dc",
+   "width": 972,
+   "height": 1080,
+   "sizes": {
+    "thumbnail": {
+     "file": "solis-125-135x150.webp",
+     "width": 135,
+     "height": 150,
+     "bytes": 2142,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "solis-125-270x300.webp",
+     "width": 270,
+     "height": 300,
+     "bytes": 4948,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "solis-125-432x480.webp",
+     "width": 432,
+     "height": 480,
+     "bytes": 8954,
+     "mime-type": "image/webp"
+    },
+    "medium_large": {
+     "file": "solis-125-691x768.webp",
+     "width": 691,
+     "height": 768,
+     "bytes": 15704,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_single": {
+     "file": "solis-125-810x900.webp",
+     "width": 810,
+     "height": 900,
+     "bytes": 18548,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "solis-hybrid12": {
+   "source": "images/solis-hybrid12.png",
+   "sha256": "e6038bfabc0be0bf892282ee36ec1916aa97c50561c29b14d08ad6b321f51139",
+   "width": 972,
+   "height": 1080,
+   "sizes": {
+    "thumbnail": {
+     "file": "solis-hybrid12-135x150.webp",
+     "width": 135,
+     "height": 150,
+     "bytes": 2332,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "solis-hybrid12-270x300.webp",
+     "width": 270,
+     "height": 300,
+     "bytes": 4650,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "solis-hybrid12-432x480.webp",
+     "width": 432,
+     "height": 480,
+     "bytes": 8008,
+     "mime-type": "image/webp"
+    },
+    "medium_large": {
+     "file": "solis-hybrid12-691x768.webp",
+     "width": 691,
+     "height": 768,
+     "bytes": 13918,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_single": {
+     "file": "solis-hybrid12-810x900.webp",
+     "width": 810,
+     "height": 900,
+     "bytes": 16666,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "solis-hybrid15": {
+   "source": "images/solis-hybrid15.png",
+   "sha256": "d65c5bc05fa1bfe5cbb9f72f9889be79c147fc79f4869ea14753e24ac23e27fe",
+   "width": 972,
+   "height": 1080,
+   "sizes": {
+    "thumbnail": {
+     "file": "solis-hybrid15-135x150.webp",
+     "width": 135,
+     "height": 150,
+     "bytes": 3272,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "solis-hybrid15-270x300.webp",
+     "width": 270,
+     "height": 300,
+     "bytes": 6692,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "solis-hybrid15-432x480.webp",
+     "width": 432,
+     "height": 480,
+     "bytes": 11606,
+     "mime-type": "image/webp"
+    },
+    "medium_large": {
+     "file": "solis-hybrid15-691x768.webp",
+     "width": 691,
+     "height": 768,
+     "bytes": 20156,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_single": {
+     "file": "solis-hybrid15-810x900.webp",
+     "width": 810,
+     "height": 900,
+     "bytes": 23974,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "voltronic-twin": {
+   "source": "images/voltronic-twin.png",
+   "sha256": "b309bb38f1962be2aba460825e4397757eff9733c2996dd58a63a46062425403",
+   "width": 500,
+   "height": 500,
+   "sizes": {
+    "thumbnail": {
+     "file": "voltronic-twin-150x150.webp",
+     "width": 150,
+     "height": 150,
+     "bytes": 1344,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "voltronic-twin-300x300.webp",
+     "width": 300,
+     "height": 300,
+     "bytes": 3418,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "voltronic-twin-480x480.webp",
+     "width": 480,
+     "height": 480,
+     "bytes": 6504,
+     "mime-type": "image/webp"
+    }
+   }
+  },
+  "deye-rwg10": {
+   "source": "images/deye-rwg10.webp",
+   "sha256": "eb3493b43ae72ee3c0ea69b8b9e417cde75aa3f726e6e33ea1b8d042b5cd13e0",
+   "width": 500,
+   "height": 500,
+   "sizes": {
+    "thumbnail": {
+     "file": "deye-rwg10-150x150.webp",
+     "width": 150,
+     "height": 150,
+     "bytes": 1798,
+     "mime-type": "image/webp"
+    },
+    "medium": {
+     "file": "deye-rwg10-300x300.webp",
+     "width": 300,
+     "height": 300,
+     "bytes": 4336,
+     "mime-type": "image/webp"
+    },
+    "woocommerce_thumbnail": {
+     "file": "deye-rwg10-480x480.webp",
+     "width": 480,
+     "height": 480,
+     "bytes": 8002,
+     "mime-type": "image/webp"
+    }
+   }
+  }
+ }
+}

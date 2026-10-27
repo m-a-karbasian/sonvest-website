@@ -1,0 +1,22 @@
+{
+  "source": "https://noursun.com/shop/",
+  "collected_on_jalali": "1405/07/22",
+  "collected_on_jalali_fa": "۲۲ مهر ۱۴۰۵",
+  "collected_on_gregorian": "2026-10-14",
+  "timezone": "Asia/Tehran",
+  "product_count": 255,
+  "source_reported_product_count": 255,
+  "unique_ids": 255,
+  "category_count": 13,
+  "brand_count": 42,
+  "manufacturer_images": 44,
+  "products_with_external_image": 56,
+  "products_missing_external_image": 199,
+  "downloaded_documents": 236,
+  "scope": "All products in the public shop listing at capture time; excludes hidden/deleted/private products.",
+  "image_scope": "Manufacturer model/family images only. Missing images are null.",
+  "prices": "Public base prices in toman; zero means contact for price, not free.",
+  "stock": "Source orderable quantity, not independently verified inventory.",
+  "technical_values": "Original strings preserved; ambiguous decimals/units not silently corrected.",
+  "uncategorized_product_count": 1
+}

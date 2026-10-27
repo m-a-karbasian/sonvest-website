@@ -1,0 +1,5 @@
+# Optional browser verification and brand preparation; application runtime is PHP.
+websocket-client==1.8.0
+Pillow==11.3.0
+numpy==2.0.2
+fonttools[woff]==4.55.3

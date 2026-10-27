@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" aria-hidden="true">
+	<!-- Default article image (SONVEST palette). Decorative; used when an article has no featured image. -->
+	<defs>
+		<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#EDF3EE"/>
+			<stop offset="1" stop-color="#DCE8DE"/>
+		</linearGradient>
+		<linearGradient id="cell" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#1B5650"/>
+			<stop offset="1" stop-color="#103F3A"/>
+		</linearGradient>
+		<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+			<stop offset="0" stop-color="#FFB627" stop-opacity=".45"/>
+			<stop offset="1" stop-color="#FFB627" stop-opacity="0"/>
+		</radialGradient>
+	</defs>
+	<rect width="1200" height="675" fill="url(#sky)"/>
+	<circle cx="920" cy="190" r="230" fill="url(#glow)"/>
+	<circle cx="920" cy="190" r="92" fill="#FFB627"/>
+	<g stroke="#FFB627" stroke-width="10" stroke-linecap="round">
+		<line x1="920" y1="50" x2="920" y2="76"/>
+		<line x1="920" y1="304" x2="920" y2="330"/>
+		<line x1="780" y1="190" x2="806" y2="190"/>
+		<line x1="1034" y1="190" x2="1060" y2="190"/>
+		<line x1="821" y1="91" x2="839" y2="109"/>
+		<line x1="1001" y1="271" x2="1019" y2="289"/>
+		<line x1="1019" y1="91" x2="1001" y2="109"/>
+		<line x1="839" y1="271" x2="821" y2="289"/>
+	</g>
+	<path d="M0 560 C 260 500 520 520 760 560 S 1080 600 1200 570 V675 H0Z" fill="#C6D6CA"/>
+	<g transform="translate(150 300) skewX(-18)">
+		<rect x="0" y="0" width="620" height="250" rx="10" fill="url(#cell)"/>
+		<g stroke="#DCE8DE" stroke-opacity=".55" stroke-width="4">
+			<line x1="124" y1="0" x2="124" y2="250"/>
+			<line x1="248" y1="0" x2="248" y2="250"/>
+			<line x1="372" y1="0" x2="372" y2="250"/>
+			<line x1="496" y1="0" x2="496" y2="250"/>
+			<line x1="0" y1="83" x2="620" y2="83"/>
+			<line x1="0" y1="166" x2="620" y2="166"/>
+		</g>
+		<path d="M30 20 L210 20 L140 230 L10 230Z" fill="#FFFFFF" fill-opacity=".08"/>
+	</g>
+	<g fill="#6F837E">
+		<rect x="230" y="550" width="16" height="70" rx="4"/>
+		<rect x="610" y="550" width="16" height="70" rx="4"/>
+	</g>
+</svg>

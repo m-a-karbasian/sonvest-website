@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "package": "product-illustrations-20261022",
+  "description": "Eight AI-generated representative product illustrations. They are NOT photographs of any catalog model; no brand, SKU, capacity or exact model is implied. Every catalog product they could represent is a live supplier record with a named brand/model, so each illustration is assigned as the WooCommerce category image (product_cat thumbnail_id), never as a product image.",
+  "source_folder": "1",
+  "provenance_fa": "تصویر نمایشی ساخته‌شده با هوش مصنوعی؛ عکس واقعی یا تأییدشده مدل خاصی از سازنده نیست و برند، مدل، ظرفیت یا SKU را نشان نمی‌دهد.",
+  "provenance_en": "AI-generated representative illustration; not a verified photograph of any manufacturer model. Implies no brand, model, capacity or SKU.",
+  "caption_fa": "تصویر نمایشی محصول",
+  "illustrations": [
+    {
+      "key": "voltage-tester",
+      "file": "voltage-tester.webp",
+      "source_original": "Professional Two-Pole Voltage Tester-1.png",
+      "subject": "Black-and-orange two-pole voltage tester",
+      "visual_check": "Two black probes with orange tips and grips, LED voltage scale on one probe, coiled black lead; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی تستر ولتاژ دوپل",
+      "target": {
+        "type": "product_cat",
+        "slug": "measurement-tools",
+        "term_id": 93,
+        "name": "ابزار اندازه‌گیری",
+        "position": 1
+      },
+      "candidate_product": null,
+      "decision": "category_image",
+      "reason": "The catalog has no voltage tester. The category holds only a hand thermometer (343, NOURSUN-199) and a power analyzer (349, NOURSUN-195), so no product can use this illustration; it represents the measurement-tools category only.",
+      "image": {
+        "file": "عکس محصولات/webp/voltage-tester.webp",
+        "original": "عکس محصولات/originals/Professional Two-Pole Voltage Tester-1.png",
+        "original_sha256": "4234572dae4dff281b0145752becb0f252dbd9b0cdb1a24ed4afa399ae986a01",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 62138,
+        "quality": 92,
+        "sha256": "86e7b06f10a4242491b6c28cec5f2e9b267798e4359c2dfe690fc1084c677f05"
+      }
+    },
+    {
+      "key": "solar-water-pump",
+      "file": "solar-water-pump.webp",
+      "source_original": "Solar-Powered Stainless Steel Borehole Pump-2.png",
+      "subject": "Cylindrical stainless-steel submersible solar water pump",
+      "visual_check": "Long stainless-steel borehole pump with perforated intake band, black base and coiled cable; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی پمپ آب خورشیدی شناور",
+      "target": {
+        "type": "product_cat",
+        "slug": "solar-water-pumps",
+        "term_id": 90,
+        "name": "پمپ آب خورشیدی",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 245,
+        "sku": "NOURSUN-256",
+        "title": "پمپ آب شناور خورشیدی لارنس ۱ اینچ ۷۵۰ وات",
+        "category": "solar-water-pumps"
+      },
+      "decision": "category_image",
+      "reason": "Closest product is the submersible (شناور) pump 245, but it is a named brand model (Lorentz) and the illustration cannot be verified as that model; live listing, so category image only.",
+      "image": {
+        "file": "عکس محصولات/webp/solar-water-pump.webp",
+        "original": "عکس محصولات/originals/Solar-Powered Stainless Steel Borehole Pump-2.png",
+        "original_sha256": "3d536d9c0be13f6e8d00880f1d7813adf680839e2199c9840fb08f9e87edce31",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 39654,
+        "quality": 92,
+        "sha256": "eca8cc40a5bd2a2e49443580aff543bcaaf947a174640e71258e0553811f5e3d"
+      }
+    },
+    {
+      "key": "solar-panel-cleaning-brush",
+      "file": "solar-panel-cleaning-brush.webp",
+      "source_original": "Telescopic solar panel roller brush-3.png",
+      "subject": "Blue roller cleaning brush with telescopic handle",
+      "visual_check": "Blue cylindrical roller brush on a frame, telescopic aluminium pole with clamps and water hoses; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی برس غلطکی شست‌وشوی پنل خورشیدی",
+      "target": {
+        "type": "product_cat",
+        "slug": "solar-cleaning",
+        "term_id": 91,
+        "name": "تجهیزات نظافت پنل خورشیدی",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 357,
+        "sku": "NOURSUN-191",
+        "title": "برس غلتکی تمیز کننده پنل خورشیدی",
+        "category": "solar-cleaning"
+      },
+      "decision": "category_image",
+      "reason": "Closest product is the roller brush 357 (342 'برس شست‌وشوی پنل خورشیدی با تغذیه آب' is also similar: the illustration has water hoses). The exact supplier product cannot be verified from an illustration; category image only.",
+      "image": {
+        "file": "عکس محصولات/webp/solar-panel-cleaning-brush.webp",
+        "original": "عکس محصولات/originals/Telescopic solar panel roller brush-3.png",
+        "original_sha256": "358402113e09cd6377c6173fe82f333aa3bc58f4c0ace144423a9e7a0f68ce72",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 116266,
+        "quality": 92,
+        "sha256": "a94c7672ecaa78c7c9737b0d08f2cda527a7d8a7f620bd14912973d517898e19"
+      }
+    },
+    {
+      "key": "solar-panel-mounting-frame",
+      "file": "solar-panel-mounting-frame.webp",
+      "source_original": "Triangular solar panel mounting rack-4.png",
+      "subject": "Metal triangular solar-panel mounting frame",
+      "visual_check": "Two galvanised triangular A-frame supports with aluminium rails, clamps and base feet; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی سازه نصب پنل خورشیدی",
+      "target": {
+        "type": "product_cat",
+        "slug": "mounting",
+        "term_id": 92,
+        "name": "سازه نصب",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 314,
+        "sku": "NOURSUN-217",
+        "title": "استراکچر نصب پنل خورشیدی دو ردیفه 8 پنله",
+        "category": "mounting"
+      },
+      "decision": "category_image",
+      "reason": "The catalog structures (308, 312, 314) are two-row 8–16 panel structures; the illustration shows a generic single-row triangular frame, so it cannot stand for any of them. Category image only.",
+      "image": {
+        "file": "عکس محصولات/webp/solar-panel-mounting-frame.webp",
+        "original": "عکس محصولات/originals/Triangular solar panel mounting rack-4.png",
+        "original_sha256": "e488159f56df4deb18285e70b22c5909d25161da6ad50969ffbfd08e4b4af474",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 89430,
+        "quality": 92,
+        "sha256": "71ae1dab4c1c5fa86c0aa0f84e0a96b2433526c411b315a5fd7da0c7945f6766"
+      }
+    },
+    {
+      "key": "all-in-one-energy-storage",
+      "file": "all-in-one-energy-storage.webp",
+      "source_original": "All-in-One Home Solar Storage Cabinet-5.png",
+      "subject": "White freestanding energy-storage cabinet on wheels",
+      "visual_check": "White floor-standing cabinet with black control panel and display, side vents and four castors; plain white background; no text, logo or watermark (control icons only).",
+      "alt_fa": "تصویر نمایشی ذخیره‌ساز یکپارچه انرژی",
+      "target": {
+        "type": "product_cat",
+        "slug": "all-in-one-systems",
+        "term_id": 89,
+        "name": "سیستم خورشیدی یکپارچه (All-in-One)",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 381,
+        "sku": "NOURSUN-177",
+        "title": "پاوراستیشن متحرک مدل PMLA0505E برند PTT Solar",
+        "category": "all-in-one-systems"
+      },
+      "decision": "category_image",
+      "reason": "Closest product is the mobile (متحرک) power station 381, but it is a named brand model (PTT Solar PMLA0505E); the illustration cannot be verified as that model. Category image only.",
+      "image": {
+        "file": "عکس محصولات/webp/all-in-one-energy-storage.webp",
+        "original": "عکس محصولات/originals/All-in-One Home Solar Storage Cabinet-5.png",
+        "original_sha256": "4569a1026329693886c1a79a7c9e20a0542ada0b9410710b8fb3dc2469071666",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 47606,
+        "quality": 92,
+        "sha256": "74d532109bb9373abab01cc2b08383a73a1ca77bfe401e106d3b99fd94699490"
+      }
+    },
+    {
+      "key": "dc-surge-protector",
+      "file": "dc-surge-protector.webp",
+      "source_original": "Three-pole solar surge protection device-6.png",
+      "subject": "Three-module white-and-orange surge protection device",
+      "visual_check": "DIN-rail surge protector with three orange plug-in modules, green status windows and screw terminals; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی محافظ اضافه‌ولتاژ DC",
+      "target": {
+        "type": "product_cat",
+        "slug": "accessories",
+        "term_id": 60,
+        "name": "حفاظت، اتصالات و متعلقات",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 630,
+        "sku": "NOURSUN-53",
+        "title": "سرج ارستر DC 1000v سه پل برند suntree",
+        "category": "accessories"
+      },
+      "decision": "category_image",
+      "reason": "Closest product is the three-pole DC surge arrester 630, but it is a named brand model (Suntree) and the illustration cannot be verified as that model. Category image only; the category keeps its genuine Suntree connector photos on products and on the home-page tile.",
+      "image": {
+        "file": "عکس محصولات/webp/dc-surge-protector.webp",
+        "original": "عکس محصولات/originals/Three-pole solar surge protection device-6.png",
+        "original_sha256": "36fe6e3e5fafa1e46bb69dc2600d3b5233aed293099438719de0dcb95558c639",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 69248,
+        "quality": 92,
+        "sha256": "b0c89b66464cf82a195563c88a16f958ac19a4917bc073f0a7e91ca4e87a3a89"
+      }
+    },
+    {
+      "key": "curved-solar-light",
+      "file": "curved-solar-light.webp",
+      "source_original": "Curved black solar pathway light-7.png",
+      "subject": "Black curved outdoor light with integrated solar panel",
+      "visual_check": "Black arched post with flat head carrying a solar panel on top and LED strip underneath, square base plate; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی چراغ خورشیدی با پایه منحنی",
+      "target": {
+        "type": "product_cat",
+        "slug": "solar-lighting",
+        "term_id": 61,
+        "name": "روشنایی خورشیدی",
+        "position": 1
+      },
+      "candidate_product": {
+        "id": 659,
+        "sku": "NOURSUN-38",
+        "title": "روشنایی خورشیدی مدل کمان برند Brightsun",
+        "category": "solar-lighting"
+      },
+      "decision": "category_image",
+      "reason": "The name 'کمان' (arc) suggests a curved design, but the Brightsun model's appearance cannot be verified from an illustration. Category image (primary for the lighting category).",
+      "image": {
+        "file": "عکس محصولات/webp/curved-solar-light.webp",
+        "original": "عکس محصولات/originals/Curved black solar pathway light-7.png",
+        "original_sha256": "5bed4fba8932e243d8de5d844609d15af5e1dffa91d52ac5e66985c64a7eedad",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 59896,
+        "quality": 92,
+        "sha256": "2759b5c95039a7347aff972d608ffe65786c015064fe806c523b728d86ea8bb3"
+      }
+    },
+    {
+      "key": "chrome-solar-light",
+      "file": "chrome-solar-light.webp",
+      "source_original": "Polished Chrome Solar Garden Light-8.png",
+      "subject": "Cylindrical chrome garden light with a solar panel on top",
+      "visual_check": "Polished stainless/chrome bollard light with round solar panel on top, frosted lit diffuser and round base; plain white background; no text, logo or watermark.",
+      "alt_fa": "تصویر نمایشی چراغ خورشیدی کروم",
+      "target": {
+        "type": "product_cat",
+        "slug": "solar-lighting",
+        "term_id": 61,
+        "name": "روشنایی خورشیدی",
+        "position": 2
+      },
+      "candidate_product": {
+        "id": 655,
+        "sku": "NOURSUN-40",
+        "title": "روشنایی خورشیدی مدل کروم برند Brightsun",
+        "category": "solar-lighting"
+      },
+      "decision": "category_image",
+      "reason": "Candidate 655 'مدل کروم' shares the name only; the Brightsun model cannot be verified from an illustration. Demo product 156 (LGT-001 'BrightSun Chrome') already has a genuine source photo, which is kept. Second illustration of the lighting category (shown in the category header, not as its thumbnail).",
+      "image": {
+        "file": "عکس محصولات/webp/chrome-solar-light.webp",
+        "original": "عکس محصولات/originals/Polished Chrome Solar Garden Light-8.png",
+        "original_sha256": "7495bda36050dbdb81868851e579abdcf90177c63689929a18aad54e13496df8",
+        "original_width": 1254,
+        "original_height": 1254,
+        "width": 1200,
+        "height": 1200,
+        "mime_type": "image/webp",
+        "bytes": 35530,
+        "quality": 92,
+        "sha256": "bd5e48cfac78e95444956e78b0997804f753105d4ab76045042813a5451eefae"
+      }
+    }
+  ]
+}
