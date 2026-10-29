@@ -1,6 +1,6 @@
 # SONVEST website
 
-Persian-first B2B solar equipment demonstration website: catalog/search/filters, product details and datasheets, quote basket and request tracking, organization accounts, proposal revisions, tickets, educational articles and a guided needs estimator. Checkout is quotation-only. Synthetic organizations, users and request workflows are created on first setup; activity and example prices do not represent live orders or confirmed availability.
+Persian-first B2B solar equipment demonstration website: catalog/search/filters, product details and datasheets, quote basket and request tracking, organization accounts, proposal revisions, tickets, educational articles, a guided needs estimator and three hypothetical case studies with transparent assumptions and editable calculators. Checkout is quotation-only. Synthetic organizations, users and request workflows are created on first setup; activity and example prices do not represent live orders or confirmed availability.
 
 ## Architecture
 
@@ -71,3 +71,11 @@ Browser checks create ignored files under tests/output and use temporary browser
 Database connection failure: start MariaDB/MySQL and review DB_HOST/DB_PORT/credentials. Missing PHP: set PHP_BIN or put PHP on PATH. Missing images or datasheets: finish Git LFS download and rerun setup to repair project links. Missing WebP support: enable GD. Port busy: change SITE_PORT and rerun; stored URLs are rewritten through WP-CLI with serialization support. Downloads require network access and trusted CA certificates. Do not disable TLS verification.
 
 Production hosting needs a PHP-capable web server, MySQL/MariaDB, a supported maintained WordPress/WooCommerce version, HTTPS, protected configuration, writable uploads, scheduled cron, backups, email delivery, access control and real business/legal/contact configuration. Replace demo data and credentials, review plugins and file-upload permissions, and resolve third-party media rights before exposing the site. Payments, live stock, logistics integrations and verified engineering design are not implemented. The estimator is illustrative. This repository does not deploy or change hosting settings.
+
+## Hypothetical case studies
+
+The three cases cover industrial self-consumption, essential-load backup for a shop and solar irrigation. Their images are AI-generated concepts; each page explicitly labels its hypothetical status and shows assumptions, calculations and limitations. Homepage/project cards and archive filters link to the cases; the inquiry action carries the scenario reference into the guide/request workflow.
+
+Setup imports these cases automatically. To update an existing demo installation, run `scripts\hub.cmd wp eval-file scripts/import-demo-projects.php dry-run`, review the plan, then run the same command with `apply` (Linux: `sh scripts/hub.sh wp eval-file ...`). The repeatable importer preserves editorial edits and manually selected images, reports conflicts, and retires only unchanged older seeded examples. Force replacement is an explicit optional operation; normal setup does not use it.
+
+Data and reviewed HTML are in `data/demo-projects`; prepared heroes and the three original AI illustrations are in `media/demo-projects`. To regenerate those heroes, run `python scripts/prepare_demo_projects.py` with Pillow installed; bundled originals suffice, and the historical `1/up` provenance paths are not runtime dependencies. Presenter notes are in `docs/demo-projects/presenter-notes-fa.md`. Run `python tests/verify_demo_projects.py` against a running isolated site to check arithmetic/units, content, images, links, filters, calculators and desktop/mobile layouts.

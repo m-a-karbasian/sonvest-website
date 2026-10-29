@@ -56,12 +56,8 @@ while ( have_posts() ) :
 				<div class="product-grid"><?php foreach ( $products as $p ) { sh_product_card( $p ); } ?></div>
 			<?php endif; ?>
 			<?php if ( $example ) : ?>
-				<h2 class="h3" style="margin-top:28px">نمونه مرتبط</h2>
-				<a class="card card-pad card-link" href="<?php echo esc_url( get_permalink( $example[0] ) ); ?>" style="max-width:640px">
-					<?php if ( sh_is_demo_record( $example[0]->ID ) ) : ?><span class="demo-tag">نمونه آموزشی — پروژه واقعی نیست</span><?php endif; ?>
-					<h3 class="h4" style="margin-top:6px"><?php echo esc_html( get_the_title( $example[0] ) ); ?></h3>
-					<p class="muted small"><?php echo esc_html( get_the_excerpt( $example[0] ) ); ?></p>
-				</a>
+				<h2 class="h3" style="margin-top:28px"><?php echo sh_is_hypothetical_case( $example[0]->ID ) ? 'سناریوی پیشنهادی مرتبط' : 'نمونه مرتبط'; ?></h2>
+				<div style="max-width:420px"><?php sh_project_card( $example[0]->ID ); ?></div>
 			<?php endif; ?>
 			<div class="card card-pad card-soft" style="margin-top:28px">
 				<div class="row-between"><p style="margin:0"><strong>قدم بعدی:</strong> اطلاعات خود را بفرستید تا کارشناس بررسی کند.</p><a class="btn btn-primary" href="<?php echo esc_url( $cta_url ); ?>"><?php echo esc_html( $cta_label ); ?></a></div>

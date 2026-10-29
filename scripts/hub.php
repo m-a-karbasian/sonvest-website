@@ -470,6 +470,9 @@ function setup( $env, $fresh ) {
 	// Repeatable: «مقالات» page, menu item and categories. Starter drafts only on a fresh demo build, never
 	// on an existing or snapshot-loaded site (never duplicated or overwritten).
 	wp( array_merge( array( 'sh-articles', 'setup' ), $build ? array( '--with-starters' ) : array() ) );
+	step( 'Hypothetical case studies' );
+	// Repeatable import; existing editorial edits and manually selected images are preserved.
+	wp_or_fail( array( 'eval-file', ROOT . '/scripts/import-demo-projects.php', 'apply' ) );
 	wp( array( 'rewrite', 'flush' ) );
 
 	step( 'Done' );

@@ -42,6 +42,7 @@ function sh_project_service_types() {
 		'design_supply'  => 'طراحی و تأمین',
 		'turnkey'        => 'طراحی، تأمین و نصب (کامل)',
 		'proposal'       => 'پیشنهاد/سناریوی بوت‌کمپ (بدون قرارداد واقعی)',
+		'scenario'       => 'سناریوی پیشنهادی فرضی (اجرا نشده)',
 	);
 }
 
@@ -64,6 +65,10 @@ function sh_content_field_sets() {
 				'_sh_estimated'     => array( 'label' => 'برآوردهای طراحی (جدا از نتایج واقعی)', 'type' => 'textarea' ),
 				'_sh_evidence'      => array( 'label' => 'مستندات و مجوز انتشار (عکس، بازخورد، اسناد)', 'type' => 'textarea' ),
 				'_sh_demo'          => array( 'label' => 'نمونه نمایشی (با برچسب «نمونه آموزشی» نمایش داده می‌شود)', 'type' => 'checkbox' ),
+				'_sh_case_kind'     => array( 'label' => 'نوع مطالعه موردی («فرضی» با برچسب «مطالعه موردی فرضی» نمایش داده می‌شود)', 'type' => 'select', 'options' => sh_case_kinds() ),
+				'_sh_sector'        => array( 'label' => 'بخش (روی کارت)', 'type' => 'text' ),
+				'_sh_objective'     => array( 'label' => 'هدف اصلی (روی کارت)', 'type' => 'text' ),
+				'_sh_capacity_label' => array( 'label' => 'شرح ظرفیت پیشنهادی (روی کارت)', 'type' => 'text' ),
 			),
 		),
 		'sh_solution' => array(
@@ -198,6 +203,7 @@ add_action( 'pre_get_posts', function ( $q ) {
 	if ( is_admin() || ! $q->is_main_query() || ! $q->is_post_type_archive( 'sh_project' ) ) {
 		return;
 	}
+	$q->set( 'orderby', array( 'menu_order' => 'ASC', 'date' => 'DESC' ) );
 	$mq = array();
 	if ( ! empty( $_GET['city'] ) ) {
 		$mq[] = array( 'key' => '_sh_city', 'value' => sanitize_text_field( wp_unslash( $_GET['city'] ) ) );

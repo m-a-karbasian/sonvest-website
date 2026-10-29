@@ -448,6 +448,10 @@ function sh_render_request_customer( $post ) {
 	if ( $pref ) {
 		$rows['پروژه مرجع'] = get_the_title( $pref );
 	}
+	$scenario = (string) get_post_meta( $id, '_sh_scenario_key', true );
+	if ( $scenario ) {
+		$rows['سناریوی فرضی مبدأ'] = $scenario;
+	}
 	$attr = (array) get_post_meta( $id, '_sh_attribution', true );
 	if ( $attr ) {
 		$rows['منبع ورود'] = implode( ' · ', array_filter( array( $attr['utm_source'] ?? '', $attr['utm_medium'] ?? '', $attr['utm_campaign'] ?? '', $attr['landing'] ?? '' ) ) );

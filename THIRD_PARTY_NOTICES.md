@@ -9,3 +9,5 @@ No new open-source license is granted for this project. Brand assets retain thei
 - Product-family supplementary images retain their source and unverified-commercial-rights status. They are not verified photographs of every capacity/model. Obtain appropriate commercial permissions before public use.
 - Category illustrations, reviewed article covers and the homepage rooftop illustration include AI-generated illustrative imagery. They do not document completed projects or verify an exact branded product. Retain their display labels, alt text and provenance manifests.
 - Original supplier PDF duplicates and image source copies are excluded when prepared assets suffice. Required prepared datasheets remain under media/sonvest-catalog/docs and use Git LFS. Original image references in provenance metadata are historical attribution, not runtime dependencies.
+
+- The three hypothetical case-study heroes and their bundled original AI illustrations are conceptual imagery, not photographs of completed projects or real customers. Their hashes, captions and provenance are in data/demo-projects/cases.json.

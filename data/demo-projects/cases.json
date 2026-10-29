@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "package": "demo-projects-2026-10",
+  "case_kind": "hypothetical",
+  "badge_fa": "مطالعه موردی فرضی",
+  "intro_fa": "این سناریو برای نمایش فرایند بررسی و پیشنهاد راهکار تهیه شده است. مشخصات و نتایج، فرضی یا محاسباتی‌اند و سابقه اجرای واقعی سانوست محسوب نمی‌شوند.",
+  "image_caption_fa": "تصویر مفهومی تولیدشده با هوش مصنوعی",
+  "image_description": "تصویر مفهومی تولیدشده با هوش مصنوعی؛ عکس پروژه اجراشده یا مشتری واقعی سانوست نیست. AI-generated conceptual illustration, not a photograph of a completed SONVEST project.",
+  "cta_fa": "بررسی سناریوی مشابه برای کسب‌وکار من",
+  "section_title_fa": "سناریوهای پیشنهادی برای کسب‌وکارها",
+  "cases": [
+    {
+      "key": "demo-industrial-self-consumption",
+      "order": 1,
+      "title": "سناریوی تأمین بخشی از برق روزانه یک کارگاه صنعتی",
+      "excerpt": "سامانه ۹۹ کیلووات پیک متصل به شبکه و بدون باتری روی بام یک کارگاه فرضی؛ کاهش خرید برق روزانه، نه برق پشتیبان در قطعی.",
+      "industry": "factory",
+      "sector_fa": "کارگاه صنعتی",
+      "region_fa": "منطقه اصفهان (فرضی)",
+      "objective_fa": "کاهش خرید برق از شبکه در ساعات کاری روز",
+      "capacity_kwp": 99,
+      "capacity_label_fa": "۹۹ kWp DC (۱۸۰ پنل ۵۵۰ وات) · اینورتر حدود ۹۰ kW AC",
+      "guide": {
+        "objective": "onsite",
+        "business": "factory"
+      },
+      "content": "data/demo-projects/content/demo-industrial-self-consumption.html",
+      "calc": {
+        "type": "self_consumption",
+        "inputs": {
+          "annual_demand_kwh": 300000,
+          "panels": 180,
+          "panel_w": 550,
+          "inverter_kw_ac": 90,
+          "specific_yield": 1600,
+          "self_ratio_pct": 85
+        }
+      },
+      "image": {
+        "source_original": "1/up/industrial-solar.png",
+        "original": "media/demo-projects/originals/industrial-solar.png",
+        "file": "media/demo-projects/demo-industrial-self-consumption.webp",
+        "subject": "Factory rooftop with PV array",
+        "alt_fa": "تصویر مفهومی ردیف‌های پنل خورشیدی روی بام فلزی یک سوله صنعتی در منطقه‌ای کوهستانی و خشک",
+        "original_sha256": "93a08888946a2671aebf95217e3e2040a4977887a40e49b35e0ddeafa45d000c",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "e58a620f8874e44f00b487f882c98caa07b416a8d1bd7fec8fa161b18b9f1fbb"
+      }
+    },
+    {
+      "key": "demo-store-essential-backup",
+      "order": 2,
+      "title": "سناریوی برق پشتیبان بارهای ضروری یک فروشگاه",
+      "excerpt": "اینورتر هیبرید ۶ کیلووات، باتری ۱۰ کیلووات‌ساعت و ۶٫۶ کیلووات پیک پنل برای مدار جداگانه بارهای ضروری یک فروشگاه مواد غذایی فرضی.",
+      "industry": "retail-office",
+      "sector_fa": "فروشگاه مواد غذایی",
+      "region_fa": "",
+      "objective_fa": "روشن ماندن بارهای ضروری منتخب در قطعی برق",
+      "capacity_kwp": 6.6,
+      "capacity_label_fa": "۶٫۶ kWp (۱۲ پنل ۵۵۰ وات) · اینورتر هیبرید ۶ kW · باتری ۱۰ kWh",
+      "guide": {
+        "objective": "backup",
+        "business": "retail"
+      },
+      "content": "data/demo-projects/content/demo-store-essential-backup.html",
+      "calc": {
+        "type": "backup_runtime",
+        "inputs": {
+          "panels": 12,
+          "panel_w": 550,
+          "inverter_kw": 6,
+          "battery_kwh": 10,
+          "dod_pct": 80,
+          "efficiency_pct": 90,
+          "load_kw": 1.5
+        }
+      },
+      "image": {
+        "source_original": "1/up/store-solar.png",
+        "original": "media/demo-projects/originals/store-solar.png",
+        "file": "media/demo-projects/demo-store-essential-backup.webp",
+        "subject": "Neighborhood grocery store with rooftop PV",
+        "alt_fa": "تصویر مفهومی یک فروشگاه مواد غذایی محله در نبش خیابان با چند پنل خورشیدی روی بام",
+        "original_sha256": "0a20e87edc342c2c02b172cbfe774f6ec374b7bb2e0cbf8745c6748902d7394d",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "73be693f608d4316252f383fd1f61120ef552ae4c330f3bbf6d96e9866f608d7"
+      }
+    },
+    {
+      "key": "demo-solar-irrigation",
+      "order": 3,
+      "title": "سناریوی پمپاژ خورشیدی و ذخیره آب برای یک باغ",
+      "excerpt": "پمپ ۳ کیلووات، آرایه ۶٫۶ کیلووات پیک و مخزن ۶۰ متر مکعبی بدون باتری الکتریکی؛ ذخیره آب به‌جای ذخیره برق برای یک باغ فرضی.",
+      "industry": "agriculture",
+      "sector_fa": "باغ و کشاورزی",
+      "region_fa": "منطقه اصفهان (فرضی)",
+      "objective_fa": "پمپاژ روزانه ۶۰ متر مکعب آب و ذخیره آن برای آبیاری",
+      "capacity_kwp": 6.6,
+      "capacity_label_fa": "۶٫۶ kWp (۱۲ پنل ۵۵۰ وات) · پمپ ۳ kW · مخزن ۶۰ m³",
+      "guide": {
+        "objective": "onsite",
+        "business": "agriculture"
+      },
+      "content": "data/demo-projects/content/demo-solar-irrigation.html",
+      "calc": {
+        "type": "pumping",
+        "inputs": {
+          "volume_m3": 60,
+          "head_m": 40,
+          "efficiency_pct": 50,
+          "density": 1000,
+          "gravity": 9.81,
+          "hours": 5,
+          "pump_kw": 3,
+          "panels": 12,
+          "panel_w": 550,
+          "tank_m3": 60
+        }
+      },
+      "image": {
+        "source_original": "1/up/irrigation-solar.png",
+        "original": "media/demo-projects/originals/irrigation-solar.png",
+        "file": "media/demo-projects/demo-solar-irrigation.webp",
+        "subject": "Orchard with ground-mounted PV array and water tank",
+        "alt_fa": "تصویر مفهومی آرایه خورشیدی زمینی، مخزن آب فلزی و تابلوی کنترل در کنار ردیف درختان یک باغ",
+        "original_sha256": "f43154282e776e14f03528d7adea4f5d79012856a05148efeebdbef1ca456055",
+        "width": 1600,
+        "height": 900,
+        "mime_type": "image/webp",
+        "sha256": "1bc81e4ab75a37df1b4240bc5eb908d6ba9a512fca51dca2c62fab8b20dbf3da"
+      }
+    }
+  ],
+  "retire_legacy": [
+    {
+      "title": "نمونه آموزشی: تأمین تجهیزات سیستم پشت‌بامی یک کارگاه تولیدی",
+      "id_hint": 171
+    },
+    {
+      "title": "نمونه آموزشی: باتری و اینورتر هیبرید برای بارهای ضروری یک فروشگاه",
+      "id_hint": 172
+    },
+    {
+      "title": "سناریوی پیشنهادی بوت‌کمپ: تأمین تجهیزات برای یک مرکز نوآوری",
+      "id_hint": 173
+    }
+  ]
+}

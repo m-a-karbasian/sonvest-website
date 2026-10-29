@@ -1,11 +1,16 @@
 <?php
 /**
  * Case study: problem, site, exact supplier role, equipment, constraints, measured vs estimated results.
+ * Hypothetical scenarios (_sh_case_kind = hypothetical) use template-parts/case-study.php.
  */
 defined( 'ABSPATH' ) || exit;
 get_header();
 while ( have_posts() ) :
 	the_post();
+	if ( sh_is_hypothetical_case( get_the_ID() ) ) {
+		get_template_part( 'template-parts/case-study' );
+		continue;
+	}
 	$id   = get_the_ID();
 	$m    = function ( $k ) use ( $id ) {
 		return get_post_meta( $id, $k, true );

@@ -34,6 +34,7 @@ foreach ( array(
 	'tickets',
 	'restock',
 	'content',
+	'scenarios',
 	'articles',
 	'orgs',
 	'rest',

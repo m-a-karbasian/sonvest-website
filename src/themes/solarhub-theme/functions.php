@@ -5,7 +5,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SH_THEME_VERSION', '1.2.1' );
+define( 'SH_THEME_VERSION', '1.3.0' );
 define( 'SH_BRAND_PRIMARY', '#103F3A' );
 define( 'SH_BRAND_ACCENT', '#FFB627' );
 
@@ -122,6 +122,9 @@ add_action( 'wp_enqueue_scripts', function () {
 	}
 	if ( is_page_template( 'page-templates/estimator.php' ) ) {
 		wp_enqueue_script( 'sh-estimator', $uri . '/assets/js/estimator.js', array( 'sh-app' ), SH_THEME_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	}
+	if ( is_singular( 'sh_project' ) && sh_is_hypothetical_case( get_queried_object_id() ) ) {
+		wp_enqueue_script( 'sh-case-calc', $uri . '/assets/js/case-calc.js', array(), SH_THEME_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
 	}
 } );
 
@@ -294,6 +297,41 @@ function sh_article_card( $post_id, $heading = 'h2', $loading = 'lazy' ) {
 				<span><?php echo esc_html( sh_fa_digits( $minutes ) ); ?> دقیقه مطالعه</span>
 				<?php if ( sh_is_demo_record( $post_id ) ) : ?><span class="demo-tag">نمونه</span><?php endif; ?>
 			</p>
+		</div>
+	</article>
+	<?php
+}
+
+/**
+ * Project / case-study card for the homepage, the projects archive and solution pages. Hypothetical cases carry
+ * the «مطالعه موردی فرضی» badge; their capacity is labeled as proposed, never as installed.
+ */
+function sh_project_card( $post_id, $heading = 'h3', $loading = 'lazy' ) {
+	$url  = get_permalink( $post_id );
+	$hypo = function_exists( 'sh_is_hypothetical_case' ) && sh_is_hypothetical_case( $post_id );
+	$inds = get_the_terms( $post_id, 'sh_industry' );
+	$sector    = get_post_meta( $post_id, '_sh_sector', true ) ?: ( $inds && ! is_wp_error( $inds ) ? $inds[0]->name : '' );
+	$objective = (string) get_post_meta( $post_id, '_sh_objective', true );
+	$cap       = get_post_meta( $post_id, '_sh_capacity_kwp', true );
+	$cap_text  = (string) get_post_meta( $post_id, '_sh_capacity_label', true ) ?: ( $cap ? sh_num( $cap, 1 ) . ' kWp' : '' );
+	?>
+	<article class="article-card card project-card">
+		<?php if ( has_post_thumbnail( $post_id ) ) : ?>
+			<a class="ac-media" href="<?php echo esc_url( $url ); ?>" tabindex="-1" aria-hidden="true"><?php echo sh_article_image_html( $post_id, 'medium_large', $loading ); // phpcs:ignore WordPress.Security.EscapeOutput ?><?php if ( $hypo ) : ?><span class="img-badge"><?php echo esc_html( SH_CASE_CAPTION ); ?></span><?php endif; ?></a>
+		<?php endif; ?>
+		<div class="ac-body">
+			<p class="pc-tags">
+				<?php if ( $hypo ) : ?><span class="case-badge"><?php echo esc_html( SH_CASE_BADGE ); ?></span>
+				<?php elseif ( sh_is_demo_record( $post_id ) ) : ?><span class="demo-tag">نمونه آموزشی — پروژه واقعی نیست</span><?php endif; ?>
+				<?php if ( $sector ) : ?><span class="ac-cat"><?php echo esc_html( $sector ); ?></span><?php endif; ?>
+			</p>
+			<<?php echo esc_attr( $heading ); ?> class="ac-title"><a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( get_the_title( $post_id ) ); ?></a></<?php echo esc_attr( $heading ); ?>>
+			<dl class="pc-facts">
+				<?php if ( $objective ) : ?><dt>هدف اصلی</dt><dd><?php echo esc_html( $objective ); ?></dd><?php endif; ?>
+				<?php if ( $cap_text ) : ?><dt><?php echo $hypo ? 'ظرفیت پیشنهادی' : 'ظرفیت'; ?></dt><dd><?php echo esc_html( $cap_text ); ?></dd><?php endif; ?>
+				<?php if ( ! $hypo && get_post_meta( $post_id, '_sh_service_type', true ) ) : ?><dt>نوع خدمت</dt><dd><?php echo esc_html( sh_project_service_types()[ get_post_meta( $post_id, '_sh_service_type', true ) ] ?? '' ); ?></dd><?php endif; ?>
+			</dl>
+			<a class="more" href="<?php echo esc_url( $url ); ?>" aria-label="<?php echo esc_attr( 'مشاهده جزئیات: ' . get_the_title( $post_id ) ); ?>"><?php echo $hypo ? 'مشاهده فرض‌ها و محاسبات' : 'مشاهده جزئیات'; ?> <?php echo sh_icon( 'arrow' ); // phpcs:ignore ?></a>
 		</div>
 	</article>
 	<?php

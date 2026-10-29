@@ -18,7 +18,8 @@ $benefits = array_filter( array_map( function ( $line ) {
 	return $p[0] ? array( $p[0], $p[1] ?? '' ) : null;
 }, explode( "\n", (string) sh_opt( 'benefits' ) ) ) );
 $benefit_icons = array( 'file', 'clipboard', 'truck', 'shield' );
-$projects = sh_opt( 'projects_enabled' ) ? get_posts( array( 'post_type' => 'sh_project', 'posts_per_page' => 3 ) ) : array();
+$projects = sh_opt( 'projects_enabled' ) ? get_posts( array( 'post_type' => 'sh_project', 'posts_per_page' => 3, 'orderby' => array( 'menu_order' => 'ASC', 'date' => 'DESC' ), 'fields' => 'ids' ) ) : array();
+$all_hypothetical = $projects && ! array_filter( $projects, fn( $id ) => ! sh_is_hypothetical_case( $id ) );
 $install  = sh_opt( 'svc_install' );
 ?>
 <main id="main">
@@ -150,19 +151,18 @@ $install  = sh_opt( 'svc_install' );
 	</section>
 	<?php endif; ?>
 
-	<!-- 7. Projects (hidden when module is off or there is no material) -->
+	<!-- 7. Projects (hidden when module is off or there is no material). Hypothetical scenarios are presented
+	     as proposals, never as completed projects, and are not counted anywhere as installations or customers. -->
 	<?php if ( $projects ) : ?>
 	<section class="section section-alt" aria-labelledby="proj-title">
 		<div class="container">
-			<div class="section-head"><h2 id="proj-title">پروژه‌ها و سوابق تأمین</h2><a href="<?php echo esc_url( get_post_type_archive_link( 'sh_project' ) ); ?>">همه پروژه‌ها</a></div>
+			<div class="section-head">
+				<h2 id="proj-title"><?php echo $all_hypothetical ? 'سناریوهای پیشنهادی برای کسب‌وکارها' : 'پروژه‌ها و سوابق تأمین'; ?></h2>
+				<?php if ( $all_hypothetical ) : ?><p>سه سناریوی فرضی برای نمایش روش بررسی: فرض‌ها، محاسبات و محدودیت‌ها شفاف آمده‌اند. هیچ‌کدام پروژه اجراشده نیست.</p><?php endif; ?>
+				<a href="<?php echo esc_url( get_post_type_archive_link( 'sh_project' ) ); ?>"><?php echo $all_hypothetical ? 'همه سناریوها' : 'همه پروژه‌ها'; ?></a>
+			</div>
 			<div class="grid grid-3">
-				<?php foreach ( $projects as $pr ) : ?>
-					<a class="card card-pad card-link" href="<?php echo esc_url( get_permalink( $pr ) ); ?>">
-						<?php if ( sh_is_demo_record( $pr->ID ) ) : ?><span class="demo-tag">نمونه آموزشی — پروژه واقعی نیست</span><?php endif; ?>
-						<h3 class="h4" style="margin-top:8px"><?php echo esc_html( get_the_title( $pr ) ); ?></h3>
-						<p class="muted small"><?php echo esc_html( sh_project_service_types()[ get_post_meta( $pr->ID, '_sh_service_type', true ) ] ?? '' ); ?><?php echo get_post_meta( $pr->ID, '_sh_city', true ) ? ' · ' . esc_html( get_post_meta( $pr->ID, '_sh_city', true ) ) : ''; ?></p>
-					</a>
-				<?php endforeach; ?>
+				<?php foreach ( $projects as $pr ) { sh_project_card( $pr ); } ?>
 			</div>
 		</div>
 	</section>

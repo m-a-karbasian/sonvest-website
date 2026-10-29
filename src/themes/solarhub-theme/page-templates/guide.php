@@ -8,6 +8,7 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 $pre_objective = sanitize_key( $_GET['objective'] ?? '' );
+$pre_business  = sanitize_key( $_GET['business'] ?? '' );
 $project_ref   = absint( $_GET['project'] ?? 0 );
 $project_ref   = ( $project_ref && 'sh_project' === get_post_type( $project_ref ) ) ? $project_ref : 0;
 
@@ -37,7 +38,11 @@ $steps = array( 'کسب‌وکار و هدف', 'محل و مصرف', 'تجهیز
 	</header>
 
 	<?php if ( $project_ref ) : ?>
-		<div class="alert alert-info"><?php echo sh_icon( 'info' ); // phpcs:ignore ?><div>درخواست شما با ارجاع به پروژه «<?php echo esc_html( get_the_title( $project_ref ) ); ?>» ثبت می‌شود.</div></div>
+		<?php if ( sh_is_hypothetical_case( $project_ref ) ) : ?>
+			<div class="alert alert-info"><?php echo sh_icon( 'info' ); // phpcs:ignore ?><div>درخواست شما با ارجاع به سناریوی فرضی «<?php echo esc_html( get_the_title( $project_ref ) ); ?>» (کد <bdi dir="ltr"><?php echo esc_html( sh_scenario_key( $project_ref ) ); ?></bdi>) ثبت می‌شود. کارشناس بررسی را با داده‌های واقعی کسب‌وکار شما انجام می‌دهد.</div></div>
+		<?php else : ?>
+			<div class="alert alert-info"><?php echo sh_icon( 'info' ); // phpcs:ignore ?><div>درخواست شما با ارجاع به پروژه «<?php echo esc_html( get_the_title( $project_ref ) ); ?>» ثبت می‌شود.</div></div>
+		<?php endif; ?>
 	<?php endif; ?>
 
 	<ol class="stepper" data-guide-stepper aria-label="مراحل">
@@ -56,7 +61,7 @@ $steps = array( 'کسب‌وکار و هدف', 'محل و مصرف', 'تجهیز
 				<legend class="label">نوع کسب‌وکار</legend>
 				<div class="choice-grid">
 					<?php foreach ( $business as $k => $b ) : ?>
-						<label class="choice"><input type="radio" name="business_type" value="<?php echo esc_attr( $k ); ?>" data-label="<?php echo esc_attr( $b[0] ); ?>" required><span class="choice-title"><?php echo sh_icon( $b[1] ); // phpcs:ignore ?> <?php echo esc_html( $b[0] ); ?></span></label>
+						<label class="choice"><input type="radio" name="business_type" value="<?php echo esc_attr( $k ); ?>" data-label="<?php echo esc_attr( $b[0] ); ?>" <?php checked( $pre_business, $k ); ?> required><span class="choice-title"><?php echo sh_icon( $b[1] ); // phpcs:ignore ?> <?php echo esc_html( $b[0] ); ?></span></label>
 					<?php endforeach; ?>
 				</div>
 				<span class="field-error" data-error-for="business_type"></span>
